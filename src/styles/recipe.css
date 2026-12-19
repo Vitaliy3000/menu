@@ -44,11 +44,15 @@
   margin-bottom: 16px;
 }
 
-/* На iPhone 13 mini три вкладки начинок влезают в строку только с узкими полями */
-@media (max-width: 559px) {
-  .variant-tabs .tabs button {
-    padding: 0 12px;
-  }
+/* Пять начинок пиццы на телефоне в строку не влезают: вкладки переносятся и растягиваются по строке */
+.variant-tabs .tabs {
+  flex-wrap: wrap;
+  border-radius: 23px;
+}
+
+.variant-tabs .tabs button {
+  flex: 1 1 auto;
+  justify-content: center;
 }
 
 /* ------------------------------------------------------------------ */
