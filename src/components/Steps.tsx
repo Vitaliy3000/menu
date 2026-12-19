@@ -1,4 +1,4 @@
-import { Check, Lightbulb, Thermometer, Timer } from 'lucide-preact';
+import { Check, Lightbulb, RotateCcw, Thermometer, Timer } from 'lucide-preact';
 import { formatDurationRange, formatTemp } from '../lib/format.ts';
 import { startTimer, useTimers } from '../lib/timers.ts';
 import type { StepTable } from '../types/recipe.gen.ts';
@@ -101,6 +101,15 @@ export function Steps({
         </div>
       ))}
     </div>
+  );
+}
+
+export function ResetMarksButton({ onClick }: { onClick: () => void }) {
+  return (
+    <button type="button" class="btn btn-quiet btn-sm" onClick={onClick}>
+      <RotateCcw aria-hidden="true" />
+      Сбросить отметки
+    </button>
   );
 }
 

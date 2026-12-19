@@ -71,6 +71,12 @@
       "description": "Частые проблемы и их причины.",
       "items": { "$ref": "#/$defs/Trouble" }
     },
+    "toppings": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Начинки с граммами на одну пиццу: на странице — табы. Тесто и выпечка общие — из способа.",
+      "items": { "$ref": "#/$defs/Topping" }
+    },
     "variations": {
       "$ref": "#/$defs/Variations"
     },
@@ -386,6 +392,79 @@
           "minLength": 5,
           "description": "Причины и что делать."
         }
+      }
+    },
+    "Topping": {
+      "title": "Topping",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "ingredients", "stages"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "description": "Идентификатор начинки, уникальный в рецептуре. Попадает в URL: ?topping=pepperoni."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 24,
+          "description": "Название на табе: «Пепперони»."
+        },
+        "note": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 300,
+          "description": "Короткое пояснение под табами."
+        },
+        "ingredients": {
+          "type": "array",
+          "minItems": 1,
+          "description": "Продукты на одну пиццу.",
+          "items": { "$ref": "#/$defs/ToppingIngredient" }
+        },
+        "stages": {
+          "type": "array",
+          "minItems": 1,
+          "description": "Что приготовить заранее и что класть на каждом заходе в печь.",
+          "items": { "$ref": "#/$defs/Stage" }
+        }
+      }
+    },
+    "ToppingIngredient": {
+      "title": "ToppingIngredient",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 60,
+          "description": "Название продукта: «Моцарелла для пиццы»."
+        },
+        "grams": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Граммов на одну пиццу. Без граммов мера — в note: «щепотка», «4–5 листьев»."
+        },
+        "gramsMax": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Верхняя граница: grams=80, gramsMax=100 → «80–100»."
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Уточнение: «в брикете; натереть», «щепотка»."
+        },
+        "optional": {
+          "type": "boolean",
+          "description": "Можно не класть."
+        }
+      },
+      "dependentRequired": {
+        "gramsMax": ["grams"]
       }
     },
     "Variations": {

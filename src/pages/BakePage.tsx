@@ -1,8 +1,10 @@
-import { Check, ChevronLeft, CircleCheck, Clock, ListChecks, Minus, Plus, RotateCcw, Scale, Sandwich, Lightbulb, UtensilsCrossed } from 'lucide-preact';
+import { ChevronLeft, CircleCheck, Clock, ListChecks, Minus, Plus, Scale, Sandwich, Lightbulb, UtensilsCrossed } from 'lucide-preact';
 import { useState } from 'preact/hooks';
 import { BakePlate } from '../components/BakePlate.tsx';
+import { BakeToppings } from '../components/BakeToppings.tsx';
+import { FormulaRow } from '../components/FormulaRow.tsx';
 import { SectionNav } from '../components/SectionNav.tsx';
-import { Steps } from '../components/Steps.tsx';
+import { ResetMarksButton, Steps } from '../components/Steps.tsx';
 import { VariantTabs } from '../components/VariantTabs.tsx';
 import { WakeLockToggle } from '../components/WakeLockToggle.tsx';
 import { useSavedSteps } from '../lib/savedSteps.ts';
@@ -126,6 +128,7 @@ export function BakePage({ bake: b }: { bake: Bake }) {
           ...(b.attempts?.length ? [{ id: 'attempts', label: 'Прошлые выпечки' }] : []),
           { id: 'formula', label: 'Формула' },
           { id: 'method', label: 'Приготовление' },
+          ...(b.toppings ? [{ id: 'toppings', label: 'Начинки' }] : []),
           ...(b.result ? [{ id: 'result', label: 'Результат' }] : []),
           ...(b.troubleshooting?.length ? [{ id: 'troubles', label: 'Если не вышло' }] : []),
           ...(b.tips?.length ? [{ id: 'tips', label: 'Советы' }] : []),
@@ -172,18 +175,15 @@ export function BakePage({ bake: b }: { bake: Bake }) {
           <div class="method-head">
             <h2 class="display h2">Приготовление</h2>
             <div class="method-actions">
-              {done.size > 0 && (
-                <button type="button" class="btn btn-quiet btn-sm" onClick={steps.reset}>
-                  <RotateCcw aria-hidden="true" />
-                  Сбросить отметки
-                </button>
-              )}
+              {done.size > 0 && <ResetMarksButton onClick={steps.reset} />}
               <WakeLockToggle />
             </div>
           </div>
           <Steps groups={method.stages} path={path} title={b.title} done={done} onToggle={steps.toggle} timerPrefix={`${method.id}:`} />
         </section>
       </div>
+
+      {b.toppings && <BakeToppings bakeId={b.id} title={b.title} toppings={b.toppings} />}
 
       {b.result && (
         <section id="result" class="section">
@@ -415,48 +415,5 @@ function PartList({
         ))}
       </div>
     </div>
-  );
-}
-
-function FormulaRow({
-  name,
-  note,
-  optional,
-  grams,
-  percent,
-  checked,
-  onToggle,
-}: {
-  name: string;
-  note?: string;
-  optional?: boolean;
-  grams: string;
-  percent?: string;
-  checked?: boolean;
-  onToggle?: () => void;
-}) {
-  const content = (
-    <>
-      {onToggle && (
-        <span class="check">
-          <Check />
-        </span>
-      )}
-      <span class="formula-name">
-        {name}
-        {optional && <span class="faint"> · по желанию</span>}
-        {note && <span class="ingredient-note">{note}</span>}
-      </span>
-      <span class="formula-grams num">{grams}</span>
-      {percent !== undefined && <span class="formula-percent num">{percent}</span>}
-    </>
-  );
-  const cls = `formula-row${onToggle ? ' is-checkable' : ''}${percent === undefined ? ' no-percent' : ''}${checked ? ' is-checked' : ''}`;
-  return onToggle ? (
-    <button type="button" class={cls} onClick={onToggle} aria-pressed={checked}>
-      {content}
-    </button>
-  ) : (
-    <div class={cls}>{content}</div>
   );
 }

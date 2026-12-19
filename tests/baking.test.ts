@@ -3,7 +3,7 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { checkBake, checkBaking, validateSources } from '../scripts/data-validation.ts';
 import { actualLoad, bakerPercent, doughGrams, expectedDough, flourGrams, inFinal, panSummary, partGrams, roundGrams } from '../src/lib/baking.ts';
-import type { Bake, Formula } from '../src/types/bake.gen.ts';
+import type { Bake, Formula, Topping } from '../src/types/bake.gen.ts';
 import type { Baking } from '../src/types/baking.gen.ts';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -132,6 +132,22 @@ describe('рецептура выпечки', () => {
     expect(text).toContain('minutesMax (10) должен быть больше minutes (10)');
     expect(text).toContain('tempMax (26) должен быть больше temp (28)');
     expect(text).toContain('нет способа «poolish»');
+  });
+
+  it('проверяет начинки', () => {
+    const b = bake();
+    const topping: Topping = {
+      id: 'rossa',
+      name: 'Rossa',
+      ingredients: [{ name: 'Пассата', grams: 70, gramsMax: 60 }, { name: 'пассата' }],
+      stages: [{ title: 'Выпечка', steps: [{ text: 'Испечь пиццу.', minutes: 5, minutesMax: 4 }] }],
+    };
+    b.toppings = [topping, topping];
+    const text = messages(checkBake(b, file));
+    expect(text).toContain('id «rossa» повторяется');
+    expect(text).toContain('«пассата» в начинке «Rossa» указан дважды');
+    expect(text).toContain('gramsMax (60) должен быть больше grams (70)');
+    expect(text).toContain('minutesMax (4) должен быть больше minutes (5)');
   });
 
   it('предупреждает, когда тесто не сходится с загрузкой формы', () => {

@@ -257,6 +257,10 @@
   text-align: left;
 }
 
+.formula-row.no-percent {
+  grid-template-columns: minmax(0, 1fr) 64px;
+}
+
 .formula-row.is-checkable {
   grid-template-columns: auto minmax(0, 1fr) 64px 46px;
   border-radius: 10px;

@@ -16,7 +16,7 @@ import { checkRation } from './ration-validation.ts';
 import { idleGaps, restIntrusions, stageConflicts } from './role-flow.ts';
 import { checkMacros, round, uniqueIds } from './validation-helpers.ts';
 import type { Kitchen } from '../src/types/kitchen.gen.ts';
-import type { Bake } from '../src/types/bake.gen.ts';
+import type { Bake, BakeStage } from '../src/types/bake.gen.ts';
 import type { Baking } from '../src/types/baking.gen.ts';
 import type { Foods } from '../src/types/foods.gen.ts';
 import { doughGrams, expectedDough, flourGrams, inFinal } from '../src/lib/baking.ts';
@@ -301,11 +301,11 @@ export function checkKitchen(k: Kitchen, file: string): Issue[] {
   uniqueIds(k.equipment, '/equipment', error);
   uniqueIds(k.storage, '/storage', error);
 
-  k.people.forEach((person, i) => uniqueItems(person.avoid, `/people/${i}/avoid`, `у ${person.name}`, error));
-  uniqueItems(k.surplus ?? [], '/surplus', 'в излишках', error);
+  k.people.forEach((person, i) => uniqueNames(person.avoid.map((a) => a.item), `/people/${i}/avoid`, `у ${person.name}`, error));
+  uniqueNames((k.surplus ?? []).map((s) => s.item), '/surplus', 'в излишках', error);
   if (k.products) {
-    uniqueItems(k.products.choose, '/products/choose', 'в «Выбираем»', error);
-    uniqueItems(k.products.avoid, '/products/avoid', 'в «Избегаем»', error);
+    uniqueNames(k.products.choose.map((p) => p.item), '/products/choose', 'в «Выбираем»', error);
+    uniqueNames(k.products.avoid.map((p) => p.item), '/products/avoid', 'в «Избегаем»', error);
   }
 
   return issues;
@@ -380,11 +380,26 @@ function checkRecipeVariant(
 /** Допуск между весом теста и загрузкой формы (г/л × объём). */
 const PAN_LOAD_TOLERANCE = 0.03;
 
+type IssueSink = (path: string, message: string) => void;
+
+function checkStageRanges(stages: BakeStage[], base: string, error: IssueSink): void {
+  stages.forEach((stage, si) =>
+    stage.steps.forEach((step, ti) => {
+      const path = `${base}/stages/${si}/steps/${ti}`;
+      if (step.minutes !== undefined && step.minutesMax !== undefined && step.minutesMax <= step.minutes) {
+        error(path, `minutesMax (${step.minutesMax}) должен быть больше minutes (${step.minutes})`);
+      }
+      if (step.temp !== undefined && step.tempMax !== undefined && step.tempMax <= step.temp) {
+        error(path, `tempMax (${step.tempMax}) должен быть больше temp (${step.temp})`);
+      }
+    }),
+  );
+}
+
 export function checkBake(b: Bake, file: string): Issue[] {
   const issues: Issue[] = [];
-  const error = (path: string, message: string) => issues.push({ severity: 'error', file, path, message });
-  const warn = (path: string, message: string) => issues.push({ severity: 'warning', file, path, message });
-  const norm = (s: string) => s.trim().toLowerCase().replace(/ё/g, 'е');
+  const error: IssueSink = (path, message) => issues.push({ severity: 'error', file, path, message });
+  const warn: IssueSink = (path, message) => issues.push({ severity: 'warning', file, path, message });
 
   const expectedId = basename(file, '.json');
   if (b.id !== expectedId) error('/id', `id «${b.id}» должен совпадать с именем файла «${expectedId}»`);
@@ -401,12 +416,10 @@ export function checkBake(b: Bake, file: string): Issue[] {
     const f = m.formula;
     const partIds = uniqueIds(f.parts ?? [], `${base}/formula/parts`, error);
     const usedParts = new Set<string>();
-    const names = new Set<string>();
 
+    uniqueNames(f.ingredients.map((i) => i.name), `${base}/formula/ingredients`, 'в формуле', error);
     f.ingredients.forEach((ing, ii) => {
       const path = `${base}/formula/ingredients/${ii}`;
-      if (names.has(norm(ing.name))) error(path, `«${ing.name}» в формуле указан дважды`);
-      names.add(norm(ing.name));
       for (const part of Object.keys(ing.parts ?? {})) {
         if (!partIds.has(part)) error(`${path}/parts/${part}`, `нет части «${part}» в formula.parts`);
         usedParts.add(part);
@@ -431,17 +444,19 @@ export function checkBake(b: Bake, file: string): Issue[] {
       );
     }
 
-    m.stages.forEach((stage, si) =>
-      stage.steps.forEach((step, ti) => {
-        const path = `${base}/stages/${si}/steps/${ti}`;
-        if (step.minutes !== undefined && step.minutesMax !== undefined && step.minutesMax <= step.minutes) {
-          error(path, `minutesMax (${step.minutesMax}) должен быть больше minutes (${step.minutes})`);
-        }
-        if (step.temp !== undefined && step.tempMax !== undefined && step.tempMax <= step.temp) {
-          error(path, `tempMax (${step.tempMax}) должен быть больше temp (${step.temp})`);
-        }
-      }),
-    );
+    checkStageRanges(m.stages, base, error);
+  });
+
+  uniqueIds(b.toppings ?? [], '/toppings', error);
+  b.toppings?.forEach((t, ti) => {
+    const base = `/toppings/${ti}`;
+    uniqueNames(t.ingredients.map((i) => i.name), `${base}/ingredients`, `в начинке «${t.name}»`, error);
+    t.ingredients.forEach((ing, ii) => {
+      if (ing.grams !== undefined && ing.gramsMax !== undefined && ing.gramsMax <= ing.grams) {
+        error(`${base}/ingredients/${ii}`, `gramsMax (${ing.gramsMax}) должен быть больше grams (${ing.grams})`);
+      }
+    });
+    checkStageRanges(t.stages, base, error);
   });
 
   b.attempts?.forEach((a, i) => {
@@ -679,17 +694,12 @@ function checkSalt(p: CookPlan, error: (path: string, message: string) => void) 
   });
 }
 
-function uniqueItems(
-  items: { item: string }[],
-  path: string,
-  where: string,
-  error: (path: string, message: string) => void,
-) {
+function uniqueNames(names: string[], path: string, where: string, error: IssueSink) {
   const norm = (s: string) => s.trim().toLowerCase().replace(/ё/g, 'е');
   const seen = new Set<string>();
-  items.forEach(({ item }, i) => {
-    if (seen.has(norm(item))) error(`${path}/${i}`, `«${item}» ${where} указан дважды`);
-    seen.add(norm(item));
+  names.forEach((name, i) => {
+    if (seen.has(norm(name))) error(`${path}/${i}`, `«${name}» ${where} указан дважды`);
+    seen.add(norm(name));
   });
 }
 

@@ -10,7 +10,6 @@ import {
   Minus,
   Plus,
   Refrigerator,
-  RotateCcw,
   Snowflake,
   Sun,
   Users,
@@ -20,7 +19,7 @@ import { MacroBar } from '../components/MacroBar.tsx';
 import { MonthStrip } from '../components/MonthStrip.tsx';
 import { Plate } from '../components/Plate.tsx';
 import { SectionNav } from '../components/SectionNav.tsx';
-import { Steps } from '../components/Steps.tsx';
+import { ResetMarksButton, Steps } from '../components/Steps.tsx';
 import { VariantTabs } from '../components/VariantTabs.tsx';
 import { WakeLockToggle } from '../components/WakeLockToggle.tsx';
 import { countLabel, formatAmount, formatDuration, formatNumber, formatPrice, MONTHS_IN, roundAmount } from '../lib/format.ts';
@@ -411,12 +410,7 @@ function Method({
       <div class="method-head">
         <h2 class="display h2">Приготовление</h2>
         <div class="method-actions">
-          {onReset && (
-            <button type="button" class="btn btn-quiet btn-sm" onClick={onReset}>
-              <RotateCcw aria-hidden="true" />
-              Сбросить отметки
-            </button>
-          )}
+          {onReset && <ResetMarksButton onClick={onReset} />}
           <WakeLockToggle />
         </div>
       </div>

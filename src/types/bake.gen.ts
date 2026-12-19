@@ -55,6 +55,12 @@ export interface Bake {
    * Частые проблемы и их причины.
    */
   troubleshooting?: Trouble[];
+  /**
+   * Начинки с граммами на одну пиццу: на странице — табы. Тесто и выпечка общие — из способа.
+   *
+   * @minItems 1
+   */
+  toppings?: [Topping, ...Topping[]];
   variations?: Variations;
   /**
    * Советы, замены и объяснения «почему так».
@@ -285,6 +291,62 @@ export interface Trouble {
    * Причины и что делать.
    */
   fix: string;
+}
+/**
+ * This interface was referenced by `Bake`'s JSON-Schema
+ * via the `definition` "Topping".
+ */
+export interface Topping {
+  /**
+   * Идентификатор начинки, уникальный в рецептуре. Попадает в URL: ?topping=pepperoni.
+   */
+  id: string;
+  /**
+   * Название на табе: «Пепперони».
+   */
+  name: string;
+  /**
+   * Короткое пояснение под табами.
+   */
+  note?: string;
+  /**
+   * Продукты на одну пиццу.
+   *
+   * @minItems 1
+   */
+  ingredients: [ToppingIngredient, ...ToppingIngredient[]];
+  /**
+   * Что приготовить заранее и что класть на каждом заходе в печь.
+   *
+   * @minItems 1
+   */
+  stages: [BakeStage, ...BakeStage[]];
+}
+/**
+ * This interface was referenced by `Bake`'s JSON-Schema
+ * via the `definition` "ToppingIngredient".
+ */
+export interface ToppingIngredient {
+  /**
+   * Название продукта: «Моцарелла для пиццы».
+   */
+  name: string;
+  /**
+   * Граммов на одну пиццу. Без граммов мера — в note: «щепотка», «4–5 листьев».
+   */
+  grams?: number;
+  /**
+   * Верхняя граница: grams=80, gramsMax=100 → «80–100».
+   */
+  gramsMax?: number;
+  /**
+   * Уточнение: «в брикете; натереть», «щепотка».
+   */
+  note?: string;
+  /**
+   * Можно не класть.
+   */
+  optional?: boolean;
 }
 /**
  * This interface was referenced by `Bake`'s JSON-Schema
