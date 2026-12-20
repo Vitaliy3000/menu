@@ -32,7 +32,13 @@
         { "item": "Бренд Pur Natur Biologische", "level": "dislike" },
         { "item": "Кварк", "level": "dislike", "note": "Вместо него — покупной йогурт" },
         { "item": "Греческий йогурт", "level": "dislike", "note": "Покупной йогурт — можно" },
-        { "item": "Овсянка", "level": "dislike" }
+        { "item": "Овсянка", "level": "never" },
+        { "item": "Соевый напиток Alpro", "level": "never" },
+        { "item": "Булгур", "level": "never" },
+        { "item": "Бурый рис", "level": "never" },
+        { "item": "Красная капуста с яблоком", "level": "never", "note": "Именно в сочетании" },
+        { "item": "Чечевица", "level": "never" },
+        { "item": "Нут", "level": "never" }
       ]
     }
   ],
