@@ -69,18 +69,36 @@ details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;f
 .note{font-size:14px;color:var(--soft)}
 ul.flags li{margin:.5em 0}
 .pill{display:inline-block;background:var(--yel);color:#1b1a17;border-radius:6px;padding:0 6px;font-weight:600;font-size:13px}
-@media(max-width:760px){.cal{grid-template-columns:repeat(2,minmax(0,1fr))}.wd{display:none}.cell{min-height:0}.mrow{grid-template-columns:7em minmax(0,1fr) 6.5em}}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}}
+.ask{border-top:0}.ask summary{font-size:16px;padding:0}.ask[open] summary{margin-bottom:6px}
+.dayhead{display:flex;align-items:center;gap:10px;margin-bottom:12px}.dayhead h3{margin:0;flex:1}
+.step{all:unset;cursor:pointer;flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--bg);border:1px solid var(--line);font:600 20px/1 Inter,sans-serif}
+.step:disabled{opacity:.3;cursor:default}.step:focus-visible{outline:3px solid var(--yel)}
+.day{scroll-margin-top:64px}.fold summary{font-size:15px}
+.pswitch,.phone-only{display:none}
+html{-webkit-tap-highlight-color:transparent}
+@media(max-width:760px){
+h1{font-size:28px}.top .intro{display:none}.phone-only{display:block}
+nav.scroll{position:sticky;top:0;z-index:5;background:var(--bg);gap:4px;padding:8px 12px;scrollbar-width:none}nav.scroll::-webkit-scrollbar{display:none}
+nav.scroll a{flex:none;padding:7px 12px;border-radius:999px;text-decoration:none}nav.scroll a.on{background:var(--ink);color:var(--bg)}
+body.tabbed section.band:not(.on){display:none}
+.cal{gap:4px}.cell{min-height:0;aspect-ratio:1;padding:0;align-items:center;justify-content:center}.cell .n{font-size:17px}
+.cell .tag,.cell .dn,.cell .l,.cell .b{display:none}
+.day{padding:14px}
+.pswitch{display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--line);width:max-content;margin:0 0 14px}
+.pswitch button{all:unset;cursor:pointer;padding:6px 18px;border-radius:999px;font-weight:600;font-size:15px}
+.pswitch button[aria-pressed=true]{background:var(--bg);box-shadow:0 1px 2px rgba(0,0,0,.15)}
+[data-p].off{display:none}.day [data-p]>h3,#macro h3,#micro h3{display:none}
+.mrow{grid-template-columns:7em minmax(0,1fr) 6.5em}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:flex;flex-wrap:wrap;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:0;text-align:start;white-space:normal}.stack td:first-child{flex:0 0 calc(100% - 6em);font-weight:600}.stack td:nth-child(4){flex:0 0 6em;text-align:end;order:1}.stack td:nth-child(n+2):not(:nth-child(4)){order:2;margin-right:10px;color:var(--soft)}.stack td:nth-child(3)::before{content:'× '}.stack td:nth-child(5)::before{content:'код '}}
 </style>
-<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <header class="band top"><div class="wrap">
 <a class="back" href="../">← Все подборки</a>
 <h1>Февраль 2027: The Butchery, рыба из Vis Winkel Online, остальное из AH</h1>
-<p>Подборка на 28 дней (1–28 февраля 2027, пн–вс) для двоих: проверенное меню с магазинами, цены обычные, запасы не учтены. Порции подобраны расчётом под каждого: КБЖУ в цели каждую неделю, клетчатка — каждый день, витамины и минералы — в среднем за неделю. Дня готовки нет: вечером собрать обед и переложить продукты из морозилки, на ужин разогреть и довести. Гарниры к ужину не варятся с нуля: пюре, рис-минутка, тост, чечевица из банки, свежая паста за 2–3 минуты, замороженные овощи AH — по времени с пачки.</p>
+<p class="intro">Подборка на 28 дней (1–28 февраля 2027, пн–вс) для двоих: проверенное меню с магазинами, цены обычные, запасы не учтены. Порции подобраны расчётом под каждого: КБЖУ в цели каждую неделю, клетчатка — каждый день, витамины и минералы — в среднем за неделю. Дня готовки нет: вечером собрать обед и переложить продукты из морозилки, на ужин разогреть и довести. Гарниры к ужину не варятся с нуля: пюре, рис-минутка, тост, чечевица из банки, свежая паста за 2–3 минуты, замороженные овощи AH — по времени с пачки.</p>
 <div class="kpis" id="kpis"></div>
-<div class="ask"><b>Что дотюнить перед подготовкой и что уже учтено</b>
+<details class="ask" id="ask"><summary>Что дотюнить перед подготовкой и что уже учтено</summary>
 <ol>
 <li><b>Февраль — разнообразный: 13 ужинов из 28 — рыба и морепродукты.</b> Один заказ в Vis Winkel Online (Йерсеке), привозят 1 февраля вечером: мидии (2 фев), лингвине со скампи (3 фев), гребешки дважды, кальмар дважды, осьминог, дорада и скрей. Лосось AH — 4 ужина, по одному в неделю: без него в неделе не хватает омега-3. Треску AH убрал — скрей та же треска. Филе ягнёнка The Butchery — вместо одной утиной грудки; шпажки с креветками убраны. Вонголе убраны: €32 за сетку, в которой ≈ 180 г мяса, — паста теперь только со скампи. Что не зайдёт — отметьте, в марте уберу.</li>
 <li><b>Курица — из AH, французская, 2 звезды Beter Leven,</b> вместо Label Rouge The Butchery: филе ≈ 345 г и бёдра ≈ 360 г, по пачке на ужин, ≈ €17 в месяц дешевле. Приходит свежей с доставкой AH — сразу в морозилку, размораживать накануне, как всё мясо.</li>
@@ -92,19 +110,21 @@ ul.flags li{margin:.5em 0}
 <li><b>Таблетки — Solgar, без изменений.</b> Свете каждый день Woman Multiple (2 капсулы) и Calcium Citrate с D3, в пн и чт — Omega-3 Triple Strength. Виталию — D3 25 мкг каждый день и Man Multiple по понедельникам. В мультивитаминах есть травяные экстракты: если пьёте лекарства от давления, сахара или разжижающие кровь, уточните у врача.</li>
 <li><b>Блюда The Butchery вы ещё не пробовали.</b> У рагу Black Angus и утиной грудки не указаны ни Beter Leven, ни происхождение — по вашим правилам это можно, только если вы уверены в качестве. Посмотрите, когда будет время.</li>
 <li><b>Время — <span id="timeq"></span> в месяц</b> при пределе 15 ч. Новое: разобрать рыбу по пакетам при получении (15 мин), кубики соуса jus (5 мин), мидии — 15 минут рук.</li>
-</ol></div>
+</ol></details>
 </div></header>
-<nav class="scroll"><a href="#calendar">Календарь</a><a href="#norms">КБЖУ и клетчатка</a><a href="#micros">Витамины и минералы</a><a href="#orders">Заказы</a><a href="#money">Деньги и время</a><a href="#how">Как это работает</a></nav>
+<nav class="scroll"><a href="#calendar">Календарь</a><a href="#norms">КБЖУ</a><a href="#micros">Витамины</a><a href="#orders">Заказы</a><a href="#money">Деньги и время</a><a href="#how">Как устроено</a></nav>
 
 <section class="band" id="calendar"><div class="wrap">
-<h2>Календарь: ужин крупно, под ним обед и завтрак</h2>
-<p class="note">Цвет — основной белок ужина: рыба, говядина, свинина, птица, баранина. Нажмите на день: граммовки на каждого, как довести обед и ужин, что сделать вечером.</p>
+<h2>Календарь</h2>
+<p class="note">Цвет — основной белок ужина. Нажмите на день: что на завтрак, обед и ужин, граммовки на каждого, как довести обед и ужин, что сделать вечером.</p>
+<div class="key" id="kinds"></div>
 <div class="cal" id="cal"></div>
 <div class="day" id="day" aria-live="polite"></div>
 </div></section>
 
 <section class="band" id="norms" style="background:var(--card)"><div class="wrap">
 <h2>КБЖУ в цели каждую неделю</h2>
+<div class="pswitch"></div>
 <p class="note">Цели: Виталий 2500 ккал ±3 %, белок ≥ 180 г; Света 1600 ккал ±3 %, белок ≤ 95 г в каждый день. Жиры 20–35 % энергии, углеводы ≥ 40 %, насыщенные жиры &lt; 10 %, соль ≤ 6 г.</p>
 <div class="two" id="macro"></div>
 <h3 style="margin-top:28px">Клетчатка по дням, % от нормы 3,4 г на МДж</h3>
@@ -113,6 +133,7 @@ ul.flags li{margin:.5em 0}
 
 <section class="band" id="micros"><div class="wrap">
 <h2>Витамины и минералы: худшая неделя месяца</h2>
+<div class="pswitch"></div>
 <div class="key"><span><i style="background:var(--red)"></i>из еды</span><span><i style="background:var(--yel)"></i>добавляют таблетки</span><span><i style="background:var(--ink);width:2px"></i>норма</span></div>
 <div class="two" id="micro"></div>
 <p class="note">Нормы Gezondheidsraad 2018 / EFSA для 19–50 лет: Света — женщина, Виталий — мужчина. Йод — оценка: в USDA его нет, взяты типичные значения для NL (хлеб на йодированной соли, треска и морепродукты, яйца, молочное) и этикетка LoSalt с йодом (5 мг на 100 г).</p>
@@ -158,6 +179,25 @@ const dayMonth = iso => new Date(iso + 'T00:00:00').toLocaleDateString('ru', {da
 const KINDNAME = {fish: 'рыба', beef: 'говядина', pork: 'свинина', poultry: 'птица', lamb: 'баранина'};
 const short = s => s.replace(/ с .*/, '');
 const PEOPLE = D.people.map(p => [p.id, p.name]);
+const WD = ['пн','вт','ср','чт','пт','сб','вс'];
+const phone = matchMedia('(max-width: 760px)');
+
+const PERSON_KEY = 'menu:collection-person';
+const saved = localStorage.getItem(PERSON_KEY);
+let who = PEOPLE.some(([p]) => p === saved) ? saved : PEOPLE[0][0];
+const switchHtml = () => PEOPLE.map(([p, n]) => `<button data-who="${p}" aria-pressed="${p === who}">${esc(n)}</button>`).join('');
+function applyWho() {
+  for (const el of document.querySelectorAll('[data-p]')) el.classList.toggle('off', el.dataset.p !== who);
+  for (const b of document.querySelectorAll('[data-who]')) b.setAttribute('aria-pressed', b.dataset.who === who);
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-who]');
+  if (!b) return;
+  who = b.dataset.who;
+  localStorage.setItem(PERSON_KEY, who);
+  applyWho();
+});
+for (const s of document.querySelectorAll('.pswitch')) s.innerHTML = switchHtml();
 
 const sum = ls => ls.reduce((a, l) => a + l.cost, 0);
 const minutes = D.time.tasks.reduce((a, t) => a + t.minutes, 0);
@@ -173,11 +213,14 @@ document.getElementById('kpis').innerHTML = [
 ].map(([b, s]) => `<div class="kpi"><b>${b}</b><span>${s}</span></div>`).join('');
 
 const cal = document.getElementById('cal');
-cal.innerHTML = ['пн','вт','ср','чт','пт','сб','вс'].map(w => `<div class="wd">${w}</div>`).join('') +
+cal.innerHTML = WD.map(w => `<div class="wd">${w}</div>`).join('') +
   D.days.map((d, i) => {
     const k = d.dinner.kind;
-    return `<button class="cell ${k}" data-i="${i}" aria-pressed="false"><span class="n">${d.day} <span class="tag">${d.weekday} · ${KINDNAME[k]}</span></span><span class="dn">${esc(d.dinner.name)}</span><span class="l">Обед: ${esc(short(d.lunch.name))}</span><span class="b">Завтрак: ${esc(short(d.breakfast.name))}</span></button>`;
+    const col = i === 0 ? ` style="grid-column-start:${WD.indexOf(d.weekday) + 1}"` : '';
+    return `<button class="cell ${k}" data-i="${i}" aria-pressed="false"${col}><span class="n">${d.day} <span class="tag">${d.weekday} · ${KINDNAME[k]}</span></span><span class="dn">${esc(d.dinner.name)}</span><span class="l">Обед: ${esc(short(d.lunch.name))}</span><span class="b">Завтрак: ${esc(short(d.breakfast.name))}</span></button>`;
   }).join('');
+const kinds = new Set(D.days.map(d => d.dinner.kind));
+document.getElementById('kinds').innerHTML = Object.keys(KINDNAME).filter(k => kinds.has(k)).map(k => `<span><i class="${k}"></i>${KINDNAME[k]}</span>`).join('');
 
 const rows = items => items.map(it => `<tr><td>${esc(it.food)}</td><td>${it.grams} г</td></tr>`).join('');
 const pillRows = pills => pills.map(it => `<tr><td>${esc(it.name)}</td><td>${esc(it.dose)}</td></tr>`).join('');
@@ -186,24 +229,39 @@ function person(d, p, name) {
   const meals = [['Завтрак', d.breakfast], ['Обед', d.lunch], ['Ужин', d.dinner]];
   const body = meals.map(([h, m]) => `<div class="meal"><h4>${h}: ${esc(m.name)}</h4><table>${rows(m.portions[p])}${h === 'Завтрак' ? pillRows(d.pills[p]) : ''}</table></div>`).join('') +
     d.snacks[p].map(s => s.items.length ? `<div class="meal"><h4>${esc(s.slot)}</h4><table>${rows(s.items)}</table></div>` : '').join('');
-  return `<div><h3>${esc(name)}</h3>${body}<p class="tot">За день: ${t.kcal} ккал, белок ${t.protein} г, клетчатка ${t.fiber} г при норме ${t.fiberNorm} г</p></div>`;
+  return `<div data-p="${p}"><h3>${esc(name)}</h3>${body}<p class="tot">За день: ${t.kcal} ккал, белок ${t.protein} г, клетчатка ${t.fiber} г при норме ${t.fiberNorm} г</p></div>`;
 }
+const dayEl = document.getElementById('day');
+const list = (tag, items) => `<${tag}>${items.map(s => `<li>${esc(s)}</li>`).join('')}</${tag}>`;
+let cur = 0;
 function show(i) {
+  cur = i;
   const d = D.days[i];
   for (const c of cal.querySelectorAll('.cell')) c.setAttribute('aria-pressed', c.dataset.i == i);
-  const how = [['Обед', d.lunch], ['Ужин', d.dinner]].map(([h, m]) => `<div class="meal"><h4>${h}: как довести</h4><ol>${m.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol></div>`).join('');
-  const eve = d.evening.length ? `<div class="meal"><h4>Вечером</h4><ul>${d.evening.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>` : '';
-  document.getElementById('day').innerHTML = `<h3>${dayMonth(d.date)}, ${d.weekday}</h3><div class="two">${PEOPLE.map(([p, n]) => person(d, p, n)).join('')}</div><div class="two">${how}</div>${eve}`;
+  const fold = (title, body) => `<details class="fold"${phone.matches ? '' : ' open'}><summary>${title}</summary>${body}</details>`;
+  const how = [['Обед', d.lunch], ['Ужин', d.dinner]].map(([h, m]) => fold(`${h}: как довести`, list('ol', m.steps))).join('');
+  const eve = d.evening.length ? fold('Вечером', list('ul', d.evening)) : '';
+  const step = (dir, label, off) => `<button class="step" data-step="${dir}" aria-label="${label}"${off ? ' disabled' : ''}>${dir < 0 ? '‹' : '›'}</button>`;
+  dayEl.innerHTML = `<div class="dayhead">${step(-1, 'Предыдущий день', i === 0)}<h3>${dayMonth(d.date)}, ${d.weekday} · ${KINDNAME[d.dinner.kind]}</h3>${step(1, 'Следующий день', i === D.days.length - 1)}</div><div class="pswitch">${switchHtml()}</div><div class="two">${PEOPLE.map(([p, n]) => person(d, p, n)).join('')}</div><div class="two">${how}</div>${eve}`;
+  applyWho();
 }
 cal.addEventListener('click', e => { const c = e.target.closest('.cell'); if (c) show(+c.dataset.i); });
-show(0);
+dayEl.addEventListener('click', e => {
+  const b = e.target.closest('.step');
+  if (!b) return;
+  show(cur + +b.dataset.step);
+  if (dayEl.getBoundingClientRect().top < 0) dayEl.scrollIntoView();
+});
+show(Math.max(0, D.days.findIndex(d => d.date === new Date().toLocaleDateString('sv'))));
 
 const ok = (v, r) => `<span class="${inRange(v, r) ? 'ok' : 'bad'}">${v}</span>`;
+const METRICS = [['ккал', 'kcal'], ['белок, г', 'protein'], ['жиры, %', 'fatPct'], ['насыщ. жиры, %', 'satFatPct'], ['углеводы, %', 'carbsPct'], ['соль, г', 'saltG'], ['клетчатка, г', 'fiberG']];
 document.getElementById('macro').innerHTML = PEOPLE.map(([p, n]) => {
-  const t = D.targets[p];
-  return `<div><h3>${esc(n)}</h3><div class="scroll"><table class="t"><thead><tr><th>Неделя</th><th>ккал</th><th>белок, г</th><th>жиры, %</th><th>насыщ., %</th><th>углев., %</th><th>соль, г</th><th>клетч., г</th></tr></thead><tbody>${
-    D.weeks[p].map((w, i) => `<tr><td>${i + 1}</td><td>${ok(w.kcal, t.kcal)}</td><td>${ok(w.protein, t.protein)}</td><td>${ok(w.fatPct, t.fatPct)}</td><td>${ok(w.satFatPct, t.satFatPct)}</td><td>${ok(w.carbsPct, t.carbsPct)}</td><td>${ok(w.saltG, t.saltG)}</td><td>${w.fiberG}</td></tr>`).join('')
-  }</tbody></table></div></div>`;
+  const t = D.targets[p], ws = D.weeks[p];
+  const cell = (k, v) => t[k] ? ok(v, t[k]) : v;
+  return `<div data-p="${p}"><h3>${esc(n)}</h3><table class="t"><thead><tr><th>Неделя</th>${ws.map((_, i) => `<th>${i + 1}</th>`).join('')}</tr></thead><tbody>${
+    METRICS.map(([label, k]) => `<tr><td>${label}</td>${ws.map(w => `<td>${cell(k, w[k])}</td>`).join('')}</tr>`).join('')
+  }</tbody></table></div>`;
 }).join('');
 
 document.getElementById('fiber').innerHTML = PEOPLE.map(([p, n]) => {
@@ -211,12 +269,12 @@ document.getElementById('fiber').innerHTML = PEOPLE.map(([p, n]) => {
   const top = Math.max(...v) * 1.05;
   const minv = Math.min(...v);
   const low = v.filter(x => x < 100).length;
-  return `<div><h3>${esc(n)}: минимум ${Math.round(minv)} % нормы${low ? `, ниже нормы ${low} дн.` : ''}</h3><div class="bars">${v.map((x, i) => `<i${x < 100 ? ' class="lo"' : ''} style="height:${(100 * x / top).toFixed(1)}%" title="${dayMonth(D.days[i].date)}: ${Math.round(x)} %"></i>`).join('')}<div class="norm" style="bottom:${(100 * 100 / top).toFixed(1)}%"><span>норма</span></div></div><p class="note">${dayMonth(D.days[0].date)} — ${dayMonth(D.days[D.days.length - 1].date)}</p></div>`;
+  return `<div data-p="${p}"><h3>${esc(n)}: минимум ${Math.round(minv)} % нормы${low ? `, ниже нормы ${low} дн.` : ''}</h3><div class="bars">${v.map((x, i) => `<i${x < 100 ? ' class="lo"' : ''} style="height:${(100 * x / top).toFixed(1)}%" title="${dayMonth(D.days[i].date)}: ${Math.round(x)} %"></i>`).join('')}<div class="norm" style="bottom:${(100 * 100 / top).toFixed(1)}%"><span>норма</span></div></div><p class="note">${dayMonth(D.days[0].date)} — ${dayMonth(D.days[D.days.length - 1].date)}</p></div>`;
 }).join('');
 
 document.getElementById('micro').innerHTML = PEOPLE.map(([p, n]) => {
   const top = 300;
-  return `<div><h3>${esc(n)}</h3>${D.micros[p].map(r => {
+  return `<div data-p="${p}"><h3>${esc(n)}</h3>${D.micros[p].map(r => {
     const f = Math.max(0, Math.min(r.fromFood, top)), a = Math.min(r.withPills, top);
     return `<div class="mrow"><span>${esc(r.name)}</span><span class="track"><i class="a" style="width:${(100 * a / top).toFixed(1)}%"></i><i class="f" style="width:${(100 * f / top).toFixed(1)}%"></i><span class="line" style="left:${(100 * 100 / top).toFixed(1)}%"></span></span><span class="${r.withPills < 100 ? 'bad' : ''}">${r.withPills > 300 ? '&gt; 300' : r.withPills} %${r.fromFood < 100 ? ` <span class="pill">еда ${Math.max(0, r.fromFood)} %</span>` : ''}</span></div>`;
   }).join('')}</div>`;
@@ -242,6 +300,33 @@ document.getElementById('costh').textContent = `${eur(D.budget.used)} по ра�
 bars('cost', [...D.budget.byShop.map(s => [s.shop, s.euro]).sort((x, y) => y[1] - x[1]), ['Остаток бюджета', D.budget.limit - D.budget.used]], eur);
 document.getElementById('timeh').textContent = `${hours(minutes)} рук за всё время`;
 bars('time', D.time.tasks.map(t => [t.task, t.minutes]), v => `${v} мин`);
+applyWho();
+
+document.getElementById('ask').open = !phone.matches;
+const intro = document.querySelector('.top .intro').cloneNode(true);
+intro.className = 'phone-only';
+document.querySelector('#how h2').after(intro);
+
+// На телефоне разделы — вкладки: виден один, меню прилипает сверху.
+const nav = document.querySelector('nav.scroll');
+const sections = [...document.querySelectorAll('section.band')];
+function openTab(id) {
+  for (const s of sections) s.classList.toggle('on', s.id === id);
+  for (const a of nav.querySelectorAll('a')) a.classList.toggle('on', a.hash === `#${id}`);
+  const a = nav.querySelector('a.on');
+  nav.scrollLeft = a.offsetLeft - (nav.clientWidth - a.offsetWidth) / 2;
+}
+nav.addEventListener('click', e => {
+  const a = e.target.closest('a');
+  if (!a || !phone.matches) return;
+  e.preventDefault();
+  openTab(a.hash.slice(1));
+  history.replaceState(null, '', a.hash);
+  const top = document.querySelector('header').offsetHeight;
+  if (scrollY > top) scrollTo(0, top);
+});
+document.body.classList.add('tabbed');
+openTab(sections.some(s => `#${s.id}` === location.hash) ? location.hash.slice(1) : sections[0].id);
 }
 </script>
 </body>
