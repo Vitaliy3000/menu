@@ -9,6 +9,7 @@ import type { Recipe } from '../types/recipe.gen.ts';
 import type { Bake } from '../types/bake.gen.ts';
 import type { Baking } from '../types/baking.gen.ts';
 import type { Foods } from '../types/foods.gen.ts';
+import type { Collection } from '../types/collection.gen.ts';
 import { typograph } from '../lib/format.ts';
 
 const collator = new Intl.Collator('ru');
@@ -61,6 +62,20 @@ let foodsCatalog: Promise<Foods> | undefined;
 export function loadFoods(): Promise<Foods> {
   foodsCatalog ??= Object.values(foodsLoaders)[0]!().then(polish);
   return foodsCatalog;
+}
+
+const collectionLoaders = import.meta.glob<Collection>('/data/collections/*.json', { import: 'default' });
+let collectionList: Promise<Collection[]> | undefined;
+export const collectionCount = Object.keys(collectionLoaders).length;
+
+/** Подборки (data/collections) в порядке файлов. Тяжёлые — у каждой все дни с шагами, — поэтому отдельными чанками. */
+export function loadCollections(): Promise<Collection[]> {
+  collectionList ??= Promise.all(
+    Object.entries(collectionLoaders)
+      .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
+      .map(([, load]) => load().then(polish)),
+  );
+  return collectionList;
 }
 
 const recipeById = new Map(recipes.map((r) => [r.id, r]));

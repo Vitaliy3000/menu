@@ -1,0 +1,366 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Collection",
+  "description": "Подборка — проверенное меню на несколько недель для всех приёмов пищи: блюда, порции под КБЖУ каждого человека, магазины и заказы, шаги на каждый день. Цены обычные, без акций, запасы дома не учтены: перед готовкой подборку дотюнивают под акции и запасы и делают из неё техкарту на конкретное время. Самостоятельная сущность: ни на что не ссылается. Страница подборки — свой HTML-шаблон data/collections/<id>.html, в который при сборке подставляются эти данные.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "title", "summary", "audience", "start", "people", "targets", "budget", "time", "orders", "beforeStart", "days", "weeks", "micros", "sides", "containers"],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Путь к схеме для подсказок в редакторе. На сайт не влияет."
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "minLength": 2,
+      "maxLength": 80,
+      "description": "Уникальный идентификатор и часть URL. Совпадает с именем файла без .json и с именем шаблона страницы <id>.html."
+    },
+    "title": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 100,
+      "description": "Название подборки: месяц, под который её считали, и откуда продукты."
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 400,
+      "description": "Что за меню и в чём его логика. 1–2 предложения."
+    },
+    "audience": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 120,
+      "description": "Для кого и на какой срок: «Виталий и Света, все приёмы пищи, 28 дней пн–вс»."
+    },
+    "start": {
+      "type": "string",
+      "format": "date",
+      "description": "Первый день, на даты которого посчитана подборка (понедельник). При подготовке техкарты на другое время даты сдвигаются."
+    },
+    "people": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/Person" },
+      "description": "Кто ест. Их id — ключи во всех разбивках по людям."
+    },
+    "targets": {
+      "type": "object",
+      "propertyNames": { "$ref": "#/$defs/PersonId" },
+      "additionalProperties": { "$ref": "#/$defs/Targets" },
+      "description": "Цели КБЖУ каждого в среднем за неделю."
+    },
+    "budget": { "$ref": "#/$defs/Budget" },
+    "time": { "$ref": "#/$defs/Time" },
+    "orders": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["month", "weekly"],
+      "properties": {
+        "month": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/Order" },
+          "description": "Заказы один раз на всю подборку: мясо, рыба, витамины, протеин."
+        },
+        "weekly": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/Order" },
+          "description": "Еженедельные закупки по порядку недель."
+        }
+      }
+    },
+    "beforeStart": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 3 },
+      "description": "Что сделать до первого дня: разбор заказов, заморозка, первые обеды."
+    },
+    "days": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/Day" },
+      "description": "Дни по порядку."
+    },
+    "weeks": {
+      "type": "object",
+      "propertyNames": { "$ref": "#/$defs/PersonId" },
+      "additionalProperties": {
+        "type": "array",
+        "items": { "$ref": "#/$defs/Week" }
+      },
+      "description": "КБЖУ каждого в среднем за день по неделям."
+    },
+    "micros": {
+      "type": "object",
+      "propertyNames": { "$ref": "#/$defs/PersonId" },
+      "additionalProperties": {
+        "type": "array",
+        "items": { "$ref": "#/$defs/Micro" }
+      },
+      "description": "Витамины и минералы: процент нормы в худшую неделю."
+    },
+    "sides": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/Side" },
+      "description": "Сколько раз за подборку повторяется каждый гарнир в обедах и ужинах."
+    },
+    "containers": {
+      "type": "object",
+      "propertyNames": { "$ref": "#/$defs/PersonId" },
+      "additionalProperties": {
+        "type": "array",
+        "items": { "$ref": "#/$defs/Container" }
+      },
+      "description": "Одноразовые контейнеры под обеды за всю подборку."
+    }
+  },
+  "$defs": {
+    "PersonId": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "id человека из people — ключ в разбивках по людям."
+    },
+    "Person": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name"],
+      "properties": {
+        "id": { "$ref": "#/$defs/PersonId", "description": "Как в справочнике кухни: «vitaly»." },
+        "name": { "type": "string", "minLength": 1, "maxLength": 40 }
+      }
+    },
+    "Range": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "min": { "type": "number", "minimum": 0 },
+        "max": { "type": "number", "minimum": 0 }
+      },
+      "description": "Допустимый диапазон; без min или max — граница только с одной стороны."
+    },
+    "Targets": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kcal", "protein", "fatPct", "satFatPct", "carbsPct", "saltG"],
+      "properties": {
+        "kcal": { "$ref": "#/$defs/Range", "description": "Калории в день." },
+        "protein": { "$ref": "#/$defs/Range", "description": "Белок, г в день." },
+        "fatPct": { "$ref": "#/$defs/Range", "description": "Жиры, % калорий." },
+        "satFatPct": { "$ref": "#/$defs/Range", "description": "Насыщенные жиры, % калорий." },
+        "carbsPct": { "$ref": "#/$defs/Range", "description": "Углеводы, % калорий." },
+        "saltG": { "$ref": "#/$defs/Range", "description": "Соль, г в день." }
+      }
+    },
+    "Budget": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["limit", "used", "pay", "byShop"],
+      "properties": {
+        "limit": { "type": "number", "exclusiveMinimum": 0, "description": "Бюджет на всю подборку, €." },
+        "used": { "type": "number", "minimum": 0, "description": "Стоимость по расходу: цена за кг × сколько съедено. Сумма byShop." },
+        "pay": { "type": "number", "minimum": 0, "description": "К оплате целыми упаковками — сумма всех заказов. Разница с used остаётся запасом." },
+        "byShop": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["shop", "euro"],
+            "properties": {
+              "shop": { "type": "string", "minLength": 1 },
+              "euro": { "type": "number", "minimum": 0 }
+            }
+          },
+          "description": "Стоимость по расходу по магазинам."
+        }
+      }
+    },
+    "Time": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["limitHours", "tasks"],
+      "properties": {
+        "limitHours": { "type": "number", "exclusiveMinimum": 0, "description": "Предел времени рук на всю подборку, ч." },
+        "tasks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["task", "minutes"],
+            "properties": {
+              "task": { "type": "string", "minLength": 2 },
+              "minutes": { "type": "number", "minimum": 0 }
+            }
+          },
+          "description": "Время рук по видам работ за всю подборку."
+        }
+      }
+    },
+    "Order": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["shop", "when", "lines"],
+      "properties": {
+        "shop": { "type": "string", "minLength": 1 },
+        "when": { "type": "string", "minLength": 2, "description": "Когда должен прийти: «к 29 января», «1 февраля, 17–22 ч»." },
+        "lines": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/OrderLine" } }
+      }
+    },
+    "OrderLine": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["product", "size", "packs", "cost", "ref"],
+      "properties": {
+        "product": { "type": "string", "minLength": 2, "description": "Название, как в магазине." },
+        "size": { "type": "string", "minLength": 1, "description": "Упаковка, как в магазине: «450 g», «ca. 345 g»." },
+        "packs": { "type": "integer", "minimum": 1 },
+        "cost": { "type": "number", "minimum": 0, "description": "packs × цена упаковки без акций, €." },
+        "ref": { "type": "string", "minLength": 1, "description": "Код товара в магазине: webshopId AH, slug The Butchery." }
+      }
+    },
+    "Portion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["food", "grams"],
+      "properties": {
+        "food": { "type": "string", "minLength": 2, "description": "Продукт так, как его узнают: «гауда», «бурый рис (готовый)»." },
+        "grams": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    },
+    "Meal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["dish", "name", "steps", "portions"],
+      "properties": {
+        "dish": { "type": "string", "pattern": "^[a-z0-9_]+$", "description": "Код блюда в модели подборки; одинаковые блюда в разные дни — один код." },
+        "name": { "type": "string", "minLength": 2 },
+        "kind": {
+          "enum": ["fish", "beef", "pork", "poultry", "lamb"],
+          "description": "Главный белок ужина — цвет дня в календаре. У завтраков и обедов нет."
+        },
+        "steps": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 3 },
+          "description": "Как довести: разогрев обеда, шаги ужина с граммами и посудой. У завтраков пусто."
+        },
+        "portions": {
+          "type": "object",
+      "propertyNames": { "$ref": "#/$defs/PersonId" },
+          "additionalProperties": { "type": "array", "items": { "$ref": "#/$defs/Portion" } },
+          "description": "Что в тарелке у каждого, граммы."
+        }
+      }
+    },
+    "Day": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["day", "date", "weekday", "breakfast", "lunch", "dinner", "snacks", "pills", "totals", "evening"],
+      "properties": {
+        "day": { "type": "integer", "minimum": 1, "description": "Номер дня с 1." },
+        "date": { "type": "string", "format": "date" },
+        "weekday": { "enum": ["пн", "вт", "ср", "чт", "пт", "сб", "вс"] },
+        "breakfast": { "$ref": "#/$defs/Meal" },
+        "lunch": { "$ref": "#/$defs/Meal" },
+        "dinner": { "$ref": "#/$defs/Meal" },
+        "snacks": {
+          "type": "object",
+      "propertyNames": { "$ref": "#/$defs/PersonId" },
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["slot", "items"],
+              "properties": {
+                "slot": { "type": "string", "minLength": 2, "description": "Когда: «Перекус после завтрака», «Вечером дома»." },
+                "items": { "type": "array", "items": { "$ref": "#/$defs/Portion" } }
+              }
+            }
+          },
+          "description": "Перекусы каждого по времени дня."
+        },
+        "pills": {
+          "type": "object",
+      "propertyNames": { "$ref": "#/$defs/PersonId" },
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["name", "dose"],
+              "properties": {
+                "name": { "type": "string", "minLength": 2 },
+                "dose": { "type": "string", "minLength": 1 }
+              }
+            }
+          },
+          "description": "Витамины в этот день, с завтраком."
+        },
+        "totals": {
+          "type": "object",
+      "propertyNames": { "$ref": "#/$defs/PersonId" },
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["kcal", "protein", "fiber", "fiberNorm"],
+            "properties": {
+              "kcal": { "type": "number", "minimum": 0 },
+              "protein": { "type": "number", "minimum": 0, "description": "г" },
+              "fiber": { "type": "number", "minimum": 0, "description": "г" },
+              "fiberNorm": { "type": "number", "minimum": 0, "description": "Норма клетчатки на калории этого дня, г." }
+            }
+          },
+          "description": "Итог дня у каждого."
+        },
+        "evening": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 3 },
+          "description": "Что сделать вечером на следующие дни: заказы, обеды, разморозка."
+        }
+      }
+    },
+    "Week": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kcal", "protein", "fatPct", "satFatPct", "carbsPct", "saltG", "fiberG"],
+      "properties": {
+        "kcal": { "type": "number", "minimum": 0 },
+        "protein": { "type": "number", "minimum": 0, "description": "г" },
+        "fatPct": { "type": "number", "minimum": 0, "description": "% калорий" },
+        "satFatPct": { "type": "number", "minimum": 0, "description": "% калорий" },
+        "carbsPct": { "type": "number", "minimum": 0, "description": "% калорий" },
+        "saltG": { "type": "number", "minimum": 0 },
+        "fiberG": { "type": "number", "minimum": 0 }
+      }
+    },
+    "Micro": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "withPills", "fromFood"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "withPills": { "type": "number", "description": "% нормы вместе с витаминами в худшую неделю." },
+        "fromFood": { "type": "number", "description": "% нормы только из еды в ту же неделю." }
+      }
+    },
+    "Side": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["side", "meals"],
+      "properties": {
+        "side": { "type": "string", "minLength": 2 },
+        "meals": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "Container": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "count"],
+      "properties": {
+        "name": { "type": "string", "minLength": 2 },
+        "count": { "type": "integer", "minimum": 1 }
+      }
+    }
+  }
+}

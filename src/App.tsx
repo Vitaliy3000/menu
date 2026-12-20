@@ -5,6 +5,7 @@ import { getBake, getPlan, getRecipe } from './data/index.ts';
 import { match, useLocation } from './lib/router.tsx';
 import { BakePage } from './pages/BakePage.tsx';
 import { BakingPage } from './pages/BakingPage.tsx';
+import { CollectionsPage } from './pages/CollectionsPage.tsx';
 import { FoodsPage } from './pages/FoodsPage.tsx';
 import { KitchenPage } from './pages/KitchenPage.tsx';
 import { NotFoundPage } from './pages/NotFoundPage.tsx';
@@ -29,6 +30,7 @@ const notFound = { title: 'Страница не найдена', view: <NotFoun
 function route(path: string): { title: string | null; view: JSX.Element } {
   if (path === '/') return { title: null, view: <RecipesPage /> };
   if (path === '/plans') return { title: 'Техкарты', view: <PlansPage /> };
+  if (path === '/collections') return { title: 'Подборки', view: <CollectionsPage /> };
   if (path === '/kitchen') return { title: 'Кухня', view: <KitchenPage /> };
   if (path === '/baking') return { title: 'Выпечка', view: <BakingPage /> };
   if (path === '/foods') return { title: 'Продукты и блюда', view: <FoodsPage /> };

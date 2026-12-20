@@ -5,13 +5,15 @@
  *  - после сборки кладёт index.html в папку каждого маршрута (recipes/<id>/, plans/<id>/, baking/<id>/),
  *    чтобы прямые ссылки на GitHub Pages отдавались с кодом 200 и правильными <title>/description,
  *    а 404.html ловит всё остальное;
- *  - публикует справочник кухни и схемы как обычные файлы (kitchen.json, schemas/*.json),
- *    чтобы их можно было отдать LLM по ссылке при составлении техкарт.
+ *  - публикует справочник кухни, подборки и схемы как обычные файлы (kitchen.json, collections/*.json, schemas/*.json),
+ *    чтобы их можно было отдать LLM по ссылке при составлении техкарт;
+ *  - собирает страницу каждой подборки (collections/<id>/) из её HTML-шаблона и данных.
  */
-import { copyFile, mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join, relative, resolve } from 'node:path';
 import type { Plugin, ResolvedConfig, ViteDevServer } from 'vite';
-import { formatIssue, KITCHEN_FILE, validateProject, type DataSet, type Issue } from './data-validation.ts';
+import { collectionPath, renderCollectionPage } from './collection-page.ts';
+import { DATA_DIRS, formatIssue, KITCHEN_FILE, validateProject, type DataSet, type Issue } from './data-validation.ts';
 
 export const SITE_NAME = 'Меню';
 const SITE_DESCRIPTION = 'Рецепты и техкарты дней готовки.';
@@ -22,7 +24,17 @@ async function publishedFiles(root: string): Promise<Map<string, string>> {
   for (const name of await readdir(join(root, 'schemas'))) {
     if (name.endsWith('.json')) files.set(`schemas/${name}`, `schemas/${name}`);
   }
+  for (const name of await readdir(join(root, DATA_DIRS.collections))) {
+    if (name.endsWith('.json')) files.set(`collections/${name}`, `${DATA_DIRS.collections}/${name}`);
+  }
   return files;
+}
+
+/** Текст опубликованного файла: ссылка $schema — относительно его места на сайте, а не в репозитории. */
+async function publishedText(root: string, target: string, source: string): Promise<string> {
+  const text = await readFile(join(root, source), 'utf8');
+  const up = '../'.repeat(target.split('/').length - 1);
+  return text.replace(/("\$schema": ")(?:\.\.\/)+schemas\//, `$1${up}schemas/`);
 }
 
 interface PageMeta {
@@ -86,13 +98,19 @@ export function menuData(): Plugin {
         setTimeout(sendErrors, 300);
       };
 
-      // В dev отдаём те же файлы, что попадут в сборку.
+      // В dev отдаём те же файлы и страницы подборок, что попадут в сборку.
       server.middlewares.use(async (req, res, next) => {
         const path = decodeURIComponent((req.url ?? '').split('?')[0]!).replace(config.base, '');
+        const collection = data?.collections.find((c) => path.replace(/index\.html$/, '') === collectionPath(c.id));
+        if (collection) {
+          res.setHeader('Content-Type', 'text/html; charset=utf-8');
+          res.end(await renderCollectionPage(config.root, collection));
+          return;
+        }
         const source = (await publishedFiles(config.root)).get(path);
         if (!source) return next();
         res.setHeader('Content-Type', 'application/json; charset=utf-8');
-        res.end(await readFile(join(config.root, source)));
+        res.end(await publishedText(config.root, path, source));
       });
 
       server.watcher.on('change', revalidate);
@@ -110,6 +128,7 @@ export function menuData(): Plugin {
         { path: 'plans/', title: 'Техкарты', description: 'Готовые планы дней готовки под конкретные объёмы и технику.' },
         { path: 'kitchen/', title: 'Кухня', description: 'Справочник для техкарт: кто что не ест, оборудование, хранение, излишки.' },
         { path: 'baking/', title: 'Выпечка', description: 'Хлеб и пицца: формулы в пекарских процентах, режимы, заметки с пробных выпечек.' },
+        { path: 'collections/', title: 'Подборки', description: 'Проверенные меню на месяц с магазинами: перед готовкой их дотюнивают под акции и запасы.' },
         { path: 'foods/', title: 'Продукты и блюда', description: 'Как продукты, части блюд и блюда переносят домашнюю заморозку: оценка 0–100, что теряется и как вернуть.' },
         ...data.recipes.map((r) => ({ path: `recipes/${r.id}/`, title: r.title, description: r.description })),
         ...data.plans.map((p) => ({ path: `plans/${p.id}/`, title: p.title, description: p.summary })),
@@ -124,19 +143,22 @@ export function menuData(): Plugin {
         }),
       );
       await writeFile(join(outDir, '404.html'), withMeta(template, 'Страница не найдена', SITE_DESCRIPTION));
+      await Promise.all(
+        data.collections.map(async (c) => {
+          const file = join(outDir, collectionPath(c.id), 'index.html');
+          await mkdir(dirname(file), { recursive: true });
+          await writeFile(file, await renderCollectionPage(config.root, c));
+        }),
+      );
 
       const files = await publishedFiles(config.root);
       for (const [target, source] of files) {
         await mkdir(dirname(join(outDir, target)), { recursive: true });
-        if (target === 'kitchen.json') {
-          // На сайте схема лежит рядом: schemas/kitchen.schema.json, а не ../schemas/.
-          const text = await readFile(join(config.root, source), 'utf8');
-          await writeFile(join(outDir, target), text.replace('"../schemas/', '"schemas/'));
-        } else {
-          await copyFile(join(config.root, source), join(outDir, target));
-        }
+        await writeFile(join(outDir, target), await publishedText(config.root, target, source));
       }
-      config.logger.info(`menu-data: ${pages.length} страниц + 404.html, файлы: ${[...files.keys()].join(', ')}`);
+      config.logger.info(
+        `menu-data: ${pages.length} страниц + 404.html, подборок: ${data.collections.length}, файлы: ${[...files.keys()].join(', ')}`,
+      );
     },
   };
 }

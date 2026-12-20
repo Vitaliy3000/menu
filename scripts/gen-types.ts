@@ -16,6 +16,7 @@ const targets = [
   { schema: 'schemas/bake.schema.json', out: 'src/types/bake.gen.ts' },
   { schema: 'schemas/baking.schema.json', out: 'src/types/baking.gen.ts' },
   { schema: 'schemas/foods.schema.json', out: 'src/types/foods.gen.ts' },
+  { schema: 'schemas/collection.schema.json', out: 'src/types/collection.gen.ts' },
 ];
 
 const check = process.argv.includes('--check');

@@ -19,6 +19,8 @@ import type { Kitchen } from '../src/types/kitchen.gen.ts';
 import type { Bake, BakeStage } from '../src/types/bake.gen.ts';
 import type { Baking } from '../src/types/baking.gen.ts';
 import type { Foods } from '../src/types/foods.gen.ts';
+import type { Collection } from '../src/types/collection.gen.ts';
+import { checkCollection } from './collection-validation.ts';
 import { doughGrams, expectedDough, flourGrams, inFinal } from '../src/lib/baking.ts';
 
 export type Severity = 'error' | 'warning';
@@ -39,6 +41,7 @@ export interface DataSet {
   bakes: Bake[];
   baking: Baking | null;
   foods: Foods | null;
+  collections: Collection[];
   issues: Issue[];
 }
 
@@ -52,6 +55,7 @@ export const DATA_DIRS = {
   recipes: 'data/recipes',
   plans: 'data/plans',
   bakes: 'data/bakes',
+  collections: 'data/collections',
 } as const;
 
 export const SCHEMA_FILES = {
@@ -61,6 +65,7 @@ export const SCHEMA_FILES = {
   bakes: 'schemas/bake.schema.json',
   baking: 'schemas/baking.schema.json',
   foods: 'schemas/foods.schema.json',
+  collections: 'schemas/collection.schema.json',
 } as const;
 
 /** Справочник кухни — один файл. */
@@ -77,21 +82,24 @@ type Kind = keyof typeof DATA_DIRS;
 /* ------------------------------------------------------------------ */
 
 export async function validateProject(root: string): Promise<DataSet> {
-  const [recipeSchema, planSchema, kitchenSchema, bakeSchema, bakingSchema, foodsSchema] = await Promise.all([
+  const [recipeSchema, planSchema, kitchenSchema, bakeSchema, bakingSchema, foodsSchema, collectionSchema] = await Promise.all([
     readJson(join(root, SCHEMA_FILES.recipes)),
     readJson(join(root, SCHEMA_FILES.plans)),
     readJson(join(root, SCHEMA_FILES.kitchen)),
     readJson(join(root, SCHEMA_FILES.bakes)),
     readJson(join(root, SCHEMA_FILES.baking)),
     readJson(join(root, SCHEMA_FILES.foods)),
+    readJson(join(root, SCHEMA_FILES.collections)),
   ]);
-  const [recipeFiles, planFiles, bakeFiles, kitchenFile, bakingFile, foodsFile] = await Promise.all([
+  const [recipeFiles, planFiles, bakeFiles, kitchenFile, bakingFile, foodsFile, collectionFiles, collectionPages] = await Promise.all([
     readSources(root, DATA_DIRS.recipes),
     readSources(root, DATA_DIRS.plans),
     readSources(root, DATA_DIRS.bakes),
     readSource(root, KITCHEN_FILE),
     readSource(root, BAKING_FILE),
     readSource(root, FOODS_FILE),
+    readSources(root, DATA_DIRS.collections),
+    readdir(join(root, DATA_DIRS.collections)),
   ]);
   return validateSources({
     recipeSchema,
@@ -106,6 +114,9 @@ export async function validateProject(root: string): Promise<DataSet> {
     bakingFile,
     foodsSchema,
     foodsFile,
+    collectionSchema,
+    collectionFiles,
+    collectionPages: collectionPages.filter((n) => n.endsWith('.html')),
   });
 }
 
@@ -153,6 +164,11 @@ export function validateSources(input: {
   foodsSchema?: object;
   /** null — файла нет. */
   foodsFile?: SourceFile | null;
+  /** Без схемы подборки не проверяются. */
+  collectionSchema?: object;
+  collectionFiles?: SourceFile[];
+  /** Имена HTML-шаблонов страниц подборок в data/collections. */
+  collectionPages?: string[];
 }): DataSet {
   const ajv = new Ajv2020({ allErrors: true, strict: true });
   addFormats(ajv);
@@ -184,6 +200,14 @@ export function validateSources(input: {
     ? parseReference(ajv.compile<Foods>(input.foodsSchema), input.foodsFile, FOODS_FILE, 'Нет каталога продуктов', checkFoods, issues)
     : null;
 
+  let collections: { doc: Collection; file: string }[] = [];
+  if (input.collectionSchema) {
+    collections = parseFiles(input.collectionFiles ?? [], ajv.compile<Collection>(input.collectionSchema), issues);
+    const pages = new Set(input.collectionPages);
+    for (const { doc, file } of collections) issues.push(...checkCollection(doc, file, pages));
+    issues.push(...checkUniqueTitles(collections));
+  }
+
   return {
     recipes: recipes.map((r) => r.doc),
     plans: plans.map((p) => p.doc),
@@ -191,6 +215,7 @@ export function validateSources(input: {
     bakes: bakes.map((b) => b.doc),
     baking,
     foods,
+    collections: collections.map((c) => c.doc),
     issues,
   };
 }

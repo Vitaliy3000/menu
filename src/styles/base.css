@@ -756,7 +756,8 @@ button.tag:hover {
   display: none;
 }
 
-.tabs button {
+.tabs button,
+.tabs a {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -769,7 +770,8 @@ button.tag:hover {
   white-space: nowrap;
 }
 
-.tabs button[aria-selected='true'] {
+.tabs button[aria-selected='true'],
+.tabs a[aria-current='page'] {
   background: var(--surface);
   color: var(--ink);
   box-shadow: 0 1px 2px rgb(0 0 0 / 10%);

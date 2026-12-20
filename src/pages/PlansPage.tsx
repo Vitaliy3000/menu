@@ -1,4 +1,5 @@
 import { ClipboardList } from 'lucide-preact';
+import { PlanKinds } from '../components/PlanKinds.tsx';
 import { StatBadge } from '../components/StatBadge.tsx';
 import { plans } from '../data/index.ts';
 import { countLabel, formatDuration, formatMoney } from '../lib/format.ts';
@@ -11,12 +12,11 @@ export function PlansPage() {
   return (
     <div class="container page">
       <header class="page-head">
-        <h1 class="display h1">
-          Техкарты<span class="count num">{plans.length}</span>
-        </h1>
+        <h1 class="display h1">Техкарты</h1>
+        <PlanKinds current="plans" />
         <p class="lead">
-          Готовые планы дня готовки: закупка в итоговых объёмах, техника, таймлайн по минутам, фасовка и хранение. Открывайте
-          прямо на кухне — прогресс и таймеры сохраняются на телефоне.
+          Планы на конкретное время — под акции и запасы. День готовки: закупка в итоговых объёмах, техника, таймлайн
+          по минутам, фасовка и хранение. Открывайте прямо на кухне — прогресс и таймеры сохраняются на телефоне.
         </p>
       </header>
 

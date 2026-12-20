@@ -4,19 +4,20 @@ import { useTimerAlarm } from '../lib/timers.ts';
 import { Link, useLocation } from '../lib/router.tsx';
 import { TimerTray } from './TimerTray.tsx';
 
+/** Подборки — второй вид техкарт, поэтому в меню под «Техкартами». */
+const SECTIONS = [
+  ['/plans', 'plans'],
+  ['/collections', 'plans'],
+  ['/kitchen', 'kitchen'],
+  ['/baking', 'baking'],
+  ['/foods', 'foods'],
+] as const;
+
 export function Layout({ children }: { children: ComponentChildren }) {
   useTimerAlarm();
   const { path } = useLocation();
   const scrolled = useScrolled();
-  const section = path.startsWith('/plans')
-    ? 'plans'
-    : path.startsWith('/kitchen')
-      ? 'kitchen'
-      : path.startsWith('/baking')
-        ? 'baking'
-        : path.startsWith('/foods')
-          ? 'foods'
-          : 'recipes';
+  const section = SECTIONS.find(([prefix]) => path.startsWith(prefix))?.[1] ?? 'recipes';
 
   return (
     <>
