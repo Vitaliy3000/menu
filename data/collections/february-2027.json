@@ -1,8 +1,8 @@
 {
  "$schema": "../../schemas/collection.schema.json",
  "id": "february-2027",
- "title": "Февраль 2027: The Butchery, рыба из Vis Winkel Online, остальное из AH",
- "summary": "Меню на 28 дней для двоих без дня готовки: обеды — тушёные блюда The Butchery с гарниром, ужины — 13 рыбных и 15 мясных, по 15–20 минут. Порции подобраны под КБЖУ каждого; цены обычные, запасы не учтены.",
+ "title": "Февраль 2027",
+ "summary": "The Butchery, рыба из Vis Winkel Online, остальное из AH. Меню на 28 дней для двоих без дня готовки: обеды — тушёные блюда The Butchery с гарниром, ужины — 13 рыбных и 15 мясных, по 15–20 минут. Порции подобраны под КБЖУ каждого.",
  "audience": "Виталий и Света, все приёмы пищи, 28 дней пн–вс",
  "start": "2027-02-01",
  "people": [
@@ -36,7 +36,7 @@
     "min": 40
    },
    "saltG": {
-    "max": 6
+    "max": 7
    }
   },
   "sveta": {
@@ -80,11 +80,11 @@
     "euro": 177.75
    },
    {
-    "shop": "Протеин",
+    "shop": "Протеин (онлайн)",
     "euro": 65.12
    },
    {
-    "shop": "Витамины Solgar",
+    "shop": "Vitaminstore (Solgar)",
     "euro": 56.2
    }
   ]
@@ -117,7 +117,7 @@
     "minutes": 60
    },
    {
-    "task": "Заказ The Butchery и раскладка в морозилку",
+    "task": "Заказ The Butchery и раскладка в ларь",
     "minutes": 20
    },
    {
@@ -138,119 +138,119 @@
     "lines": [
      {
       "product": "Hachee Black Angus",
-      "size": "600 g",
+      "size": "600 г",
       "packs": 2,
       "cost": 29.98,
       "ref": "hachee"
      },
      {
       "product": "Boeuf bourguignon",
-      "size": "600 g",
+      "size": "600 г",
       "packs": 2,
       "cost": 29.98,
       "ref": "boeuf-bourguignon"
      },
      {
       "product": "Beef stroganoff",
-      "size": "600 g",
+      "size": "600 г",
       "packs": 2,
       "cost": 33.98,
       "ref": "beef-stroganoff"
      },
      {
       "product": "Goulash",
-      "size": "600 g",
+      "size": "600 г",
       "packs": 2,
       "cost": 29.98,
       "ref": "goulash"
      },
      {
       "product": "Vlaamse stoofvlees",
-      "size": "400 g",
+      "size": "400 г",
       "packs": 4,
       "cost": 51.96,
       "ref": "vlaamse-stoof"
      },
      {
       "product": "Sukade 24 uur gegaard",
-      "size": "350 g + 200 g jus",
+      "size": "350 г + 200 г jus",
       "packs": 1,
       "cost": 15.99,
       "ref": "sukade"
      },
      {
       "product": "Pulled pork Livar",
-      "size": "500 g",
+      "size": "500 г",
       "packs": 2,
       "cost": 29.98,
       "ref": "pulled-pork"
      },
      {
       "product": "Pulled brisket",
-      "size": "400 g",
+      "size": "400 г",
       "packs": 2,
       "cost": 25.98,
       "ref": "pulled-brisket"
      },
      {
       "product": "Erwtensoep met rookworst",
-      "size": "1 l + rookworst",
+      "size": "1 л + рукворст",
       "packs": 2,
       "cost": 21.98,
       "ref": "erwtensoep-rookworst"
      },
      {
       "product": "Brioche bun wit",
-      "size": "2 st",
+      "size": "2 шт.",
       "packs": 2,
       "cost": 5.98,
       "ref": "brioche-bun"
      },
      {
       "product": "Gepaneerde schnitzel Livar",
-      "size": "2 st",
+      "size": "2 шт.",
       "packs": 1,
       "cost": 5.99,
       "ref": "schnitzel"
      },
      {
       "product": "Eendenborst",
-      "size": "2 × 180–200 g",
+      "size": "2 × 180–200 г",
       "packs": 2,
       "cost": 27.98,
       "ref": "eendenborst"
      },
      {
       "product": "Rookworst Livar fijn",
-      "size": "275 g",
+      "size": "275 г",
       "packs": 1,
       "cost": 4.99,
       "ref": "rookworst"
      },
      {
       "product": "Kogelbiefstuk Blonde d'Aquitaine",
-      "size": "175–200 g",
+      "size": "175–200 г",
       "packs": 5,
       "cost": 47.95,
       "ref": "kogelbiefstuk"
      },
      {
       "product": "Korte varkenshaas",
-      "size": "3 × 150 g",
+      "size": "3 × 150 г",
       "packs": 2,
       "cost": 17.98,
       "ref": "korte-varkenshaas"
      },
      {
       "product": "Lamshaas Nieuw Zeeland",
-      "size": "450–500 g",
+      "size": "450–500 г",
       "packs": 1,
       "cost": 26.99,
       "ref": "lamshaasjes-nieuw-zeeland"
      },
      {
       "product": "Culinaire jus rode wijn",
-      "size": "200 ml",
+      "size": "200 мл",
       "packs": 2,
       "cost": 11.98,
       "ref": "culinaire-jus-rode-wijn"
@@ -269,7 +269,7 @@
       "ref": "mosselen-imperial"
      },
      {
-      "product": "Scampi’s 16-20 (10-15 stuks), заморож.",
+      "product": "Scampi’s 16-20 (10-15 stuks), замор.",
       "size": "10–15 шт., ≈ 500 г",
       "packs": 1,
       "cost": 13.95,
@@ -283,14 +283,14 @@
       "ref": "coquilles-in-pot"
      },
      {
-      "product": "Inktvis tubes 1 kg, заморож.",
+      "product": "Inktvis tubes 1 kg, замор.",
       "size": "1 кг, 4–7 шт.",
       "packs": 1,
       "cost": 9.25,
       "ref": "inktvis-tubes-1kg"
      },
      {
-      "product": "Octopus tentakel, варёные, заморож.",
+      "product": "Octopus tentakel, варёные, замор.",
       "size": "2 × 150–200 г",
       "packs": 1,
       "cost": 28.3,
@@ -313,7 +313,7 @@
     ]
    },
    {
-    "shop": "Vitaminstore",
+    "shop": "Vitaminstore (Solgar)",
     "when": "к 29 января",
     "lines": [
      {
@@ -354,7 +354,7 @@
     ]
    },
    {
-    "shop": "Протеин онлайн",
+    "shop": "Протеин (онлайн)",
     "when": "к 29 января",
     "lines": [
      {
@@ -374,154 +374,154 @@
     "lines": [
      {
       "product": "AH Aardappelpuree",
-      "size": "450 g",
+      "size": "450 г",
       "packs": 3,
       "cost": 4.95,
       "ref": "133275"
      },
      {
       "product": "AH Bananen tros",
-      "size": "tros",
+      "size": "гроздь",
       "packs": 5,
       "cost": 5.95,
       "ref": "197393"
      },
      {
       "product": "AH Biologisch Batard volkoren zonnepit gesneden",
-      "size": "per stuk",
+      "size": "1 шт.",
       "packs": 1,
       "cost": 2.69,
       "ref": "531314"
      },
      {
-      "product": "AH Biologisch Biologisch amandelen ongebrand",
-      "size": "400 g",
+      "product": "AH Biologisch Amandelen ongebrand",
+      "size": "400 г",
       "packs": 1,
       "cost": 7.99,
       "ref": "469385"
      },
      {
       "product": "AH Biologisch Bloemenhoning vloeibaar",
-      "size": "350 g",
+      "size": "350 г",
       "packs": 1,
       "cost": 2.75,
       "ref": "410389"
      },
      {
       "product": "AH Biologisch Bloemkoolroosjes",
-      "size": "400 g",
+      "size": "400 г",
       "packs": 2,
       "cost": 4.58,
       "ref": "533524"
      },
      {
       "product": "AH Biologisch Boerenkool deelblokjes",
-      "size": "450 g",
+      "size": "450 г",
       "packs": 2,
       "cost": 2.58,
       "ref": "409996"
      },
      {
       "product": "AH Biologisch Broccoliroosjes",
-      "size": "400 g",
+      "size": "400 г",
       "packs": 3,
       "cost": 6.87,
       "ref": "533328"
      },
      {
       "product": "AH Biologisch Citroenen",
-      "size": "300 g",
+      "size": "300 г",
       "packs": 1,
       "cost": 1.89,
       "ref": "577892"
      },
      {
       "product": "AH Biologisch Gerookte zalm 30% verlaagd in zout",
-      "size": "100 g",
+      "size": "100 г",
       "packs": 1,
       "cost": 5.49,
       "ref": "561825"
      },
      {
       "product": "AH Biologisch Halfvolle melk",
-      "size": "1 l",
+      "size": "1 л",
       "packs": 1,
       "cost": 1.39,
       "ref": "61007"
      },
      {
       "product": "AH Biologisch Havermout fijne vlokken",
-      "size": "500 g",
+      "size": "500 г",
       "packs": 1,
       "cost": 1.19,
       "ref": "500173"
      },
      {
       "product": "AH Biologisch Jong 50+ plakken",
-      "size": "ca. 205 g",
+      "size": "≈ 205 г",
       "packs": 1,
       "cost": 3.89,
       "ref": "564435"
      },
      {
       "product": "AH Biologisch Linguine volkoren (свежая)",
-      "size": "250 g",
+      "size": "250 г",
       "packs": 1,
       "cost": 2.69,
       "ref": "436414"
      },
      {
       "product": "AH Biologisch Muesli volkoren",
-      "size": "475 g",
+      "size": "475 г",
       "packs": 1,
       "cost": 1.89,
       "ref": "438131"
      },
      {
       "product": "AH Biologisch Rode uien",
-      "size": "500 g",
+      "size": "500 г",
       "packs": 1,
       "cost": 1.09,
       "ref": "525845"
      },
      {
       "product": "AH Biologisch Tuinerwten",
-      "size": "450 g",
+      "size": "450 г",
       "packs": 2,
       "cost": 3.18,
       "ref": "409994"
      },
      {
       "product": "AH Biologisch Volkoren bulgur",
-      "size": "400 g",
+      "size": "400 г",
       "packs": 1,
       "cost": 1.59,
       "ref": "525390"
      },
      {
       "product": "AH Biologisch Zonnebloemolie",
-      "size": "1 l",
+      "size": "1 л",
       "packs": 1,
       "cost": 2.29,
       "ref": "67845"
      },
      {
       "product": "AH Conference bak",
-      "size": "1 kg",
+      "size": "1 кг",
       "packs": 4,
       "cost": 8.2,
       "ref": "383655"
      },
      {
       "product": "AH Elstar zak",
-      "size": "1,5 kg",
+      "size": "1,5 кг",
       "packs": 1,
       "cost": 2.85,
       "ref": "123209"
      },
      {
       "product": "AH Handsinaasappelen",
-      "size": "2 kg",
+      "size": "2 кг",
       "packs": 1,
       "cost": 3.29,
       "ref": "67896"
@@ -535,147 +535,147 @@
      },
      {
       "product": "AH Mandarijnen",
-      "size": "1 kg",
+      "size": "1 кг",
       "packs": 3,
       "cost": 6.87,
       "ref": "94782"
      },
      {
       "product": "AH Olijfolie extra vierge",
-      "size": "0,5 l",
+      "size": "0,5 л",
       "packs": 1,
       "cost": 4.95,
       "ref": "48897"
      },
      {
       "product": "AH Platte peterselie grootverpakking",
-      "size": "50 g",
+      "size": "50 г",
       "packs": 1,
       "cost": 1.49,
       "ref": "611647"
      },
      {
       "product": "AH Sesam bagels",
-      "size": "4 stuks",
+      "size": "4 шт.",
       "packs": 1,
       "cost": 1.99,
       "ref": "591668"
      },
      {
       "product": "AH Snoepgroente worteltjes",
-      "size": "650 g",
+      "size": "650 г",
       "packs": 1,
       "cost": 2.99,
       "ref": "435427"
      },
      {
       "product": "AH Sperziebonen",
-      "size": "450 g",
+      "size": "450 г",
       "packs": 2,
       "cost": 2.7,
       "ref": "409995"
      },
      {
       "product": "AH Terra Plantaardig 100% pindakaas naturel",
-      "size": "600 g",
+      "size": "600 г",
       "packs": 1,
       "cost": 3.39,
       "ref": "564838"
      },
      {
       "product": "AH Zalmfilet",
-      "size": "250 g",
+      "size": "250 г",
       "packs": 2,
       "cost": 9.5,
       "ref": "135757"
      },
      {
       "product": "Alpro Sojadrink zonder suikers",
-      "size": "1 l",
+      "size": "1 л",
       "packs": 4,
       "cost": 7.96,
       "ref": "114698"
      },
      {
       "product": "Arla Biologisch milde halfvolle yoghurt",
-      "size": "1 l",
+      "size": "1 л",
       "packs": 1,
       "cost": 2.09,
       "ref": "212539"
      },
      {
       "product": "Bonduelle Crispy maïs bio",
-      "size": "300 g",
+      "size": "300 г",
       "packs": 1,
       "cost": 2.99,
       "ref": "182994"
      },
      {
       "product": "Bonduelle Linzen bio",
-      "size": "310 g",
+      "size": "310 г",
       "packs": 1,
       "cost": 2.99,
       "ref": "468583"
      },
      {
       "product": "Bonduelle Rode kidneybonen bio",
-      "size": "310 g",
+      "size": "310 г",
       "packs": 1,
       "cost": 2.89,
       "ref": "374221"
      },
      {
       "product": "Campina Magere milde kwark naturel",
-      "size": "500 g",
+      "size": "500 г",
       "packs": 1,
       "cost": 1.99,
       "ref": "387970"
      },
      {
       "product": "De Zaanse Hoeve Ongezouten roomboter",
-      "size": "500 g",
+      "size": "500 г",
       "packs": 1,
       "cost": 2.15,
       "ref": "514748"
      },
      {
       "product": "Iglo Rode kool met appeltjes",
-      "size": "450 g",
+      "size": "450 г",
       "packs": 1,
       "cost": 2.09,
       "ref": "4153"
      },
      {
       "product": "Lassie Toverrijst minuutje",
-      "size": "250 g",
+      "size": "250 г",
       "packs": 5,
       "cost": 9.95,
       "ref": "211930"
      },
      {
       "product": "Lassie Zilvervlies rijst minuutje",
-      "size": "250 g",
+      "size": "250 г",
       "packs": 3,
       "cost": 5.97,
       "ref": "211931"
      },
      {
       "product": "LoSalt Mineraalzout met jodium",
-      "size": "350 g",
+      "size": "350 г",
       "packs": 1,
       "cost": 2.99,
       "ref": "128527"
      },
      {
       "product": "Maille Dijonmosterd",
-      "size": "215 g",
+      "size": "215 г",
       "packs": 1,
       "cost": 2.29,
       "ref": "124803"
      },
      {
       "product": "Weetabix Original",
-      "size": "430 g",
+      "size": "430 г",
       "packs": 1,
       "cost": 4.79,
       "ref": "162236"
@@ -688,196 +688,196 @@
     "lines": [
      {
       "product": "AH Aardappelpuree",
-      "size": "450 g",
+      "size": "450 г",
       "packs": 1,
       "cost": 1.65,
       "ref": "133275"
      },
      {
       "product": "AH Bananen tros",
-      "size": "tros",
+      "size": "гроздь",
       "packs": 4,
       "cost": 4.76,
       "ref": "197393"
      },
      {
       "product": "AH Biologisch Achterham",
-      "size": "ca. 100 g",
+      "size": "≈ 100 г",
       "packs": 1,
       "cost": 3.69,
       "ref": "281469"
      },
      {
       "product": "AH Biologisch Batard volkoren zonnepit gesneden",
-      "size": "per stuk",
+      "size": "1 шт.",
       "packs": 1,
       "cost": 2.69,
       "ref": "531314"
      },
      {
       "product": "AH Biologisch Boerenkool deelblokjes",
-      "size": "450 g",
+      "size": "450 г",
       "packs": 1,
       "cost": 1.29,
       "ref": "409996"
      },
      {
       "product": "AH Biologisch Broccoliroosjes",
-      "size": "400 g",
+      "size": "400 г",
       "packs": 2,
       "cost": 4.58,
       "ref": "533328"
      },
      {
       "product": "AH Biologisch Cherrytomaten",
-      "size": "250 g",
+      "size": "250 г",
       "packs": 1,
       "cost": 2.99,
       "ref": "67739"
      },
      {
       "product": "AH Biologisch Citroenen",
-      "size": "300 g",
+      "size": "300 г",
       "packs": 1,
       "cost": 1.89,
       "ref": "577892"
      },
      {
       "product": "AH Biologisch Eieren S M L",
-      "size": "15 stuks",
+      "size": "15 шт.",
       "packs": 1,
       "cost": 6.49,
       "ref": "442940"
      },
      {
       "product": "AH Biologisch Halfvolle melk",
-      "size": "1 l",
+      "size": "1 л",
       "packs": 1,
       "cost": 1.39,
       "ref": "61007"
      },
      {
       "product": "AH Biologisch Rode wijnazijn",
-      "size": "250 ml",
+      "size": "250 мл",
       "packs": 1,
       "cost": 1.39,
       "ref": "58479"
      },
      {
       "product": "AH Biologisch Tuinerwten",
-      "size": "450 g",
+      "size": "450 г",
       "packs": 1,
       "cost": 1.59,
       "ref": "409994"
      },
      {
       "product": "AH Biologisch Volkoren couscous",
-      "size": "400 g",
+      "size": "400 г",
       "packs": 3,
       "cost": 4.47,
       "ref": "525283"
      },
      {
       "product": "AH Conference bak",
-      "size": "1 kg",
+      "size": "1 кг",
       "packs": 2,
       "cost": 4.1,
       "ref": "383655"
      },
      {
       "product": "AH Franse scharrelkipfilet",
-      "size": "ca. 345 g",
+      "size": "≈ 345 г",
       "packs": 1,
       "cost": 6.99,
       "ref": "67621"
      },
      {
       "product": "AH Handsinaasappelen",
-      "size": "2 kg",
+      "size": "2 кг",
       "packs": 1,
       "cost": 3.29,
       "ref": "67896"
      },
      {
       "product": "AH Mandarijnen",
-      "size": "1 kg",
+      "size": "1 кг",
       "packs": 3,
       "cost": 6.87,
       "ref": "94782"
      },
      {
       "product": "AH Platte peterselie grootverpakking",
-      "size": "50 g",
+      "size": "50 г",
       "packs": 1,
       "cost": 1.49,
       "ref": "611647"
      },
      {
       "product": "AH Snoepgroente worteltjes",
-      "size": "650 g",
+      "size": "650 г",
       "packs": 1,
       "cost": 2.99,
       "ref": "435427"
      },
      {
       "product": "AH Sperziebonen",
-      "size": "450 g",
+      "size": "450 г",
       "packs": 2,
       "cost": 2.7,
       "ref": "409995"
      },
      {
       "product": "AH Zalmfilet",
-      "size": "250 g",
+      "size": "250 г",
       "packs": 1,
       "cost": 4.75,
       "ref": "135757"
      },
      {
       "product": "Alpro Sojadrink zonder suikers",
-      "size": "1 l",
+      "size": "1 л",
       "packs": 4,
       "cost": 7.96,
       "ref": "114698"
      },
      {
       "product": "Arla Biologisch milde halfvolle yoghurt",
-      "size": "1 l",
+      "size": "1 л",
       "packs": 1,
       "cost": 2.09,
       "ref": "212539"
      },
      {
       "product": "Campina Magere milde kwark naturel",
-      "size": "500 g",
+      "size": "500 г",
       "packs": 1,
       "cost": 1.99,
       "ref": "387970"
      },
      {
       "product": "Heinz Beanz",
-      "size": "415 g",
+      "size": "415 г",
       "packs": 1,
       "cost": 1.59,
       "ref": "62593"
      },
      {
       "product": "Lassie Toverrijst minuutje",
-      "size": "250 g",
+      "size": "250 г",
       "packs": 1,
       "cost": 1.99,
       "ref": "211930"
      },
      {
       "product": "Lassie Zilvervlies rijst minuutje",
-      "size": "250 g",
+      "size": "250 г",
       "packs": 3,
       "cost": 5.97,
       "ref": "211931"
      },
      {
       "product": "Mutti Polpa fijne tomatenpulp",
-      "size": "400 g",
+      "size": "400 г",
       "packs": 1,
       "cost": 1.99,
       "ref": "234848"
@@ -890,182 +890,182 @@
     "lines": [
      {
       "product": "AH Aardappelpuree",
-      "size": "450 g",
+      "size": "450 г",
       "packs": 3,
       "cost": 4.95,
       "ref": "133275"
      },
      {
       "product": "AH Bananen tros",
-      "size": "tros",
+      "size": "гроздь",
       "packs": 4,
       "cost": 4.76,
       "ref": "197393"
      },
      {
       "product": "AH Biologisch Achterham",
-      "size": "ca. 100 g",
+      "size": "≈ 100 г",
       "packs": 1,
       "cost": 3.69,
       "ref": "281469"
      },
      {
       "product": "AH Biologisch Batard volkoren zonnepit gesneden",
-      "size": "per stuk",
+      "size": "1 шт.",
       "packs": 1,
       "cost": 2.69,
       "ref": "531314"
      },
      {
       "product": "AH Biologisch Bloemkoolroosjes",
-      "size": "400 g",
+      "size": "400 г",
       "packs": 2,
       "cost": 4.58,
       "ref": "533524"
      },
      {
       "product": "AH Biologisch Boerenkool deelblokjes",
-      "size": "450 g",
+      "size": "450 г",
       "packs": 1,
       "cost": 1.29,
       "ref": "409996"
      },
      {
       "product": "AH Biologisch Broccoliroosjes",
-      "size": "400 g",
+      "size": "400 г",
       "packs": 2,
       "cost": 4.58,
       "ref": "533328"
      },
      {
       "product": "AH Biologisch Cherrytomaten",
-      "size": "250 g",
+      "size": "250 г",
       "packs": 2,
       "cost": 5.98,
       "ref": "67739"
      },
      {
       "product": "AH Biologisch Citroenen",
-      "size": "300 g",
+      "size": "300 г",
       "packs": 1,
       "cost": 1.89,
       "ref": "577892"
      },
      {
       "product": "AH Biologisch Halfvolle melk",
-      "size": "1 l",
+      "size": "1 л",
       "packs": 1,
       "cost": 1.39,
       "ref": "61007"
      },
      {
       "product": "AH Biologisch Volkoren couscous",
-      "size": "400 g",
+      "size": "400 г",
       "packs": 1,
       "cost": 1.49,
       "ref": "525283"
      },
      {
       "product": "AH Conference bak",
-      "size": "1 kg",
+      "size": "1 кг",
       "packs": 2,
       "cost": 4.1,
       "ref": "383655"
      },
      {
       "product": "AH Franse scharrelkip dijfilet",
-      "size": "ca. 360 g",
+      "size": "≈ 360 г",
       "packs": 1,
       "cost": 5.99,
       "ref": "217231"
      },
      {
       "product": "AH Mandarijnen",
-      "size": "1 kg",
+      "size": "1 кг",
       "packs": 4,
       "cost": 9.16,
       "ref": "94782"
      },
      {
       "product": "AH Platte peterselie grootverpakking",
-      "size": "50 g",
+      "size": "50 г",
       "packs": 1,
       "cost": 1.49,
       "ref": "611647"
      },
      {
       "product": "AH Snoepgroente worteltjes",
-      "size": "650 g",
+      "size": "650 г",
       "packs": 1,
       "cost": 2.99,
       "ref": "435427"
      },
      {
       "product": "AH Sperziebonen",
-      "size": "450 g",
+      "size": "450 г",
       "packs": 3,
       "cost": 4.05,
       "ref": "409995"
      },
      {
       "product": "AH Zalmfilet",
-      "size": "250 g",
+      "size": "250 г",
       "packs": 2,
       "cost": 9.5,
       "ref": "135757"
      },
      {
       "product": "Alpro Sojadrink zonder suikers",
-      "size": "1 l",
+      "size": "1 л",
       "packs": 4,
       "cost": 7.96,
       "ref": "114698"
      },
      {
       "product": "Arla Biologisch milde halfvolle yoghurt",
-      "size": "1 l",
+      "size": "1 л",
       "packs": 1,
       "cost": 2.09,
       "ref": "212539"
      },
      {
       "product": "Bonduelle Crispy maïs bio",
-      "size": "300 g",
+      "size": "300 г",
       "packs": 1,
       "cost": 2.99,
       "ref": "182994"
      },
      {
       "product": "Bonduelle Rode kidneybonen bio",
-      "size": "310 g",
+      "size": "310 г",
       "packs": 1,
       "cost": 2.89,
       "ref": "374221"
      },
      {
       "product": "Campina Magere milde kwark naturel",
-      "size": "500 g",
+      "size": "500 г",
       "packs": 1,
       "cost": 1.99,
       "ref": "387970"
      },
      {
       "product": "Iglo Rode kool met appeltjes",
-      "size": "450 g",
+      "size": "450 г",
       "packs": 1,
       "cost": 2.09,
       "ref": "4153"
      },
      {
       "product": "Lassie Toverrijst minuutje",
-      "size": "250 g",
+      "size": "250 г",
       "packs": 5,
       "cost": 9.95,
       "ref": "211930"
      },
      {
       "product": "Lassie Zilvervlies rijst minuutje",
-      "size": "250 g",
+      "size": "250 г",
       "packs": 5,
       "cost": 9.95,
       "ref": "211931"
@@ -1078,175 +1078,175 @@
     "lines": [
      {
       "product": "AH Aardappelpuree",
-      "size": "450 g",
+      "size": "450 г",
       "packs": 4,
       "cost": 6.6,
       "ref": "133275"
      },
      {
       "product": "AH Bananen tros",
-      "size": "tros",
+      "size": "гроздь",
       "packs": 4,
       "cost": 4.76,
       "ref": "197393"
      },
      {
       "product": "AH Biologisch Achterham",
-      "size": "ca. 100 g",
+      "size": "≈ 100 г",
       "packs": 1,
       "cost": 3.69,
       "ref": "281469"
      },
      {
       "product": "AH Biologisch Broccoliroosjes",
-      "size": "400 g",
+      "size": "400 г",
       "packs": 2,
       "cost": 4.58,
       "ref": "533328"
      },
      {
       "product": "AH Biologisch Cherrytomaten",
-      "size": "250 g",
+      "size": "250 г",
       "packs": 1,
       "cost": 2.99,
       "ref": "67739"
      },
      {
       "product": "AH Biologisch Citroenen",
-      "size": "300 g",
+      "size": "300 г",
       "packs": 1,
       "cost": 1.89,
       "ref": "577892"
      },
      {
       "product": "AH Biologisch Eieren S M L",
-      "size": "15 stuks",
+      "size": "15 шт.",
       "packs": 1,
       "cost": 6.49,
       "ref": "442940"
      },
      {
       "product": "AH Biologisch Gerookte zalm 30% verlaagd in zout",
-      "size": "100 g",
+      "size": "100 г",
       "packs": 1,
       "cost": 5.49,
       "ref": "561825"
      },
      {
       "product": "AH Biologisch Halfvolle melk",
-      "size": "1 l",
+      "size": "1 л",
       "packs": 1,
       "cost": 1.39,
       "ref": "61007"
      },
      {
       "product": "AH Biologisch Tuinerwten",
-      "size": "450 g",
+      "size": "450 г",
       "packs": 2,
       "cost": 3.18,
       "ref": "409994"
      },
      {
       "product": "AH Biologisch Volkoren couscous",
-      "size": "400 g",
+      "size": "400 г",
       "packs": 1,
       "cost": 1.49,
       "ref": "525283"
      },
      {
       "product": "AH Conference bak",
-      "size": "1 kg",
+      "size": "1 кг",
       "packs": 3,
       "cost": 6.15,
       "ref": "383655"
      },
      {
       "product": "AH Elstar zak",
-      "size": "1,5 kg",
+      "size": "1,5 кг",
       "packs": 1,
       "cost": 2.85,
       "ref": "123209"
      },
      {
       "product": "AH Franse scharrelkipfilet",
-      "size": "ca. 345 g",
+      "size": "≈ 345 г",
       "packs": 1,
       "cost": 6.99,
       "ref": "67621"
      },
      {
       "product": "AH Mandarijnen",
-      "size": "1 kg",
+      "size": "1 кг",
       "packs": 3,
       "cost": 6.87,
       "ref": "94782"
      },
      {
       "product": "AH Platte peterselie grootverpakking",
-      "size": "50 g",
+      "size": "50 г",
       "packs": 1,
       "cost": 1.49,
       "ref": "611647"
      },
      {
       "product": "AH Snoepgroente worteltjes",
-      "size": "650 g",
+      "size": "650 г",
       "packs": 1,
       "cost": 2.99,
       "ref": "435427"
      },
      {
       "product": "AH Zalmfilet",
-      "size": "250 g",
+      "size": "250 г",
       "packs": 1,
       "cost": 4.75,
       "ref": "135757"
      },
      {
       "product": "Alpro Sojadrink zonder suikers",
-      "size": "1 l",
+      "size": "1 л",
       "packs": 3,
       "cost": 5.97,
       "ref": "114698"
      },
      {
       "product": "Arla Biologisch milde halfvolle yoghurt",
-      "size": "1 l",
+      "size": "1 л",
       "packs": 1,
       "cost": 2.09,
       "ref": "212539"
      },
      {
       "product": "Campina Magere milde kwark naturel",
-      "size": "500 g",
+      "size": "500 г",
       "packs": 1,
       "cost": 1.99,
       "ref": "387970"
      },
      {
       "product": "Heinz Beanz",
-      "size": "415 g",
+      "size": "415 г",
       "packs": 1,
       "cost": 1.59,
       "ref": "62593"
      },
      {
       "product": "Lassie Toverrijst minuutje",
-      "size": "250 g",
+      "size": "250 г",
       "packs": 1,
       "cost": 1.99,
       "ref": "211930"
      },
      {
       "product": "Lassie Zilvervlies rijst minuutje",
-      "size": "250 g",
+      "size": "250 г",
       "packs": 2,
       "cost": 3.98,
       "ref": "211931"
      },
      {
       "product": "Mutti Polpa fijne tomatenpulp",
-      "size": "400 g",
+      "size": "400 г",
       "packs": 1,
       "cost": 1.99,
       "ref": "234848"
@@ -1256,17 +1256,17 @@
   ]
  },
  "beforeStart": [
-  "До 29 января: заказ The Butchery приходит замороженным — сразу в ларь. Рукворст, пока твёрдый, разрезать пополам и убрать половинки в разные пакеты.",
-  "До 29 января: соус jus The Butchery — оттаять в холодильнике, разлить в формочку для льда по 35 мл, заморозить; кубики — в пакет, в морозилку.",
-  "30 января, вечер: Из морозилки в холодильник: строганов 600 г (обеды 1–2 фев)",
-  "31 января, вечер: Закупка AH 1: хлеб и бейглы — сразу в морозилку, тостить из замороженного; нарезку гауды разделить: 30 г на эту неделю — в холодильник, остальное порциями (48 г на 2-ю неделю, 84 г на 3-ю неделю, 48 г на 4-ю неделю) — в морозилку.",
-  "31 января, вечер: Брокколи из морозилки, 470 г на 4 обеда, — в 2 л кипящей воды в кастрюле 4 л: снова до кипения и 4 мин (так на пачке). Вынуть шумовкой в большую стальную миску с холодной водой, затем на дуршлаг. Воду оставить остывать в кастрюле.",
-  "31 января, вечер: Обеды 1–2 фев (строганов с рисом и брокколи): строганов 600 г — из холодильника. Подписать 4 контейнера (блюдо, кто, день): Виталию 2 × пластиковый 1 л, Свете 2 × пластиковый 750 мл.",
-  "31 января, вечер: Мясо с соусом взвесить и разделить большой стальной ложкой: Виталию по 28 %, Свете по 22 %.",
-  "31 января, вечер: Гарнир взвесить и разделить: брокколи (замор.) — Виталию по 28 %, Свете по 22 %; каждому контейнеру — свой пакет с застёжкой.",
-  "31 января, вечер: В каждый контейнер — запечатанный стаканчик риса: Виталию бурого, Свете белого.",
-  "31 января, вечер: Все 4 обеда — в холодильник, крышки не защёлкивать. Перед сном, не раньше чем через 3–4 ч: закрыть, обеды на 2 фев — в морозилку.",
-  "31 января, вечер: Из морозилки в холодильник: половина рукворста (ужин 1 фев)"
+  "До 29 января: заказ The Butchery приходит замороженным — сразу в ларь. Рукворст дайте полежать 15–20 мин на столе, разрежьте пополам хлебным ножом на доске и уберите половинки в разные пакеты, обратно в ларь.",
+  "До 29 января: соус jus The Butchery оттайте в холодильнике, разлейте в формочку для льда по 35 мл и заморозьте; кубики — в пакет и в морозилку.",
+  "30 января, вечер. Из ларя в холодильник: строганов 600 г (обеды 1–2 февраля).",
+  "31 января, вечер. Из ларя в холодильник: половина рукворста (ужин 1 февраля).",
+  "31 января, вечер. Закупка AH 1: хлеб и бейглы — сразу в морозилку, в тостер прямо оттуда; 4 филе лосося — сразу в морозилку (ужины 6 и 11 февраля); нарезку гауды разделите: 30 г на эту неделю — в холодильник, остальное порциями — 48 г на 2-ю неделю, 84 г на 3-ю, 48 г на 4-ю — в морозилку.",
+  "31 января, вечер. Брокколи из морозилки, 470 г на 4 обеда, — в 2 л кипящей воды в кастрюле 4 л: снова до кипения и 2 мин (вдвое меньше, чем на пачке: дойдёт в микроволновке). Выньте шумовкой в большую стальную миску с холодной водой, затем — на дуршлаг. Воду оставьте остывать в кастрюле.",
+  "31 января, вечер. Обеды 1–2 февраля (строганов с рисом и брокколи): строганов 600 г — из холодильника. Подпишите 4 контейнера (блюдо, кто, день): Виталию — 2 пластиковых по 1 л, Свете — 2 пластиковых по 750 мл.",
+  "31 января, вечер. Мясо с соусом взвесьте и разделите большой стальной ложкой: Виталию по 28 % (≈ 167 г), Свете по 22 % (≈ 133 г).",
+  "31 января, вечер. Брокколи взвесьте и разделите: Виталию по 28 % (≈ 130 г), Свете по 22 % (≈ 105 г); каждому контейнеру — свой пакет с застёжкой.",
+  "31 января, вечер. В каждый контейнер положите запечатанный стаканчик риса: Виталию бурого, Свете белого.",
+  "31 января, вечер. Все 4 обеда — в холодильник, крышки не защёлкивайте. Перед сном, не раньше чем через 3–4 ч, закройте их, а обеды на 2 февраля уберите в морозилку."
  ],
  "days": [
   {
@@ -1328,7 +1328,7 @@
     "dish": "l_stroganoff",
     "name": "Строганов с рисом и брокколи",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с брокколи вынуть. Строганов — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; брокколи сверху, ещё 1–2 мин, минута под крышкой. Рис — стаканчик Lassie: надорвать край, 2 мин."
+     "Микроволновка на 50–70 % мощности. Выньте пакет с брокколи. Строганов в контейнере — под крышкой 3 мин, перемешайте; если в середине лёд — ещё 2 мин. Брокколи — сверху, ещё 3 мин, минуту под крышкой. Рис: стаканчик Lassie надорвите с края, 2 мин."
     ],
     "portions": {
      "vitaly": [
@@ -1363,12 +1363,12 @@
    },
    "dinner": {
     "dish": "d_stamppot",
-    "name": "Стамппот с капустой кале и копчёной колбасой",
+    "name": "Стамппот с капустой кале и рукворстом",
     "steps": [
-     "Половину рукворста — в кастрюлю 2 л с горячей водой (поставить на плиту заранее, не кипятить) на 10 мин.",
-     "Кале из морозилки, 390 г, — в сотейник с 50 мл воды, под крышкой на среднем огне, помешивая: 12–15 мин, до горячего в середине. Посолить LoSalt 1,6 г.",
-     "Пюре — из холодильника в тот же сотейник к кале, ещё 5 мин, помешивая, до однородного.",
-     "Тарелки ополоснуть горячей водой и вытереть. Стамппот разделить: Виталию 420 г, Свете 420 г. Колбасу нарезать кружками поверх: Виталию 79 г, Свете 59 г. Рядом ложка дижонской горчицы, петрушка."
+     "Поставьте кастрюлю 2 л с водой на средний огонь. Когда вода станет горячей, но ещё не закипит, положите в неё половину рукворста на 10 мин.",
+     "Капусту кале из морозилки, 390 г, — в сотейник с 50 мл воды. Грейте под крышкой на среднем огне 12–15 мин, помешивая, до горячего в середине. Посолите 1,6 г соли.",
+     "Пюре из холодильника — в тот же сотейник к капусте, ещё 5 мин, помешивая, до однородного.",
+     "Ополосните тарелки горячей водой и вытрите. Стамппот — пополам, по 420 г. Рукворст нарежьте кружками и выложите сверху: Виталию 79 г, Свете 59 г. Рядом — по 1 ч. л. дижонской горчицы и петрушка."
     ],
     "portions": {
      "vitaly": [
@@ -1428,7 +1428,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -1441,16 +1441,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -1473,7 +1473,7 @@
         "grams": 155
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 40
        }
       ]
@@ -1492,7 +1492,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -1509,7 +1509,7 @@
    "pills": {
     "vitaly": [
      {
-      "name": "Solgar Man Multiple",
+      "name": "мультивитамины Solgar Man Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -1519,7 +1519,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -1547,10 +1547,9 @@
     }
    },
    "evening": [
-    "Vis Winkel Online, 17–22 ч: мидии — в холодильник в миске, накрыть влажным полотенцем, не в воду (ужин 2 фев).",
-    "Гребешки — в 2 пакета по 500 г (18 фев и 24 фев); кальмар, пока твёрдый, — в 2 пакета по ≈ 500 г (4 фев и 17 фев). Подписать даты — в морозилку вместе со скампи, дорадой, скреем и осьминогом.",
-    "Из морозилки в холодильник: обеды на 2 фев",
-    "Из морозилки в холодильник: фламандское рагу, 2 пачки по 400 г (обеды 3–4 фев)"
+    "Из морозилки в холодильник: обеды на 2 февраля; из ларя: фламандское рагу, 2 пачки по 400 г (обеды 3–4 февраля).",
+    "Vis Winkel Online, 17–22 ч: мидии — в холодильник, в миску под влажное полотенце, не в воду (ужин 2 февраля).",
+    "Гребешки разложите в 2 пакета по 500 г (18 и 24 февраля), кальмар, пока твёрдый, — в 2 пакета по ≈ 500 г (4 и 17 февраля). Подпишите даты и уберите в морозилку вместе со скампи, дорадой, скреем и осьминогом."
    ]
   },
   {
@@ -1559,7 +1558,7 @@
    "weekday": "вт",
    "breakfast": {
     "dish": "b_oats",
-    "name": "Овсянка на соевом напитке с арахисовой пастой и грушей / тост с гаудой и грушей",
+    "name": "Овсянка на соевом напитке с арахисовой пастой и грушей; Свете — тост с гаудой и грушей",
     "steps": [],
     "portions": {
      "vitaly": [
@@ -1600,7 +1599,7 @@
     "dish": "l_stroganoff",
     "name": "Строганов с рисом и брокколи",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с брокколи вынуть. Строганов — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; брокколи сверху, ещё 1–2 мин, минута под крышкой. Рис — стаканчик Lassie: надорвать край, 2 мин."
+     "Микроволновка на 50–70 % мощности. Выньте пакет с брокколи. Строганов в контейнере — под крышкой 3 мин, перемешайте; если в середине лёд — ещё 2 мин. Брокколи — сверху, ещё 3 мин, минуту под крышкой. Рис: стаканчик Lassie надорвите с края, 2 мин."
     ],
     "portions": {
      "vitaly": [
@@ -1635,13 +1634,13 @@
    },
    "dinner": {
     "dish": "d_mussels",
-    "name": "Мидии с луком, чесноком и петрушкой, тост и стручковая фасоль",
+    "name": "Мидии с луком и чесноком, тост и стручковая фасоль",
     "steps": [
-     "Мидии промыть в холодной воде, убрать «бородки». Открытые, что не закрываются от постукивания, и битые — выбросить.",
-     "Стручковую фасоль из морозилки, 250 г, — в кипящую воду в кастрюле 2 л (воду поставить на плиту заранее): 7–8 мин на среднем огне (так на пачке). Вынуть шумовкой, воду оставить остывать в кастрюле.",
-     "Стручковую фасоль посолить LoSalt 1,0 г, разделить: Виталию 125 г, Свете 125 г.",
-     "Красный лук, 50 г, и чеснок — мелко. Кастрюля 4 л, сливочное масло, средний огонь: лук 2 мин, чеснок 30 с. Мидии — в кастрюлю, крышка, сильный огонь 5–6 мин, встряхнуть на середине, пока не раскроются. Не солить: мидии солёные. Хлеб — в тостер.",
-     "Нераскрывшиеся выбросить. Мидии с соком разделить: Виталию 50 %, Свете 50 %. Тарелки ополоснуть горячей водой и вытереть. Лимонный сок, петрушка."
+     "Мидии промойте в холодной воде и уберите «бородки». Битые и открытые раковины, которые не закрываются при постукивании, выбросьте.",
+     "Поставьте кастрюлю 2 л с водой на сильный огонь под крышку.",
+     "Стручковую фасоль из морозилки, 250 г, — в кипящую воду, 7–8 мин на среднем огне. Выньте шумовкой, посолите 1 г соли и разделите пополам, по 125 г. Воду оставьте остывать в кастрюле.",
+     "Красный лук, 50 г, и чеснок, 7 г, мелко нарежьте. Кастрюля 12 л, сливочное масло 12 г, средний огонь: лук 2 мин, чеснок 30 с. Мидии — в кастрюлю, под крышку, на сильном огне 5–6 мин, пока не раскроются; на середине встряхните кастрюлю. Не солите: мидии солёные. Хлеб — в тостер.",
+     "Нераскрывшиеся мидии выбросьте. Ополосните тарелки горячей водой и вытрите. Мидии с соком — пополам. Сверху лимонный сок и петрушка."
     ],
     "portions": {
      "vitaly": [
@@ -1650,7 +1649,7 @@
        "grams": 280
       },
       {
-       "food": "красный лук в уксусе",
+       "food": "красный лук",
        "grams": 30
       },
       {
@@ -1684,7 +1683,7 @@
        "grams": 280
       },
       {
-       "food": "красный лук в уксусе",
+       "food": "красный лук",
        "grams": 20
       },
       {
@@ -1725,7 +1724,7 @@
         "grams": 150
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -1738,16 +1737,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -1770,7 +1769,7 @@
         "grams": 150
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 45
        }
       ]
@@ -1789,7 +1788,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -1812,7 +1811,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -1836,14 +1835,14 @@
     }
    },
    "evening": [
-    "Булгур: 116 г сухого и 230 мл воды в кастрюле 1,5 л с крышкой — до кипения, под крышкой на слабом огне 12 мин, 5 мин без огня. Слоем на противень духовки 30 × 40, на столе ≤ 30 мин.",
-    "Цветную капусту из морозилки, 460 г на 4 обеда, — в 2 л кипящей воды в кастрюле 4 л: снова до кипения и 4–6 мин (так на пачке). Вынуть шумовкой в большую стальную миску с холодной водой, затем на дуршлаг. Воду оставить остывать в кастрюле.",
-    "Обеды 3–4 фев (фламандское рагу с цветной капустой и булгуром, Свете — рис): фламандское рагу, 2 пачки по 400 г — из холодильника. Подписать 4 контейнера (блюдо, кто, день): Виталию 2 × пластиковый 1 л, Свете 2 × пластиковый 750 мл.",
-    "Мясо с соусом взвесить и разделить большой стальной ложкой: Виталию по 30 %, Свете по 20 %.",
-    "Гарнир взвесить и разделить: булгур (готовый) — только Виталию, по 50 %; цветная капуста (замор.) — Виталию по 27 %, Свете по 23 %; каждому контейнеру — свой пакет с застёжкой.",
-    "В каждый контейнер Светы — запечатанный стаканчик белого риса.",
-    "Все 4 обеда — в холодильник, крышки не защёлкивать. Перед сном, не раньше чем через 3–4 ч: закрыть, обеды на 4 фев — в морозилку.",
-    "Из морозилки в холодильник: скампи (ужин 3 фев)"
+    "Из морозилки в холодильник: скампи (ужин 3 февраля).",
+    "Булгур: 116 г сухого и 230 мл воды — в кастрюлю 1,5 л, доведите до кипения, затем 12 мин под крышкой на слабом огне и 5 мин без огня. Разложите слоем на противень 30 × 40 см и остудите на столе, не дольше 30 мин.",
+    "Цветную капусту из морозилки, 460 г на 4 обеда, — в 2 л кипящей воды в кастрюле 4 л: снова до кипения и 2–3 мин (вдвое меньше, чем на пачке: дойдёт в микроволновке). Выньте шумовкой в большую стальную миску с холодной водой, затем — на дуршлаг. Воду оставьте остывать в кастрюле.",
+    "Обеды 3–4 февраля (фламандское рагу с цветной капустой и булгуром; Свете — рис вместо булгура): фламандское рагу, 2 пачки по 400 г, — из холодильника. Подпишите 4 контейнера (блюдо, кто, день): Виталию — 2 пластиковых по 1 л, Свете — 2 пластиковых по 750 мл.",
+    "Мясо с соусом взвесьте и разделите большой стальной ложкой: Виталию по 30 % (≈ 244 г), Свете по 20 % (≈ 156 г).",
+    "Гарнир взвесьте и разделите: булгур (готовый) — только Виталию, пополам (по ≈ 145 г); цветную капусту — Виталию по 27 % (≈ 125 г), Свете по 23 % (≈ 105 г). Каждому контейнеру — свой пакет с застёжкой.",
+    "В каждый контейнер Светы положите запечатанный стаканчик белого риса.",
+    "Все 4 обеда — в холодильник, крышки не защёлкивайте. Перед сном, не раньше чем через 3–4 ч, закройте их, а обеды на 4 февраля уберите в морозилку."
    ]
   },
   {
@@ -1852,7 +1851,7 @@
    "weekday": "ср",
    "breakfast": {
     "dish": "b_weetabix",
-    "name": "Weetabix с бананом: Виталию на соевом напитке, Свете на молоке",
+    "name": "Weetabix с бананом на соевом напитке; Свете — на молоке",
     "steps": [],
     "portions": {
      "vitaly": [
@@ -1887,9 +1886,9 @@
    },
    "lunch": {
     "dish": "l_vlaamse",
-    "name": "Фламандское рагу с цветной капустой и булгуром, Свете — рис",
+    "name": "Фламандское рагу с цветной капустой и булгуром; Свете — рис вместо булгура",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с гарниром вынуть. Мясо — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 1–2 мин, минута под крышкой."
+     "Микроволновка на 50–70 % мощности. Выньте пакет с гарниром. Мясо в контейнере — под крышкой 3 мин, перемешайте; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 3 мин, минуту под крышкой. Свете рис: стаканчик Lassie надорвите с края, 2 мин."
     ],
     "portions": {
      "vitaly": [
@@ -1924,15 +1923,14 @@
    },
    "dinner": {
     "dish": "d_scampi",
-    "name": "Лингвине со скампи и горошком, чеснок, петрушка",
+    "name": "Лингвини со скампи и горошком",
     "steps": [
-     "Скампи оттаяли в холодильнике: обсушить, посолить LoSalt: Виталию 3,0 г, Свете 1,0 г.",
-     "Горошек из морозилки, 245 г, — в кипящую воду в кастрюле 2 л (воду поставить на плиту заранее): 6–8 мин на среднем огне (так на пачке). Вынуть большим ситом, воду оставить остывать в кастрюле.",
-     "Горошек посолить LoSalt 1,0 г, разделить: Виталию 145 г, Свете 100 г.",
-     "Воду для лингвине — в кастрюлю 4 л, до кипения. Не солить: соль — на скампи.",
-     "Большая стальная сковорода, масло 9 г, средний огонь: чеснок 30 с, скампи по 1–2 мин с каждой стороны, до розового.",
-     "Лингвине — в кипящую воду на 2–3 мин (свежая), откинуть, сразу в сковороду к скампи, 1 мин перемешивать.",
-     "Пасту со скампи разделить: Виталию 74 %, Свете 26 %. Тарелки ополоснуть горячей водой и вытереть. Оливковое масло, лимонный сок, петрушка."
+     "Поставьте кастрюлю 4 л с водой на сильный огонь под крышку. Воду не солите: соль — на скампи.",
+     "Скампи оттаяли в холодильнике. Обсушите их и посолите: 4 г соли на все.",
+     "Горошек из морозилки, 245 г, — в кипящую воду на 6–8 мин. Выньте большим ситом, посолите 1 г соли и разделите: Виталию 145 г, Свете 100 г. Воду не выливайте.",
+     "Сотейник, подсолнечное масло 9 г, средне-сильный огонь: скампи в один слой, по 1–2 мин с каждой стороны, до розового и непрозрачного; на последние 30 с — чеснок, 7 г, мелко нарезанный.",
+     "Лингвини — в ту же кипящую воду на 2–3 мин. Переложите их ложкой для спагетти в сотейник к скампи вместе с 3 ст. л. воды от варки и перемешивайте 1 мин. Воду оставьте остывать в кастрюле.",
+     "Ополосните тарелки горячей водой и вытрите. Пасту со скампи разделите по весу: Виталию 74 %, Свете 26 %. Сверху оливковое масло, лимонный сок и петрушка."
     ],
     "portions": {
      "vitaly": [
@@ -1941,7 +1939,7 @@
        "grams": 371
       },
       {
-       "food": "свежая цельнозерновая лингвине (вес сырой)",
+       "food": "свежие цельнозерновые лингвини (сырой вес)",
        "grams": 187
       },
       {
@@ -1965,7 +1963,7 @@
        "grams": 3
       },
       {
-       "food": "оливковое масло (заправить)",
+       "food": "оливковое масло (для заправки)",
        "grams": 6
       }
      ],
@@ -1975,7 +1973,7 @@
        "grams": 129
       },
       {
-       "food": "свежая цельнозерновая лингвине (вес сырой)",
+       "food": "свежие цельнозерновые лингвини (сырой вес)",
        "grams": 63
       },
       {
@@ -1999,7 +1997,7 @@
        "grams": 2
       },
       {
-       "food": "оливковое масло (заправить)",
+       "food": "оливковое масло (для заправки)",
        "grams": 4
       }
      ]
@@ -2016,7 +2014,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -2029,16 +2027,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -2061,7 +2059,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 40
        }
       ]
@@ -2080,7 +2078,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -2103,7 +2101,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -2127,9 +2125,7 @@
     }
    },
    "evening": [
-    "Из морозилки в холодильник: обеды на 4 фев",
-    "Из морозилки в холодильник: хаше 600 г (обеды 5–6 фев)",
-    "Из морозилки в холодильник: пакет кальмара на этот ужин (ужин 4 фев)"
+    "Из морозилки в холодильник: обеды на 4 февраля, пакет кальмара (ужин 4 февраля); из ларя: хаше 600 г (обеды 5–6 февраля)."
    ]
   },
   {
@@ -2173,9 +2169,9 @@
    },
    "lunch": {
     "dish": "l_vlaamse",
-    "name": "Фламандское рагу с цветной капустой и булгуром, Свете — рис",
+    "name": "Фламандское рагу с цветной капустой и булгуром; Свете — рис вместо булгура",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с гарниром вынуть. Мясо — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 1–2 мин, минута под крышкой."
+     "Микроволновка на 50–70 % мощности. Выньте пакет с гарниром. Мясо в контейнере — под крышкой 3 мин, перемешайте; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 3 мин, минуту под крышкой. Свете рис: стаканчик Lassie надорвите с края, 2 мин."
     ],
     "portions": {
      "vitaly": [
@@ -2210,14 +2206,14 @@
    },
    "dinner": {
     "dish": "d_squid",
-    "name": "Кальмар на сковороде с рисом и брокколи, чеснок, лимон",
+    "name": "Кальмар на сковороде с рисом и брокколи",
     "steps": [
-     "Кальмар оттаял в холодильнике: тушки разрезать вдоль, раскрыть, надрезать сеткой, обсушить, посолить LoSalt: Виталию 2,0 г, Свете 2,0 г.",
-     "Брокколи из морозилки, 350 г, — в кипящую воду в кастрюле 4 л (воду поставить на плиту заранее): снова до кипения и 4 мин (так на пачке). Вынуть шумовкой, воду оставить остывать в кастрюле.",
-     "Брокколи посолить LoSalt 1,4 г, разделить: Виталию 175 г, Свете 175 г.",
-     "Рис Lassie: Виталию 2 стаканчика бурого, Свете 1 стаканчик белого — надорвать край, в микроволновку на 60 % мощности пару 4 мин, потом один 2 мин, минута постоять.",
-     "Большая стальная сковорода, сильный огонь, масло 7 г: кальмар 1 мин, перевернуть, чеснок, ещё 1 мин — дольше станет резиновым.",
-     "Кальмар нарезать полосками и разделить по весу: Виталию 51 %, Свете 49 %. Тарелки ополоснуть горячей водой и вытереть. Лимонный сок, петрушка, оливковое масло."
+     "Поставьте кастрюлю 4 л с водой на сильный огонь под крышку.",
+     "Кальмар оттаял в холодильнике. Тушки разрежьте вдоль, раскройте, надрежьте сеткой, обсушите и посолите: 4 г соли на все.",
+     "Брокколи из морозилки, 350 г, — в кипящую воду: снова до кипения и 4 мин. Выньте шумовкой, посолите 1,4 г соли и разделите пополам, по 175 г. Воду оставьте остывать в кастрюле.",
+     "Рис Lassie надорвите с края: 2 стаканчика бурого (Виталию) — вместе 4 мин на 60 % мощности, потом стаканчик белого (Свете) — 2 мин; дайте постоять минуту.",
+     "Чеснок, 5 г, мелко нарежьте. Большая стальная сковорода, сильный огонь, подсолнечное масло — 7 г на все заходы. Жарьте по одной тушке: 1 мин, переверните, добавьте щепоть чеснока, ещё 1 мин — не дольше, иначе кальмар станет резиновым. Между заходами сковороду не мойте.",
+     "Ополосните тарелки горячей водой и вытрите. Кальмар нарежьте полосками и разделите пополам. Сверху лимонный сок, петрушка и оливковое масло."
     ],
     "portions": {
      "vitaly": [
@@ -2250,7 +2246,7 @@
        "grams": 3
       },
       {
-       "food": "оливковое масло (заправить)",
+       "food": "оливковое масло (для заправки)",
        "grams": 6
       }
      ],
@@ -2284,7 +2280,7 @@
        "grams": 2
       },
       {
-       "food": "оливковое масло (заправить)",
+       "food": "оливковое масло (для заправки)",
        "grams": 4
       }
      ]
@@ -2301,7 +2297,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -2314,16 +2310,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -2346,7 +2342,7 @@
         "grams": 155
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 40
        }
       ]
@@ -2365,7 +2361,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -2388,7 +2384,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -2416,13 +2412,13 @@
     }
    },
    "evening": [
-    "Стручковую фасоль из морозилки, 210 г на 2 обеда Светы, — в 2 л кипящей воды в кастрюле 4 л: 7–8 мин на среднем огне (так на пачке). Вынуть шумовкой в большую стальную миску с холодной водой, затем на дуршлаг. Воду оставить остывать в кастрюле.",
-    "Красную капусту с яблоком из морозилки, 280 г на 2 обеда Виталия, — в сотейник, под крышкой на среднем огне, помешивая: 12–15 мин, до горячего в середине (на пачке — 10–12 мин на 225 г). Слоем на противень духовки 30 × 40, на столе ≤ 30 мин.",
-    "Обеды 5–6 фев (хаше с пюре и красной капустой с яблоком, Свете — стручковая фасоль): хаше 600 г — из холодильника. Подписать 4 контейнера (блюдо, кто, день): Виталию 2 × пластиковый 1 л, Свете 2 × пластиковый 750 мл.",
-    "Мясо с соусом взвесить и разделить большой стальной ложкой: Виталию по 28 %, Свете по 22 %.",
-    "Гарнир взвесить и разделить: картофельное пюре AH — Виталию по 25 %, Свете по 25 %; красная капуста с яблоком — только Виталию, по 50 %; стручковая фасоль (замор.) — только Свете, по 50 %; пюре и овощи — в разные пакеты с застёжкой.",
-    "Все 4 обеда — в холодильник, крышки не защёлкивать. Перед сном, не раньше чем через 3–4 ч: закрыть, обеды на 6 фев — в морозилку.",
-    "Из морозилки в холодильник: утиная грудка, 2 шт. (ужин 5 фев)"
+    "Из ларя в холодильник: 2 утиные грудки (ужин 5 февраля).",
+    "Стручковую фасоль из морозилки, 210 г на 2 обеда Светы, — в 2 л кипящей воды в кастрюле 4 л: 3–4 мин на среднем огне (вдвое меньше, чем на пачке: дойдёт в микроволновке). Выньте шумовкой в большую стальную миску с холодной водой, затем — на дуршлаг. Воду оставьте остывать в кастрюле.",
+    "Красную капусту с яблоком из морозилки, 280 г на 2 обеда Виталия, — в сотейник. Грейте под крышкой на среднем огне 12–15 мин, помешивая, до горячего в середине. Разложите слоем на противень 30 × 40 см и остудите на столе, не дольше 30 мин.",
+    "Обеды 5–6 февраля (хаше с пюре и красной капустой с яблоком; Свете — стручковая фасоль вместо капусты): хаше 600 г — из холодильника. Подпишите 4 контейнера (блюдо, кто, день): Виталию — 2 пластиковых по 1 л, Свете — 2 пластиковых по 750 мл.",
+    "Мясо с соусом взвесьте и разделите большой стальной ложкой: Виталию по 28 % (≈ 167 г), Свете по 22 % (≈ 133 г).",
+    "Гарнир взвесьте и разделите: картофельное пюре AH — поровну на 4 контейнера (по ≈ 225 г); красную капусту с яблоком — только Виталию, пополам (по ≈ 140 г); стручковую фасоль — только Свете, пополам (по ≈ 105 г). Пюре и овощи — в разные пакеты с застёжкой.",
+    "Все 4 обеда — в холодильник, крышки не защёлкивайте. Перед сном, не раньше чем через 3–4 ч, закройте их, а обеды на 6 февраля уберите в морозилку."
    ]
   },
   {
@@ -2431,7 +2427,7 @@
    "weekday": "пт",
    "breakfast": {
     "dish": "b_yogurt",
-    "name": "Кварк с мюсли, мёдом и грушей / йогурт с мёдом, миндалём и грушей",
+    "name": "Кварк с мюсли, мёдом и грушей; Свете — йогурт и миндаль вместо кварка и мюсли",
     "steps": [],
     "portions": {
      "vitaly": [
@@ -2474,9 +2470,9 @@
    },
    "lunch": {
     "dish": "l_hachee",
-    "name": "Хаше с пюре и красной капустой с яблоком, Свете — стручковая фасоль",
+    "name": "Хаше с пюре и красной капустой с яблоком; Свете — стручковая фасоль вместо капусты",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с гарниром вынуть. Мясо — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 1–2 мин, минута под крышкой."
+     "Микроволновка на 50–70 % мощности. Выньте оба пакета. Мясо и пюре — рядом в контейнере, под крышкой 4 мин; перемешайте пюре, ещё 2 мин; если в середине лёд — ещё 2 мин. Овощи из второго пакета — сверху, ещё 2 мин, минуту под крышкой."
     ],
     "portions": {
      "vitaly": [
@@ -2511,15 +2507,14 @@
    },
    "dinner": {
     "dish": "d_duck",
-    "name": "Утиная грудка с капустой кале и чечевицей, соус jus, Свете — рис",
+    "name": "Утиная грудка с капустой кале и чечевицей; Свете — рис вместо чечевицы",
     "steps": [
-     "Кожу утиной грудки надрезать сеткой, посолить LoSalt: Виталию 1,8 г, Свете 1,4 г. В холодную большую стальную сковороду кожей вниз, средний огонь 8–10 мин, перевернуть на 2–3 мин, до 55–57 °C в центре (щуп).",
-     "Капусту кале из морозилки, 245 г, — в кастрюлю 1,5 л с 50 мл воды, под крышкой на среднем огне, помешивая: 10–12 мин (на пачке — 10 мин на 225 г).",
-     "Капусту кале посолить LoSalt 1,0 г, разделить: Виталию 130 г, Свете 115 г.",
-     "Чечевицу — Виталию, всю банку: откинуть, промыть, прогреть в кастрюле 750 мл с ложкой воды 4 мин.",
-     "Рис Lassie: Свете 1 стаканчик белого — надорвать край, в микроволновку на 60 % мощности 2 мин, минута постоять.",
-     "Утку — на доску на 5 мин. Жир из сковороды слить в банку, кубик соуса jus — в сковороду с ложкой воды, 1 мин, снять с огня, вмешать кусочек холодного масла и пару капель красного винного уксуса.",
-     "Утку нарезать и разделить по весу: Виталию 57 %, Свете 43 %. Тарелки ополоснуть горячей водой и вытереть. Полить соусом, сверху петрушка."
+     "Кожу утиных грудок надрежьте сеткой и посолите: 3,2 г соли на обе. Положите их кожей вниз в холодную большую стальную сковороду: средний огонь 8–10 мин, переверните на 2–3 мин, до 55–57 °C в центре (щуп).",
+     "Капусту кале из морозилки, 245 г, — в кастрюлю 1,5 л с 50 мл воды. Грейте под крышкой на среднем огне 10–12 мин, помешивая. Посолите 1 г соли и разделите: Виталию 130 г, Свете 115 г.",
+     "Чечевица — только Виталию, вся банка: откиньте на сито, промойте и прогрейте 4 мин в кастрюле 750 мл с 1 ст. л. воды.",
+     "Грудки — на доску, дайте им полежать 5 мин. Пока они лежат — рис Свете: стаканчик белого Lassie надорвите с края, 2 мин на 60 % мощности, дайте постоять минуту.",
+     "Жир из сковороды слейте в банку. Кубик соуса jus — в сковороду из-под утки с 1 ст. л. воды, средний огонь 1–2 мин, до кипения, соскребая обжарку. Снимите с огня, вмешайте 6 г холодного сливочного масла и пару капель красного винного уксуса.",
+     "Ополосните тарелки горячей водой и вытрите. Утку нарежьте и разделите по весу: Виталию 57 %, Свете 43 %. Полейте соусом, сверху петрушка."
     ],
     "portions": {
      "vitaly": [
@@ -2587,7 +2582,7 @@
         "grams": 150
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -2600,16 +2595,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -2632,7 +2627,7 @@
         "grams": 150
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 45
        }
       ]
@@ -2651,7 +2646,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -2674,7 +2669,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -2698,9 +2693,7 @@
     }
    },
    "evening": [
-    "Из морозилки в холодильник: обеды на 6 фев",
-    "Из морозилки в холодильник: пулд-порк 500 г (обеды 7–8 фев)",
-    "Из морозилки в холодильник: лосось, 3 филе (ужин 6 фев)"
+    "Из морозилки в холодильник: обеды на 6 февраля, 3 филе лосося (ужин 6 февраля); из ларя: пулд-порк 500 г (обеды 7–8 февраля)."
    ]
   },
   {
@@ -2709,7 +2702,7 @@
    "weekday": "сб",
    "breakfast": {
     "dish": "b_oats",
-    "name": "Овсянка на соевом напитке с арахисовой пастой и грушей / тост с гаудой и грушей",
+    "name": "Овсянка на соевом напитке с арахисовой пастой и грушей; Свете — тост с гаудой и грушей",
     "steps": [],
     "portions": {
      "vitaly": [
@@ -2748,9 +2741,9 @@
    },
    "lunch": {
     "dish": "l_hachee",
-    "name": "Хаше с пюре и красной капустой с яблоком, Свете — стручковая фасоль",
+    "name": "Хаше с пюре и красной капустой с яблоком; Свете — стручковая фасоль вместо капусты",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с гарниром вынуть. Мясо — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 1–2 мин, минута под крышкой."
+     "Микроволновка на 50–70 % мощности. Выньте оба пакета. Мясо и пюре — рядом в контейнере, под крышкой 4 мин; перемешайте пюре, ещё 2 мин; если в середине лёд — ещё 2 мин. Овощи из второго пакета — сверху, ещё 2 мин, минуту под крышкой."
     ],
     "portions": {
      "vitaly": [
@@ -2785,19 +2778,19 @@
    },
    "dinner": {
     "dish": "d_salmon",
-    "name": "Лосось с рисом и брокколи, лимон, петрушка, оливковое масло",
+    "name": "Лосось с рисом и брокколи",
     "steps": [
-     "Лосось обсушить, посолить LoSalt: Виталию 2,0 г, Свете 1,0 г.",
-     "Брокколи из морозилки, 280 г, — в кипящую воду в кастрюле 2 л (воду поставить на плиту заранее): снова до кипения и 4 мин (так на пачке). Вынуть шумовкой, воду оставить остывать в кастрюле.",
-     "Брокколи посолить LoSalt 1,1 г, разделить: Виталию 140 г, Свете 140 г.",
-     "Рис Lassie: Виталию 2 стаканчика бурого, Свете 1 стаканчик белого — надорвать край, в микроволновку на 60 % мощности пару 4 мин, потом один 2 мин, минута постоять.",
-     "Блинная сковорода, средний огонь, масло 6 г: лосось по 3–4 мин с каждой стороны, до 48–50 °C в центре (щуп). Виталию 2 филе, Свете 1.",
-     "Тарелки ополоснуть горячей водой и вытереть. На тарелке — лимонный сок, рубленая петрушка, оливковое масло."
+     "Поставьте кастрюлю 2 л с водой на сильный огонь под крышку.",
+     "Лосось обсушите и посолите: 3 г соли на все 3 филе.",
+     "Брокколи из морозилки, 280 г, — в кипящую воду: снова до кипения и 4 мин. Выньте шумовкой, посолите 1,1 г соли и разделите пополам, по 140 г. Воду оставьте остывать в кастрюле.",
+     "Блинная сковорода, подсолнечное масло 6 г, средний огонь: лосось по 3–4 мин с каждой стороны, до 48–50 °C в центре (щуп).",
+     "Рис Lassie надорвите с края: 2 стаканчика бурого (Виталию) — вместе 4 мин на 60 % мощности, потом стаканчик белого (Свете) — 2 мин; дайте постоять минуту.",
+     "Ополосните тарелки горячей водой и вытрите. Виталию 2 филе, Свете 1. Сверху лимонный сок, рубленая петрушка и оливковое масло."
     ],
     "portions": {
      "vitaly": [
       {
-       "food": "лосось, филе по 125 г",
+       "food": "филе лосося (по 125 г)",
        "grams": 250
       },
       {
@@ -2821,13 +2814,13 @@
        "grams": 3
       },
       {
-       "food": "оливковое масло (заправить)",
+       "food": "оливковое масло (для заправки)",
        "grams": 6
       }
      ],
      "sveta": [
       {
-       "food": "лосось, филе по 125 г",
+       "food": "филе лосося (по 125 г)",
        "grams": 125
       },
       {
@@ -2851,7 +2844,7 @@
        "grams": 2
       },
       {
-       "food": "оливковое масло (заправить)",
+       "food": "оливковое масло (для заправки)",
        "grams": 4
       }
      ]
@@ -2868,7 +2861,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -2881,16 +2874,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -2913,7 +2906,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 40
        }
       ]
@@ -2932,7 +2925,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -2955,7 +2948,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -2979,15 +2972,15 @@
     }
    },
    "evening": [
-    "Булгур: 72 г сухого и 140 мл воды в кастрюле 1,5 л с крышкой — до кипения, под крышкой на слабом огне 12 мин, 5 мин без огня. Слоем на противень духовки 30 × 40, на столе ≤ 30 мин.",
-    "Стручковую фасоль из морозилки, 310 г на 4 обеда, — в 2 л кипящей воды в кастрюле 4 л: 7–8 мин на среднем огне (так на пачке). Вынуть шумовкой в большую стальную миску с холодной водой, затем на дуршлаг. Воду оставить остывать в кастрюле.",
-    "Кукурузу и красную фасоль откинуть и промыть.",
-    "Обеды 7–8 фев (боул: пулд-порк, кукуруза, красная фасоль, стручковая фасоль и булгур, Свете — рис): пулд-порк 500 г — из холодильника. Подписать 4 контейнера (блюдо, кто, день): Виталию 2 × пластиковый 1 л, Свете 2 × пластиковый 750 мл.",
-    "Мясо с соусом взвесить и разделить большой стальной ложкой: Виталию по 28 %, Свете по 22 %.",
-    "Гарнир взвесить и разделить: булгур (готовый) — только Виталию, по 50 %; кукуруза — Виталию по 25 %, Свете по 25 %; красная фасоль — Виталию по 26 %, Свете по 24 %; стручковая фасоль (замор.) — Виталию по 27 %, Свете по 23 %; каждому контейнеру — свой пакет с застёжкой.",
-    "В каждый контейнер Светы — запечатанный стаканчик белого риса.",
-    "Все 4 обеда — в холодильник, крышки не защёлкивать. Перед сном, не раньше чем через 3–4 ч: закрыть, обеды на 8 фев — в морозилку.",
-    "Из морозилки в холодильник: говядина 24 ч (ужин 7 фев)"
+    "Из ларя в холодильник: томлёная говядина (ужин 7 февраля).",
+    "Булгур: 72 г сухого и 140 мл воды — в кастрюлю 1,5 л, доведите до кипения, затем 12 мин под крышкой на слабом огне и 5 мин без огня. Разложите слоем на противень 30 × 40 см и остудите на столе, не дольше 30 мин.",
+    "Стручковую фасоль из морозилки, 310 г на 4 обеда, — в 2 л кипящей воды в кастрюле 4 л: 3–4 мин на среднем огне (вдвое меньше, чем на пачке: дойдёт в микроволновке). Выньте шумовкой в большую стальную миску с холодной водой, затем — на дуршлаг. Воду оставьте остывать в кастрюле.",
+    "Кукурузу и красную фасоль откиньте на сито и промойте.",
+    "Обеды 7–8 февраля (пулд-порк с булгуром, кукурузой, красной и стручковой фасолью; Свете — рис вместо булгура): пулд-порк 500 г — из холодильника. Подпишите 4 контейнера (блюдо, кто, день): Виталию — 2 пластиковых по 1 л, Свете — 2 пластиковых по 750 мл.",
+    "Мясо с соусом взвесьте и разделите большой стальной ложкой: Виталию по 28 % (≈ 140 г), Свете по 22 % (≈ 110 г).",
+    "Гарнир взвесьте и разделите: булгур (готовый) — только Виталию, пополам (по ≈ 90 г); кукурузу — поровну на 4 контейнера (по ≈ 71 г); красную фасоль — Виталию по 26 % (≈ 64 г), Свете по 24 % (≈ 61 г); стручковую фасоль — Виталию по 27 % (≈ 85 г), Свете по 23 % (≈ 70 г). Каждому контейнеру — свой пакет с застёжкой.",
+    "В каждый контейнер Светы положите запечатанный стаканчик белого риса.",
+    "Все 4 обеда — в холодильник, крышки не защёлкивайте. Перед сном, не раньше чем через 3–4 ч, закройте их, а обеды на 8 февраля уберите в морозилку."
    ]
   },
   {
@@ -2996,7 +2989,7 @@
    "weekday": "вс",
    "breakfast": {
     "dish": "b_yogurt",
-    "name": "Кварк с мюсли, мёдом и грушей / йогурт с мёдом, миндалём и грушей",
+    "name": "Кварк с мюсли, мёдом и грушей; Свете — йогурт и миндаль вместо кварка и мюсли",
     "steps": [],
     "portions": {
      "vitaly": [
@@ -3039,9 +3032,9 @@
    },
    "lunch": {
     "dish": "l_pulled_pork",
-    "name": "Боул: пулд-порк, кукуруза, красная фасоль, стручковая фасоль и булгур, Свете — рис",
+    "name": "Пулд-порк с булгуром, кукурузой, красной и стручковой фасолью; Свете — рис вместо булгура",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с гарниром вынуть. Мясо — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 1–2 мин, минута под крышкой. Свете рис: стаканчик надорвать, 2 мин."
+     "Микроволновка на 50–70 % мощности. Выньте пакет с гарниром. Мясо в контейнере — под крышкой 3 мин, перемешайте; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 3 мин, минуту под крышкой. Свете рис: стаканчик Lassie надорвите с края, 2 мин."
     ],
     "portions": {
      "vitaly": [
@@ -3092,18 +3085,18 @@
    },
    "dinner": {
     "dish": "d_sukade",
-    "name": "Говядина 24 часа в соусе с тостом и горошком",
+    "name": "Томлёная говядина (sukade) с тостом и горошком",
     "steps": [
-     "Говядину с соусом — в сотейник под крышкой, слабый огонь 10–12 мин, перевернуть на середине.",
-     "Горошек из морозилки, 295 г, — в кипящую воду в кастрюле 2 л (воду поставить на плиту заранее): 6–8 мин на среднем огне (так на пачке). Вынуть большим ситом, воду оставить остывать в кастрюле.",
-     "Горошек посолить LoSalt 1,2 г, разделить: Виталию 195 г, Свете 100 г.",
-     "Говядину вынуть, обсушить, 2 мин на сухой горячей большой стальной сковороде. Соус снять с огня, вмешать кусочек холодного масла и пару капель красного винного уксуса. Хлеб — в тостер.",
-     "Говядину нарезать и разделить по весу: Виталию 56 %, Свете 44 %. Тарелки ополоснуть горячей водой и вытереть. Полить соусом, петрушка."
+     "Поставьте кастрюлю 2 л с водой на сильный огонь под крышку.",
+     "Говядину, пока холодная, нарежьте ломтями 1,5 см. Вместе с соусом — в сотейник под крышку: на среднем огне доведите соус до кипения, затем 8–9 мин на слабом, до горячего в середине.",
+     "Горошек из морозилки, 295 г, — в кипящую воду на 6–8 мин. Выньте большим ситом, посолите 1,2 г соли и разделите: Виталию 195 г, Свете 100 г. Воду оставьте остывать в кастрюле.",
+     "Ломти выньте из соуса, обсушите и обжарьте на горячей большой стальной сковороде без масла, по 1 мин с каждой стороны. Соус снимите с огня, вмешайте 6 г холодного сливочного масла и пару капель красного винного уксуса. Хлеб — в тостер.",
+     "Ополосните тарелки горячей водой и вытрите. Говядину разделите по весу: Виталию 56 %, Свете 44 %. Полейте соусом, сверху петрушка."
     ],
     "portions": {
      "vitaly": [
       {
-       "food": "говядина 24 ч в соусе (The Butchery)",
+       "food": "томлёная говядина sukade в соусе (The Butchery)",
        "grams": 306
       },
       {
@@ -3125,7 +3118,7 @@
      ],
      "sveta": [
       {
-       "food": "говядина 24 ч в соусе (The Butchery)",
+       "food": "томлёная говядина sukade в соусе (The Butchery)",
        "grams": 244
       },
       {
@@ -3158,7 +3151,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -3171,16 +3164,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -3203,7 +3196,7 @@
         "grams": 155
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 40
        }
       ]
@@ -3222,7 +3215,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -3245,7 +3238,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -3269,10 +3262,8 @@
     }
    },
    "evening": [
-    "Закупка AH 2: хлеб — сразу в морозилку, тостить из замороженного; куриное филе — сразу в морозилку, подписать дату ужина; порцию гауды на эту неделю (48 г) — из морозилки в холодильник; бананы с прошлой недели — очистить, разломить и в морозилку для коктейля Виталия.",
-    "Из морозилки в холодильник: обеды на 8 фев",
-    "Из морозилки в холодильник: бургиньон 600 г (обеды 9–10 фев)",
-    "Из морозилки в холодильник: 2 стейка (ужин 8 фев)"
+    "Из морозилки в холодильник: обеды на 8 февраля; из ларя: бургиньон 600 г (обеды 9–10 февраля), 2 стейка (ужин 8 февраля).",
+    "Закупка AH 2: хлеб — сразу в морозилку, в тостер прямо оттуда; куриное филе — сразу в морозилку, подпишите дату ужина; 2 филе лосося — в морозилку (ужин 11 февраля); порцию гауды на эту неделю (48 г) переложите из морозилки в холодильник; бананы с прошлой недели очистите, разломите и уберите в морозилку для коктейля Виталия."
    ]
   },
   {
@@ -3281,12 +3272,12 @@
    "weekday": "пн",
    "breakfast": {
     "dish": "b_omelet",
-    "name": "Омлет с гаудой, черри и цельнозерновым тостом",
+    "name": "Омлет с гаудой, помидорами черри и цельнозерновым тостом",
     "steps": [],
     "portions": {
      "vitaly": [
       {
-       "food": "яйца",
+       "food": "яйца, 3 шт.",
        "grams": 150
       },
       {
@@ -3302,13 +3293,13 @@
        "grams": 4
       },
       {
-       "food": "черри",
+       "food": "помидоры черри",
        "grams": 140
       }
      ],
      "sveta": [
       {
-       "food": "яйца",
+       "food": "яйца, 2 шт.",
        "grams": 100
       },
       {
@@ -3324,7 +3315,7 @@
        "grams": 3
       },
       {
-       "food": "черри",
+       "food": "помидоры черри",
        "grams": 110
       }
      ]
@@ -3332,9 +3323,9 @@
    },
    "lunch": {
     "dish": "l_pulled_pork",
-    "name": "Боул: пулд-порк, кукуруза, красная фасоль, стручковая фасоль и булгур, Свете — рис",
+    "name": "Пулд-порк с булгуром, кукурузой, красной и стручковой фасолью; Свете — рис вместо булгура",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с гарниром вынуть. Мясо — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 1–2 мин, минута под крышкой. Свете рис: стаканчик надорвать, 2 мин."
+     "Микроволновка на 50–70 % мощности. Выньте пакет с гарниром. Мясо в контейнере — под крышкой 3 мин, перемешайте; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 3 мин, минуту под крышкой. Свете рис: стаканчик Lassie надорвите с края, 2 мин."
     ],
     "portions": {
      "vitaly": [
@@ -3385,18 +3376,18 @@
    },
    "dinner": {
     "dish": "d_steak",
-    "name": "Говяжий стейк с тостом и брокколи, соус jus",
+    "name": "Говяжий стейк с тостом и брокколи",
     "steps": [
-     "Стейки обсушить, посолить LoSalt: Виталию 2,2 г, Свете 1,0 г. Большая стальная сковорода, сильный огонь: по 2–3 мин с каждой стороны, до 52–54 °C (щуп). 5 мин отдохнуть на доске.",
-     "Брокколи из морозилки, 250 г, — в кипящую воду в кастрюле 2 л (воду поставить на плиту заранее): снова до кипения и 4 мин (так на пачке). Вынуть шумовкой, воду оставить остывать в кастрюле.",
-     "Брокколи посолить LoSalt 1,0 г, разделить: Виталию 140 г, Свете 110 г.",
-     "Кубик соуса jus — в сковороду из-под стейков с ложкой воды, снять с огня, вмешать кусочек холодного масла и пару капель красного винного уксуса. Хлеб — в тостер.",
-     "Стейки нарезать и разделить по весу: Виталию 69 %, Свете 31 %. Тарелки ополоснуть горячей водой и вытереть. Полить соусом, петрушка."
+     "Поставьте кастрюлю 2 л с водой на сильный огонь под крышку. Стейки обсушите и посолите: 3,2 г соли на оба.",
+     "Брокколи из морозилки, 250 г, — в кипящую воду: снова до кипения и 4 мин. Выньте шумовкой, посолите 1 г соли и разделите: Виталию 140 г, Свете 110 г. Воду оставьте остывать в кастрюле.",
+     "Пока варится брокколи — стейки: большая стальная сковорода, сильный огонь, по 2–3 мин с каждой стороны, до 52–54 °C (щуп). Дайте мясу полежать на доске 5 мин.",
+     "Кубик соуса jus — в сковороду из-под стейков с 1 ст. л. воды, средний огонь 1–2 мин, до кипения, соскребая обжарку. Снимите с огня, вмешайте 9 г холодного сливочного масла и пару капель красного винного уксуса. Хлеб — в тостер.",
+     "Ополосните тарелки горячей водой и вытрите. Стейки нарежьте и разделите по весу: Виталию 69 %, Свете 31 %. Полейте соусом, сверху петрушка."
     ],
     "portions": {
      "vitaly": [
       {
-       "food": "кугельбифштекс",
+       "food": "говяжий стейк (kogelbiefstuk)",
        "grams": 275
       },
       {
@@ -3422,7 +3413,7 @@
      ],
      "sveta": [
       {
-       "food": "кугельбифштекс",
+       "food": "говяжий стейк (kogelbiefstuk)",
        "grams": 125
       },
       {
@@ -3459,7 +3450,7 @@
         "grams": 150
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -3472,16 +3463,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -3504,7 +3495,7 @@
         "grams": 150
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 45
        }
       ]
@@ -3523,7 +3514,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -3540,7 +3531,7 @@
    "pills": {
     "vitaly": [
      {
-      "name": "Solgar Man Multiple",
+      "name": "мультивитамины Solgar Man Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -3550,7 +3541,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -3578,13 +3569,13 @@
     }
    },
    "evening": [
-    "Кускус: 435 г сухого — в большую стеклянную миску. 580 мл воды вскипятить в кастрюле 1,5 л, залить (100 мл на 75 г, так на пачке), накрыть тарелкой на 5 мин, разрыхлить вилкой. Слоем на противень духовки 30 × 40, на столе ≤ 30 мин.",
-    "Стручковую фасоль из морозилки, 500 г на 4 обеда, — в 2 л кипящей воды в кастрюле 4 л: 7–8 мин на среднем огне (так на пачке). Вынуть шумовкой в большую стальную миску с холодной водой, затем на дуршлаг. Воду оставить остывать в кастрюле.",
-    "Обеды 9–10 фев (бургиньон с цельнозерновым кускусом и стручковой фасолью): бургиньон 600 г — из холодильника. Подписать 4 контейнера (блюдо, кто, день): Виталию 2 × пластиковый 1 л, Свете 2 × пластиковый 750 мл.",
-    "Мясо с соусом взвесить и разделить большой стальной ложкой: Виталию по 28 %, Свете по 22 %.",
-    "Гарнир взвесить и разделить: цельнозерновой кускус (готовый) — Виталию по 30 %, Свете по 20 %; стручковая фасоль (замор.) — Виталию по 29 %, Свете по 21 %; каждому контейнеру — свой пакет с застёжкой.",
-    "Все 4 обеда — в холодильник, крышки не защёлкивать. Перед сном, не раньше чем через 3–4 ч: закрыть, обеды на 10 фев — в морозилку.",
-    "Из морозилки в холодильник: свиная вырезка, 3 куска (ужин 9 фев)"
+    "Из ларя в холодильник: 3 куска свиной вырезки (ужин 9 февраля).",
+    "Кускус: 435 г сухого — в большую стеклянную миску. Вскипятите 580 мл воды в кастрюле 1,5 л и залейте кускус (100 мл на 75 г), накройте тарелкой на 5 мин, затем разрыхлите вилкой. Разложите слоем на противень 30 × 40 см и остудите на столе, не дольше 30 мин.",
+    "Стручковую фасоль из морозилки, 500 г на 4 обеда, — в 2 л кипящей воды в кастрюле 4 л: 3–4 мин на среднем огне (вдвое меньше, чем на пачке: дойдёт в микроволновке). Выньте шумовкой в большую стальную миску с холодной водой, затем — на дуршлаг. Воду оставьте остывать в кастрюле.",
+    "Обеды 9–10 февраля (бургиньон с цельнозерновым кускусом и стручковой фасолью): бургиньон 600 г — из холодильника. Подпишите 4 контейнера (блюдо, кто, день): Виталию — 2 пластиковых по 1 л, Свете — 2 пластиковых по 750 мл.",
+    "Мясо с соусом взвесьте и разделите большой стальной ложкой: Виталию по 28 % (≈ 167 г), Свете по 22 % (≈ 133 г).",
+    "Гарнир взвесьте и разделите: цельнозерновой кускус (готовый) — Виталию по 30 % (≈ 300 г), Свете по 20 % (≈ 200 г); стручковую фасоль — Виталию по 29 % (≈ 145 г), Свете по 21 % (≈ 105 г). Каждому контейнеру — свой пакет с застёжкой.",
+    "Все 4 обеда — в холодильник, крышки не защёлкивайте. Перед сном, не раньше чем через 3–4 ч, закройте их, а обеды на 10 февраля уберите в морозилку."
    ]
   },
   {
@@ -3630,7 +3621,7 @@
     "dish": "l_bourguignon",
     "name": "Бургиньон с цельнозерновым кускусом и стручковой фасолью",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с гарниром вынуть. Мясо — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 1–2 мин, минута под крышкой."
+     "Микроволновка на 50–70 % мощности. Выньте пакет с гарниром. Мясо в контейнере — под крышкой 3 мин, перемешайте; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 3 мин, минуту под крышкой."
     ],
     "portions": {
      "vitaly": [
@@ -3665,14 +3656,14 @@
    },
    "dinner": {
     "dish": "d_pork_tenderloin",
-    "name": "Свиная вырезка с рисом и цветной капустой, соус jus",
+    "name": "Свиная вырезка с рисом и цветной капустой",
     "steps": [
-     "Вырезку обсушить, посолить LoSalt: Виталию 2,0 г, Свете 1,6 г. Большая стальная сковорода, масло 6 г: со всех сторон 8–10 мин, до 60–63 °C (щуп). 5 мин отдохнуть на доске.",
-     "Цветную капусту из морозилки, 255 г, — в кипящую воду в кастрюле 2 л (воду поставить на плиту заранее): снова до кипения и 4–6 мин (так на пачке). Вынуть шумовкой, воду оставить остывать в кастрюле.",
-     "Цветную капусту посолить LoSalt 1,0 г, разделить: Виталию 140 г, Свете 115 г.",
-     "Рис Lassie: Виталию 2 стаканчика бурого, Свете 1 стаканчик белого — надорвать край, в микроволновку на 60 % мощности пару 4 мин, потом один 2 мин, минута постоять.",
-     "Кубик соуса jus — в сковороду с ложкой воды, снять с огня, вмешать кусочек холодного масла и пару капель красного винного уксуса.",
-     "Вырезку нарезать и разделить по весу: Виталию 57 %, Свете 43 %. Тарелки ополоснуть горячей водой и вытереть. Полить соусом, сверху петрушка."
+     "Поставьте кастрюлю 2 л с водой на сильный огонь под крышку.",
+     "Вырезку обсушите и посолите: 3,6 г соли на все куски. Большая стальная сковорода, подсолнечное масло 6 г, средний огонь: обжаривайте со всех сторон 8–10 мин, до 60–63 °C (щуп). Дайте мясу полежать на доске 5 мин.",
+     "Цветную капусту из морозилки, 255 г, — в кипящую воду: снова до кипения и 4–6 мин. Выньте шумовкой, посолите 1 г соли и разделите: Виталию 140 г, Свете 115 г. Воду оставьте остывать в кастрюле.",
+     "Рис Lassie надорвите с края: 2 стаканчика бурого (Виталию) — вместе 4 мин на 60 % мощности, потом стаканчик белого (Свете) — 2 мин; дайте постоять минуту.",
+     "Кубик соуса jus — в сковороду из-под вырезки с 1 ст. л. воды, средний огонь 1–2 мин, до кипения, соскребая обжарку. Снимите с огня, вмешайте 9 г холодного сливочного масла и пару капель красного винного уксуса.",
+     "Ополосните тарелки горячей водой и вытрите. Вырезку нарежьте и разделите по весу: Виталию 57 %, Свете 43 %. Полейте соусом, сверху петрушка."
     ],
     "portions": {
      "vitaly": [
@@ -3748,7 +3739,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -3761,16 +3752,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -3793,7 +3784,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 40
        }
       ]
@@ -3812,7 +3803,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -3835,7 +3826,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -3859,9 +3850,7 @@
     }
    },
    "evening": [
-    "Из морозилки в холодильник: обеды на 10 фев",
-    "Из морозилки в холодильник: гороховый суп 1 л (обеды 11–12 фев)",
-    "Из морозилки в холодильник: половина рукворста (ужин 10 фев)"
+    "Из морозилки в холодильник: обеды на 10 февраля; из ларя: гороховый суп 1 л (обеды 11–12 февраля), половина рукворста (ужин 10 февраля)."
    ]
   },
   {
@@ -3870,7 +3859,7 @@
    "weekday": "ср",
    "breakfast": {
     "dish": "b_yogurt",
-    "name": "Кварк с мюсли, мёдом и грушей / йогурт с мёдом, миндалём и грушей",
+    "name": "Кварк с мюсли, мёдом и грушей; Свете — йогурт и миндаль вместо кварка и мюсли",
     "steps": [],
     "portions": {
      "vitaly": [
@@ -3915,7 +3904,7 @@
     "dish": "l_bourguignon",
     "name": "Бургиньон с цельнозерновым кускусом и стручковой фасолью",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с гарниром вынуть. Мясо — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 1–2 мин, минута под крышкой."
+     "Микроволновка на 50–70 % мощности. Выньте пакет с гарниром. Мясо в контейнере — под крышкой 3 мин, перемешайте; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 3 мин, минуту под крышкой."
     ],
     "portions": {
      "vitaly": [
@@ -3950,12 +3939,12 @@
    },
    "dinner": {
     "dish": "d_stamppot",
-    "name": "Стамппот с капустой кале и копчёной колбасой",
+    "name": "Стамппот с капустой кале и рукворстом",
     "steps": [
-     "Половину рукворста — в кастрюлю 2 л с горячей водой (поставить на плиту заранее, не кипятить) на 10 мин.",
-     "Кале из морозилки, 390 г, — в сотейник с 50 мл воды, под крышкой на среднем огне, помешивая: 12–15 мин, до горячего в середине. Посолить LoSalt 1,6 г.",
-     "Пюре — из холодильника в тот же сотейник к кале, ещё 5 мин, помешивая, до однородного.",
-     "Тарелки ополоснуть горячей водой и вытереть. Стамппот разделить: Виталию 420 г, Свете 420 г. Колбасу нарезать кружками поверх: Виталию 79 г, Свете 59 г. Рядом ложка дижонской горчицы, петрушка."
+     "Поставьте кастрюлю 2 л с водой на средний огонь. Когда вода станет горячей, но ещё не закипит, положите в неё половину рукворста на 10 мин.",
+     "Капусту кале из морозилки, 390 г, — в сотейник с 50 мл воды. Грейте под крышкой на среднем огне 12–15 мин, помешивая, до горячего в середине. Посолите 1,6 г соли.",
+     "Пюре из холодильника — в тот же сотейник к капусте, ещё 5 мин, помешивая, до однородного.",
+     "Ополосните тарелки горячей водой и вытрите. Стамппот — пополам, по 420 г. Рукворст нарежьте кружками и выложите сверху: Виталию 79 г, Свете 59 г. Рядом — по 1 ч. л. дижонской горчицы и петрушка."
     ],
     "portions": {
      "vitaly": [
@@ -4015,7 +4004,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -4028,16 +4017,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -4060,7 +4049,7 @@
         "grams": 155
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 40
        }
       ]
@@ -4079,7 +4068,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -4102,7 +4091,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -4126,10 +4115,10 @@
     }
    },
    "evening": [
-    "Обеды 11–12 фев (гороховый суп с копчёной колбасой и хлебом): гороховый суп 1 л — из холодильника. Подписать 4 контейнера (блюдо, кто, день): Виталию 2 × бумажный 500 мл, Свете 2 × бумажный 500 мл.",
-    "Суп взвесить и разделить стальным половником: Виталию по 25 %, Свете по 25 %. Хлеб не класть: его берут утром из морозилки.",
-    "Все 4 обеда — в холодильник, крышки не защёлкивать. Перед сном, не раньше чем через 3–4 ч: закрыть, обеды на 12 фев — в морозилку.",
-    "Из морозилки в холодильник: лосось, 3 филе (ужин 11 фев)"
+    "Из морозилки в холодильник: 3 филе лосося (ужин 11 февраля).",
+    "Обеды 11–12 февраля (гороховый суп с рукворстом и хлебом): гороховый суп 1 л — из холодильника. Подпишите 4 контейнера (блюдо, кто, день): Виталию — 2 бумажных по 500 мл, Свете — 2 бумажных по 500 мл.",
+    "Суп взвесьте и разделите стальным половником поровну на 4 контейнера, по ≈ 262 г. Хлеб не кладите: его берут утром из морозилки.",
+    "Все 4 обеда — в холодильник, крышки не защёлкивайте. Перед сном, не раньше чем через 3–4 ч, закройте их, а обеды на 12 февраля уберите в морозилку."
    ]
   },
   {
@@ -4138,7 +4127,7 @@
    "weekday": "чт",
    "breakfast": {
     "dish": "b_weetabix",
-    "name": "Weetabix с бананом: Виталию на соевом напитке, Свете на молоке",
+    "name": "Weetabix с бананом на соевом напитке; Свете — на молоке",
     "steps": [],
     "portions": {
      "vitaly": [
@@ -4173,9 +4162,9 @@
    },
    "lunch": {
     "dish": "l_erwtensoep",
-    "name": "Гороховый суп с копчёной колбасой и хлебом",
+    "name": "Гороховый суп с рукворстом и хлебом",
     "steps": [
-     "Суп — в микроволновку на 50–70 % мощности под крышкой: 3 мин, перемешать, ещё 2–3 мин, минута под крышкой. Хлеб — утром из морозилки в пакет, к обеду оттает."
+     "Суп — в микроволновку на 50–70 % мощности под крышкой: 3 мин, перемешайте, ещё 2–3 мин, минуту под крышкой. Хлеб утром переложите из морозилки в пакет — к обеду оттает."
     ],
     "portions": {
      "vitaly": [
@@ -4202,19 +4191,19 @@
    },
    "dinner": {
     "dish": "d_salmon",
-    "name": "Лосось с рисом и брокколи, лимон, петрушка, оливковое масло",
+    "name": "Лосось с рисом и брокколи",
     "steps": [
-     "Лосось обсушить, посолить LoSalt: Виталию 2,0 г, Свете 1,0 г.",
-     "Брокколи из морозилки, 280 г, — в кипящую воду в кастрюле 2 л (воду поставить на плиту заранее): снова до кипения и 4 мин (так на пачке). Вынуть шумовкой, воду оставить остывать в кастрюле.",
-     "Брокколи посолить LoSalt 1,1 г, разделить: Виталию 140 г, Свете 140 г.",
-     "Рис Lassie: Виталию 2 стаканчика бурого, Свете 1 стаканчик белого — надорвать край, в микроволновку на 60 % мощности пару 4 мин, потом один 2 мин, минута постоять.",
-     "Блинная сковорода, средний огонь, масло 6 г: лосось по 3–4 мин с каждой стороны, до 48–50 °C в центре (щуп). Виталию 2 филе, Свете 1.",
-     "Тарелки ополоснуть горячей водой и вытереть. На тарелке — лимонный сок, рубленая петрушка, оливковое масло."
+     "Поставьте кастрюлю 2 л с водой на сильный огонь под крышку.",
+     "Лосось обсушите и посолите: 3 г соли на все 3 филе.",
+     "Брокколи из морозилки, 280 г, — в кипящую воду: снова до кипения и 4 мин. Выньте шумовкой, посолите 1,1 г соли и разделите пополам, по 140 г. Воду оставьте остывать в кастрюле.",
+     "Блинная сковорода, подсолнечное масло 6 г, средний огонь: лосось по 3–4 мин с каждой стороны, до 48–50 °C в центре (щуп).",
+     "Рис Lassie надорвите с края: 2 стаканчика бурого (Виталию) — вместе 4 мин на 60 % мощности, потом стаканчик белого (Свете) — 2 мин; дайте постоять минуту.",
+     "Ополосните тарелки горячей водой и вытрите. Виталию 2 филе, Свете 1. Сверху лимонный сок, рубленая петрушка и оливковое масло."
     ],
     "portions": {
      "vitaly": [
       {
-       "food": "лосось, филе по 125 г",
+       "food": "филе лосося (по 125 г)",
        "grams": 250
       },
       {
@@ -4238,13 +4227,13 @@
        "grams": 3
       },
       {
-       "food": "оливковое масло (заправить)",
+       "food": "оливковое масло (для заправки)",
        "grams": 6
       }
      ],
      "sveta": [
       {
-       "food": "лосось, филе по 125 г",
+       "food": "филе лосося (по 125 г)",
        "grams": 125
       },
       {
@@ -4268,7 +4257,7 @@
        "grams": 2
       },
       {
-       "food": "оливковое масло (заправить)",
+       "food": "оливковое масло (для заправки)",
        "grams": 4
       }
      ]
@@ -4285,7 +4274,7 @@
         "grams": 150
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -4298,16 +4287,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -4330,7 +4319,7 @@
         "grams": 150
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 45
        }
       ]
@@ -4349,7 +4338,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -4372,7 +4361,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -4400,9 +4389,8 @@
     }
    },
    "evening": [
-    "Из морозилки в холодильник: обеды на 12 фев",
-    "Из морозилки в холодильник: гуляш 600 г (обеды 13–14 фев)",
-    "Из морозилки в холодильник: бризкет 400 г (ужин 12 фев)"
+    "Из морозилки в холодильник: обеды на 12 февраля; из ларя: гуляш 600 г (обеды 13–14 февраля), брискет 400 г (ужин 12 февраля).",
+    "Завтра утром переложите 2 бриоши из ларя в пакет — к ужину оттают."
    ]
   },
   {
@@ -4462,9 +4450,9 @@
    },
    "lunch": {
     "dish": "l_erwtensoep",
-    "name": "Гороховый суп с копчёной колбасой и хлебом",
+    "name": "Гороховый суп с рукворстом и хлебом",
     "steps": [
-     "Суп — в микроволновку на 50–70 % мощности под крышкой: 3 мин, перемешать, ещё 2–3 мин, минута под крышкой. Хлеб — утром из морозилки в пакет, к обеду оттает."
+     "Суп — в микроволновку на 50–70 % мощности под крышкой: 3 мин, перемешайте, ещё 2–3 мин, минуту под крышкой. Хлеб утром переложите из морозилки в пакет — к обеду оттает."
     ],
     "portions": {
      "vitaly": [
@@ -4491,18 +4479,18 @@
    },
    "dinner": {
     "dish": "d_brisket",
-    "name": "Бризкет в бриоши с бобами в томате, маринованный красный лук",
+    "name": "Брискет в бриоши с бобами в томате и маринованным луком",
     "steps": [
-     "Красный лук, 35 г, тонко нарезать, залить 2 ст. л. красного винного уксуса — на 10 мин.",
-     "Мясо — в сотейник с 2 ст. л. воды, под крышкой 8–10 мин, помешивая.",
-     "Бобы — банку целиком в кастрюлю 750 мл, 4 мин, помешивая.",
-     "Бриоши из морозилки — 30 с в микроволновке на разморозке, разрезать, подсушить срезом на сухой большой стальной сковороде 1 мин.",
-     "Разделить по весу: мясо — Виталию 56 %, Свете 44 %, бобы — Виталию 210 г, Свете 205 г. Тарелки ополоснуть горячей водой и вытереть. Сверху лук и петрушка."
+     "Красный лук, 35 г, тонко нарежьте и залейте 2 ст. л. красного винного уксуса на 10 мин.",
+     "Мясо — в сотейник с 2 ст. л. воды, под крышкой на среднем огне 8–10 мин, помешивая.",
+     "Бобы в томате — всю банку в кастрюлю 750 мл, грейте 4 мин на слабом огне, помешивая.",
+     "Бриоши оттаяли в пакете с утра. Разрежьте их и подсушите срезом на сухой большой стальной сковороде 1 мин.",
+     "Ополосните тарелки горячей водой и вытрите. Разделите по весу: мясо — Виталию 56 %, Свете 44 %; бобы — Виталию 210 г, Свете 205 г. Мясо — на нижние половинки бриошей, сверху лук и петрушка, накройте верхними; бобы — рядом."
     ],
     "portions": {
      "vitaly": [
       {
-       "food": "бризкет (The Butchery)",
+       "food": "брискет (The Butchery)",
        "grams": 223
       },
       {
@@ -4528,7 +4516,7 @@
      ],
      "sveta": [
       {
-       "food": "бризкет (The Butchery)",
+       "food": "брискет (The Butchery)",
        "grams": 177
       },
       {
@@ -4565,7 +4553,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -4578,16 +4566,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -4610,7 +4598,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 40
        }
       ]
@@ -4629,7 +4617,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -4652,7 +4640,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -4676,13 +4664,13 @@
     }
    },
    "evening": [
-    "Кускус: 430 г сухого — в большую стеклянную миску. 570 мл воды вскипятить в кастрюле 1,5 л, залить (100 мл на 75 г, так на пачке), накрыть тарелкой на 5 мин, разрыхлить вилкой. Слоем на противень духовки 30 × 40, на столе ≤ 30 мин.",
-    "Горошек из морозилки, 380 г на 4 обеда, — в 2 л кипящей воды в кастрюле 4 л: 6–8 мин на среднем огне (так на пачке). Вынуть большим ситом в большую стальную миску с холодной водой, затем на дуршлаг. Воду оставить остывать в кастрюле.",
-    "Обеды 13–14 фев (гуляш с цельнозерновым кускусом и горошком): гуляш 600 г — из холодильника. Подписать 4 контейнера (блюдо, кто, день): Виталию 2 × пластиковый 1 л, Свете 2 × пластиковый 750 мл.",
-    "Мясо с соусом взвесить и разделить большой стальной ложкой: Виталию по 28 %, Свете по 22 %.",
-    "Гарнир взвесить и разделить: цельнозерновой кускус (готовый) — Виталию по 30 %, Свете по 20 %; зелёный горошек (замор.) — Виталию по 28 %, Свете по 22 %; каждому контейнеру — свой пакет с застёжкой.",
-    "Все 4 обеда — в холодильник, крышки не защёлкивать. Перед сном, не раньше чем через 3–4 ч: закрыть, обеды на 14 фев — в морозилку.",
-    "Из морозилки в холодильник: филе ягнёнка (ужин 13 фев)"
+    "Из ларя в холодильник: филе ягнёнка (ужин 13 февраля).",
+    "Кускус: 430 г сухого — в большую стеклянную миску. Вскипятите 570 мл воды в кастрюле 1,5 л и залейте кускус (100 мл на 75 г), накройте тарелкой на 5 мин, затем разрыхлите вилкой. Разложите слоем на противень 30 × 40 см и остудите на столе, не дольше 30 мин.",
+    "Горошек из морозилки, 380 г на 4 обеда, — в 2 л кипящей воды в кастрюле 4 л: 6–8 мин на среднем огне. Выньте большим ситом в большую стальную миску с холодной водой, затем — на дуршлаг. Воду оставьте остывать в кастрюле.",
+    "Обеды 13–14 февраля (гуляш с цельнозерновым кускусом и горошком): гуляш 600 г — из холодильника. Подпишите 4 контейнера (блюдо, кто, день): Виталию — 2 пластиковых по 1 л, Свете — 2 пластиковых по 750 мл.",
+    "Мясо с соусом взвесьте и разделите большой стальной ложкой: Виталию по 28 % (≈ 167 г), Свете по 22 % (≈ 133 г).",
+    "Гарнир взвесьте и разделите: цельнозерновой кускус (готовый) — Виталию по 30 % (≈ 300 г), Свете по 20 % (≈ 195 г); зелёный горошек — Виталию по 28 % (≈ 105 г), Свете по 22 % (≈ 85 г). Каждому контейнеру — свой пакет с застёжкой.",
+    "Все 4 обеда — в холодильник, крышки не защёлкивайте. Перед сном, не раньше чем через 3–4 ч, закройте их, а обеды на 14 февраля уберите в морозилку."
    ]
   },
   {
@@ -4691,7 +4679,7 @@
    "weekday": "сб",
    "breakfast": {
     "dish": "b_yogurt",
-    "name": "Кварк с мюсли, мёдом и грушей / йогурт с мёдом, миндалём и грушей",
+    "name": "Кварк с мюсли, мёдом и грушей; Свете — йогурт и миндаль вместо кварка и мюсли",
     "steps": [],
     "portions": {
      "vitaly": [
@@ -4736,7 +4724,7 @@
     "dish": "l_goulash",
     "name": "Гуляш с цельнозерновым кускусом и горошком",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с гарниром вынуть. Мясо — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 1–2 мин, минута под крышкой."
+     "Микроволновка на 50–70 % мощности. Выньте пакет с гарниром. Мясо в контейнере — под крышкой 3 мин, перемешайте; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 3 мин, минуту под крышкой."
     ],
     "portions": {
      "vitaly": [
@@ -4771,14 +4759,14 @@
    },
    "dinner": {
     "dish": "d_lamb",
-    "name": "Филе ягнёнка с рисом и стручковой фасолью, соус jus",
+    "name": "Филе ягнёнка с рисом и стручковой фасолью",
     "steps": [
-     "Филе ягнёнка обсушить, посолить LoSalt: Виталию 2,4 г, Свете 1,2 г. Большая стальная сковорода, масло 6 г, сильный огонь: со всех сторон 6–8 мин, до 56–58 °C (щуп). 5 мин отдохнуть на доске.",
-     "Стручковую фасоль из морозилки, 480 г, — в кипящую воду в кастрюле 4 л (воду поставить на плиту заранее): 7–8 мин на среднем огне (так на пачке). Вынуть шумовкой, воду оставить остывать в кастрюле.",
-     "Стручковую фасоль посолить LoSalt 1,9 г, разделить: Виталию 240 г, Свете 240 г.",
-     "Рис Lassie: Виталию 2 стаканчика бурого, Свете 1 стаканчик белого — надорвать край, в микроволновку на 60 % мощности пару 4 мин, потом один 2 мин, минута постоять.",
-     "Кубик соуса jus — в сковороду с ложкой воды, 1 мин, снять с огня, вмешать кусочек холодного масла и пару капель красного винного уксуса.",
-     "Ягнёнка нарезать и разделить по весу: Виталию 66 %, Свете 34 %. Тарелки ополоснуть горячей водой и вытереть. Полить соусом, сверху петрушка."
+     "Поставьте кастрюлю 4 л с водой на сильный огонь под крышку.",
+     "Стручковую фасоль из морозилки, 480 г, — в кипящую воду, 7–8 мин на среднем огне. Выньте шумовкой, посолите 1,9 г соли и разделите пополам, по 240 г. Воду оставьте остывать в кастрюле.",
+     "Пока варится фасоль — ягнёнок: филе обсушите и посолите, 3,6 г соли на всё. Большая стальная сковорода, подсолнечное масло 6 г, сильный огонь: обжаривайте со всех сторон 6–8 мин, до 56–58 °C (щуп). Дайте мясу полежать на доске 5 мин.",
+     "Рис Lassie надорвите с края: 2 стаканчика бурого (Виталию) — вместе 4 мин на 60 % мощности, потом стаканчик белого (Свете) — 2 мин; дайте постоять минуту.",
+     "Кубик соуса jus — в сковороду из-под ягнёнка с 1 ст. л. воды, средний огонь 1–2 мин, до кипения, соскребая обжарку. Снимите с огня, вмешайте 8 г холодного сливочного масла и пару капель красного винного уксуса.",
+     "Ополосните тарелки горячей водой и вытрите. Филе ягнёнка нарежьте и разделите по весу: Виталию 66 %, Свете 34 %. Полейте соусом, сверху петрушка."
     ],
     "portions": {
      "vitaly": [
@@ -4854,7 +4842,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -4867,16 +4855,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -4899,7 +4887,7 @@
         "grams": 155
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 40
        }
       ]
@@ -4918,7 +4906,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -4941,7 +4929,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -4965,9 +4953,7 @@
     }
    },
    "evening": [
-    "Из морозилки в холодильник: обеды на 14 фев",
-    "Из морозилки в холодильник: хаше 600 г (обеды 15–16 фев)",
-    "Из морозилки в холодильник: пачка куриного филе (ужин 14 фев)"
+    "Из морозилки в холодильник: обеды на 14 февраля, пачка куриного филе (ужин 14 февраля); из ларя: хаше 600 г (обеды 15–16 февраля)."
    ]
   },
   {
@@ -4976,7 +4962,7 @@
    "weekday": "вс",
    "breakfast": {
     "dish": "b_weetabix",
-    "name": "Weetabix с бананом: Виталию на соевом напитке, Свете на молоке",
+    "name": "Weetabix с бананом на соевом напитке; Свете — на молоке",
     "steps": [],
     "portions": {
      "vitaly": [
@@ -5013,7 +4999,7 @@
     "dish": "l_goulash",
     "name": "Гуляш с цельнозерновым кускусом и горошком",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с гарниром вынуть. Мясо — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 1–2 мин, минута под крышкой."
+     "Микроволновка на 50–70 % мощности. Выньте пакет с гарниром. Мясо в контейнере — под крышкой 3 мин, перемешайте; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 3 мин, минуту под крышкой."
     ],
     "portions": {
      "vitaly": [
@@ -5050,19 +5036,19 @@
     "dish": "d_chicken_breast",
     "name": "Куриное филе в томатном соусе с капустой кале и тостом",
     "steps": [
-     "Филе посолить LoSalt: Виталию 1,6 г, Свете 1,2 г. Большая стальная сковорода, масло 13 г: по 4–5 мин с каждой стороны, до 65 °C (щуп), 3 мин отдохнуть.",
-     "В сотейник: банка полпы, капуста кале из морозилки, 50 мл воды, LoSalt 2,4 г. Под крышкой 12–15 мин на среднем огне, помешивая, до горячего в середине.",
-     "Хлеб — в тостер. Соус с капустой разделить: Виталию 305 г, Свете 285 г.",
-     "Филе нарезать и разделить по весу: Виталию 57 %, Свете 43 %. Тарелки ополоснуть горячей водой и вытереть. Филе на соус, сверху петрушка."
+     "Соус: в сотейник — банку томатной мякоти Mutti Polpa (400 г), капусту кале из морозилки (190 г), 50 мл воды и 2,4 г соли. Грейте под крышкой на среднем огне 12–15 мин, помешивая, до горячего в середине.",
+     "Пока греется соус — филе: посолите, 2,8 г соли на всё. Большая стальная сковорода, подсолнечное масло 13 г, средний огонь: по 4–5 мин с каждой стороны, до 65 °C (щуп). Дайте полежать 3 мин.",
+     "Хлеб — в тостер. Соус с капустой разделите: Виталию 305 г, Свете 285 г.",
+     "Ополосните тарелки горячей водой и вытрите. Филе нарежьте и разделите по весу: Виталию 57 %, Свете 43 %. Филе — на соус, сверху петрушка."
     ],
     "portions": {
      "vitaly": [
       {
-       "food": "куриное филе Label Rouge",
+       "food": "куриное филе AH (Franse scharrelkip)",
        "grams": 195
       },
       {
-       "food": "Mutti polpa",
+       "food": "томатная мякоть Mutti Polpa",
        "grams": 200
       },
       {
@@ -5084,11 +5070,11 @@
      ],
      "sveta": [
       {
-       "food": "куриное филе Label Rouge",
+       "food": "куриное филе AH (Franse scharrelkip)",
        "grams": 150
       },
       {
-       "food": "Mutti polpa",
+       "food": "томатная мякоть Mutti Polpa",
        "grams": 200
       },
       {
@@ -5121,7 +5107,7 @@
         "grams": 150
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -5134,16 +5120,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -5166,7 +5152,7 @@
         "grams": 150
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 45
        }
       ]
@@ -5185,7 +5171,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -5208,7 +5194,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -5232,14 +5218,13 @@
     }
    },
    "evening": [
-    "Закупка AH 3: хлеб — сразу в морозилку, тостить из замороженного; куриные бёдра — сразу в морозилку, подписать дату ужина; порцию гауды на эту неделю (84 г) — из морозилки в холодильник; бананы с прошлой недели — очистить, разломить и в морозилку для коктейля Виталия.",
-    "Стручковую фасоль из морозилки, 210 г на 2 обеда Светы, — в 2 л кипящей воды в кастрюле 4 л: 7–8 мин на среднем огне (так на пачке). Вынуть шумовкой в большую стальную миску с холодной водой, затем на дуршлаг. Воду оставить остывать в кастрюле.",
-    "Красную капусту с яблоком из морозилки, 280 г на 2 обеда Виталия, — в сотейник, под крышкой на среднем огне, помешивая: 12–15 мин, до горячего в середине (на пачке — 10–12 мин на 225 г). Слоем на противень духовки 30 × 40, на столе ≤ 30 мин.",
-    "Обеды 15–16 фев (хаше с пюре и красной капустой с яблоком, Свете — стручковая фасоль): хаше 600 г — из холодильника. Подписать 4 контейнера (блюдо, кто, день): Виталию 2 × пластиковый 1 л, Свете 2 × пластиковый 750 мл.",
-    "Мясо с соусом взвесить и разделить большой стальной ложкой: Виталию по 28 %, Свете по 22 %.",
-    "Гарнир взвесить и разделить: картофельное пюре AH — Виталию по 25 %, Свете по 25 %; красная капуста с яблоком — только Виталию, по 50 %; стручковая фасоль (замор.) — только Свете, по 50 %; пюре и овощи — в разные пакеты с застёжкой.",
-    "Все 4 обеда — в холодильник, крышки не защёлкивать. Перед сном, не раньше чем через 3–4 ч: закрыть, обеды на 16 фев — в морозилку.",
-    "Из морозилки в холодильник: лосось, 3 филе (ужин 15 фев)"
+    "Закупка AH 3: хлеб — сразу в морозилку, в тостер прямо оттуда; куриные бёдра — сразу в морозилку, подпишите дату ужина; лосось: 3 филе — в холодильник на ужин 15 февраля, 1 филе — в морозилку (ужин 27 февраля); порцию гауды на эту неделю (84 г) переложите из морозилки в холодильник; бананы с прошлой недели очистите, разломите и уберите в морозилку для коктейля Виталия.",
+    "Стручковую фасоль из морозилки, 210 г на 2 обеда Светы, — в 2 л кипящей воды в кастрюле 4 л: 3–4 мин на среднем огне (вдвое меньше, чем на пачке: дойдёт в микроволновке). Выньте шумовкой в большую стальную миску с холодной водой, затем — на дуршлаг. Воду оставьте остывать в кастрюле.",
+    "Красную капусту с яблоком из морозилки, 280 г на 2 обеда Виталия, — в сотейник. Грейте под крышкой на среднем огне 12–15 мин, помешивая, до горячего в середине. Разложите слоем на противень 30 × 40 см и остудите на столе, не дольше 30 мин.",
+    "Обеды 15–16 февраля (хаше с пюре и красной капустой с яблоком; Свете — стручковая фасоль вместо капусты): хаше 600 г — из холодильника. Подпишите 4 контейнера (блюдо, кто, день): Виталию — 2 пластиковых по 1 л, Свете — 2 пластиковых по 750 мл.",
+    "Мясо с соусом взвесьте и разделите большой стальной ложкой: Виталию по 28 % (≈ 167 г), Свете по 22 % (≈ 133 г).",
+    "Гарнир взвесьте и разделите: картофельное пюре AH — поровну на 4 контейнера (по ≈ 225 г); красную капусту с яблоком — только Виталию, пополам (по ≈ 140 г); стручковую фасоль — только Свете, пополам (по ≈ 105 г). Пюре и овощи — в разные пакеты с застёжкой.",
+    "Все 4 обеда — в холодильник, крышки не защёлкивайте. Перед сном, не раньше чем через 3–4 ч, закройте их, а обеды на 16 февраля уберите в морозилку."
    ]
   },
   {
@@ -5248,7 +5233,7 @@
    "weekday": "пн",
    "breakfast": {
     "dish": "b_yogurt",
-    "name": "Кварк с мюсли, мёдом и грушей / йогурт с мёдом, миндалём и грушей",
+    "name": "Кварк с мюсли, мёдом и грушей; Свете — йогурт и миндаль вместо кварка и мюсли",
     "steps": [],
     "portions": {
      "vitaly": [
@@ -5291,9 +5276,9 @@
    },
    "lunch": {
     "dish": "l_hachee",
-    "name": "Хаше с пюре и красной капустой с яблоком, Свете — стручковая фасоль",
+    "name": "Хаше с пюре и красной капустой с яблоком; Свете — стручковая фасоль вместо капусты",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с гарниром вынуть. Мясо — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 1–2 мин, минута под крышкой."
+     "Микроволновка на 50–70 % мощности. Выньте оба пакета. Мясо и пюре — рядом в контейнере, под крышкой 4 мин; перемешайте пюре, ещё 2 мин; если в середине лёд — ещё 2 мин. Овощи из второго пакета — сверху, ещё 2 мин, минуту под крышкой."
     ],
     "portions": {
      "vitaly": [
@@ -5328,19 +5313,19 @@
    },
    "dinner": {
     "dish": "d_salmon",
-    "name": "Лосось с рисом и брокколи, лимон, петрушка, оливковое масло",
+    "name": "Лосось с рисом и брокколи",
     "steps": [
-     "Лосось обсушить, посолить LoSalt: Виталию 2,0 г, Свете 1,0 г.",
-     "Брокколи из морозилки, 280 г, — в кипящую воду в кастрюле 2 л (воду поставить на плиту заранее): снова до кипения и 4 мин (так на пачке). Вынуть шумовкой, воду оставить остывать в кастрюле.",
-     "Брокколи посолить LoSalt 1,1 г, разделить: Виталию 140 г, Свете 140 г.",
-     "Рис Lassie: Виталию 2 стаканчика бурого, Свете 1 стаканчик белого — надорвать край, в микроволновку на 60 % мощности пару 4 мин, потом один 2 мин, минута постоять.",
-     "Блинная сковорода, средний огонь, масло 6 г: лосось по 3–4 мин с каждой стороны, до 48–50 °C в центре (щуп). Виталию 2 филе, Свете 1.",
-     "Тарелки ополоснуть горячей водой и вытереть. На тарелке — лимонный сок, рубленая петрушка, оливковое масло."
+     "Поставьте кастрюлю 2 л с водой на сильный огонь под крышку.",
+     "Лосось обсушите и посолите: 3 г соли на все 3 филе.",
+     "Брокколи из морозилки, 280 г, — в кипящую воду: снова до кипения и 4 мин. Выньте шумовкой, посолите 1,1 г соли и разделите пополам, по 140 г. Воду оставьте остывать в кастрюле.",
+     "Блинная сковорода, подсолнечное масло 6 г, средний огонь: лосось по 3–4 мин с каждой стороны, до 48–50 °C в центре (щуп).",
+     "Рис Lassie надорвите с края: 2 стаканчика бурого (Виталию) — вместе 4 мин на 60 % мощности, потом стаканчик белого (Свете) — 2 мин; дайте постоять минуту.",
+     "Ополосните тарелки горячей водой и вытрите. Виталию 2 филе, Свете 1. Сверху лимонный сок, рубленая петрушка и оливковое масло."
     ],
     "portions": {
      "vitaly": [
       {
-       "food": "лосось, филе по 125 г",
+       "food": "филе лосося (по 125 г)",
        "grams": 250
       },
       {
@@ -5364,13 +5349,13 @@
        "grams": 3
       },
       {
-       "food": "оливковое масло (заправить)",
+       "food": "оливковое масло (для заправки)",
        "grams": 6
       }
      ],
      "sveta": [
       {
-       "food": "лосось, филе по 125 г",
+       "food": "филе лосося (по 125 г)",
        "grams": 125
       },
       {
@@ -5394,7 +5379,7 @@
        "grams": 2
       },
       {
-       "food": "оливковое масло (заправить)",
+       "food": "оливковое масло (для заправки)",
        "grams": 4
       }
      ]
@@ -5411,7 +5396,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -5424,16 +5409,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -5456,7 +5441,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 40
        }
       ]
@@ -5475,7 +5460,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -5492,7 +5477,7 @@
    "pills": {
     "vitaly": [
      {
-      "name": "Solgar Man Multiple",
+      "name": "мультивитамины Solgar Man Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -5502,7 +5487,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -5530,9 +5515,7 @@
     }
    },
    "evening": [
-    "Из морозилки в холодильник: обеды на 16 фев",
-    "Из морозилки в холодильник: фламандское рагу, 2 пачки по 400 г (обеды 17–18 фев)",
-    "Из морозилки в холодильник: филе дорады (ужин 16 фев)"
+    "Из морозилки в холодильник: обеды на 16 февраля, филе дорады (ужин 16 февраля); из ларя: фламандское рагу, 2 пачки по 400 г (обеды 17–18 февраля)."
    ]
   },
   {
@@ -5541,12 +5524,12 @@
    "weekday": "вт",
    "breakfast": {
     "dish": "b_omelet",
-    "name": "Омлет с гаудой, черри и цельнозерновым тостом",
+    "name": "Омлет с гаудой, помидорами черри и цельнозерновым тостом",
     "steps": [],
     "portions": {
      "vitaly": [
       {
-       "food": "яйца",
+       "food": "яйца, 3 шт.",
        "grams": 150
       },
       {
@@ -5562,13 +5545,13 @@
        "grams": 4
       },
       {
-       "food": "черри",
+       "food": "помидоры черри",
        "grams": 140
       }
      ],
      "sveta": [
       {
-       "food": "яйца",
+       "food": "яйца, 2 шт.",
        "grams": 100
       },
       {
@@ -5584,7 +5567,7 @@
        "grams": 3
       },
       {
-       "food": "черри",
+       "food": "помидоры черри",
        "grams": 110
       }
      ]
@@ -5592,9 +5575,9 @@
    },
    "lunch": {
     "dish": "l_hachee",
-    "name": "Хаше с пюре и красной капустой с яблоком, Свете — стручковая фасоль",
+    "name": "Хаше с пюре и красной капустой с яблоком; Свете — стручковая фасоль вместо капусты",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с гарниром вынуть. Мясо — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 1–2 мин, минута под крышкой."
+     "Микроволновка на 50–70 % мощности. Выньте оба пакета. Мясо и пюре — рядом в контейнере, под крышкой 4 мин; перемешайте пюре, ещё 2 мин; если в середине лёд — ещё 2 мин. Овощи из второго пакета — сверху, ещё 2 мин, минуту под крышкой."
     ],
     "portions": {
      "vitaly": [
@@ -5629,19 +5612,19 @@
    },
    "dinner": {
     "dish": "d_dorade",
-    "name": "Дорада с рисом и брокколи, лимон, петрушка",
+    "name": "Дорада с рисом и брокколи",
     "steps": [
-     "Дорада оттаяла в холодильнике: обсушить, кожу надрезать в 2–3 местах, посолить LoSalt: Виталию 2,5 г, Свете 1,5 г.",
-     "Брокколи из морозилки, 255 г, — в кипящую воду в кастрюле 2 л (воду поставить на плиту заранее): снова до кипения и 4 мин (так на пачке). Вынуть шумовкой, воду оставить остывать в кастрюле.",
-     "Брокколи посолить LoSalt 1,0 г, разделить: Виталию 140 г, Свете 115 г.",
-     "Рис Lassie: Виталию 2 стаканчика бурого, Свете 1 стаканчик белого — надорвать край, в микроволновку на 60 % мощности пару 4 мин, потом один 2 мин, минута постоять.",
-     "Блинная сковорода, средний огонь, масло 6 г: кожей вниз 3–4 мин, прижимая лопаткой, перевернуть на 1 мин, до 50–52 °C в центре (щуп).",
-     "Филе разделить по весу: Виталию 62 %, Свете 38 %. Тарелки ополоснуть горячей водой и вытереть. Лимонный сок, петрушка, оливковое масло."
+     "Поставьте кастрюлю 2 л с водой на сильный огонь под крышку.",
+     "Дорада оттаяла в холодильнике. Обсушите филе, надрежьте кожу в 2–3 местах и посолите: 4 г соли на всё.",
+     "Брокколи из морозилки, 255 г, — в кипящую воду: снова до кипения и 4 мин. Выньте шумовкой, посолите 1 г соли и разделите: Виталию 140 г, Свете 115 г. Воду оставьте остывать в кастрюле.",
+     "Блинная сковорода, подсолнечное масло 6 г, средний огонь: филе кожей вниз 3–4 мин, прижимая лопаткой, переверните на 1 мин, до 50–52 °C в центре (щуп).",
+     "Рис Lassie надорвите с края: 2 стаканчика бурого (Виталию) — вместе 4 мин на 60 % мощности, потом стаканчик белого (Свете) — 2 мин; дайте постоять минуту.",
+     "Ополосните тарелки горячей водой и вытрите. Филе разделите по весу: Виталию 62 %, Свете 38 %. Сверху лимонный сок, петрушка и оливковое масло."
     ],
     "portions": {
      "vitaly": [
       {
-       "food": "дорада, филе",
+       "food": "филе дорады",
        "grams": 312
       },
       {
@@ -5665,13 +5648,13 @@
        "grams": 3
       },
       {
-       "food": "оливковое масло (заправить)",
+       "food": "оливковое масло (для заправки)",
        "grams": 6
       }
      ],
      "sveta": [
       {
-       "food": "дорада, филе",
+       "food": "филе дорады",
        "grams": 188
       },
       {
@@ -5695,7 +5678,7 @@
        "grams": 2
       },
       {
-       "food": "оливковое масло (заправить)",
+       "food": "оливковое масло (для заправки)",
        "grams": 4
       }
      ]
@@ -5712,7 +5695,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -5725,16 +5708,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -5757,7 +5740,7 @@
         "grams": 155
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 40
        }
       ]
@@ -5776,7 +5759,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -5799,7 +5782,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -5823,14 +5806,14 @@
     }
    },
    "evening": [
-    "Булгур: 116 г сухого и 230 мл воды в кастрюле 1,5 л с крышкой — до кипения, под крышкой на слабом огне 12 мин, 5 мин без огня. Слоем на противень духовки 30 × 40, на столе ≤ 30 мин.",
-    "Цветную капусту из морозилки, 460 г на 4 обеда, — в 2 л кипящей воды в кастрюле 4 л: снова до кипения и 4–6 мин (так на пачке). Вынуть шумовкой в большую стальную миску с холодной водой, затем на дуршлаг. Воду оставить остывать в кастрюле.",
-    "Обеды 17–18 фев (фламандское рагу с цветной капустой и булгуром, Свете — рис): фламандское рагу, 2 пачки по 400 г — из холодильника. Подписать 4 контейнера (блюдо, кто, день): Виталию 2 × пластиковый 1 л, Свете 2 × пластиковый 750 мл.",
-    "Мясо с соусом взвесить и разделить большой стальной ложкой: Виталию по 30 %, Свете по 20 %.",
-    "Гарнир взвесить и разделить: булгур (готовый) — только Виталию, по 50 %; цветная капуста (замор.) — Виталию по 27 %, Свете по 23 %; каждому контейнеру — свой пакет с застёжкой.",
-    "В каждый контейнер Светы — запечатанный стаканчик белого риса.",
-    "Все 4 обеда — в холодильник, крышки не защёлкивать. Перед сном, не раньше чем через 3–4 ч: закрыть, обеды на 18 фев — в морозилку.",
-    "Из морозилки в холодильник: пакет кальмара на этот ужин (ужин 17 фев)"
+    "Из морозилки в холодильник: пакет кальмара (ужин 17 февраля).",
+    "Булгур: 116 г сухого и 230 мл воды — в кастрюлю 1,5 л, доведите до кипения, затем 12 мин под крышкой на слабом огне и 5 мин без огня. Разложите слоем на противень 30 × 40 см и остудите на столе, не дольше 30 мин.",
+    "Цветную капусту из морозилки, 460 г на 4 обеда, — в 2 л кипящей воды в кастрюле 4 л: снова до кипения и 2–3 мин (вдвое меньше, чем на пачке: дойдёт в микроволновке). Выньте шумовкой в большую стальную миску с холодной водой, затем — на дуршлаг. Воду оставьте остывать в кастрюле.",
+    "Обеды 17–18 февраля (фламандское рагу с цветной капустой и булгуром; Свете — рис вместо булгура): фламандское рагу, 2 пачки по 400 г, — из холодильника. Подпишите 4 контейнера (блюдо, кто, день): Виталию — 2 пластиковых по 1 л, Свете — 2 пластиковых по 750 мл.",
+    "Мясо с соусом взвесьте и разделите большой стальной ложкой: Виталию по 30 % (≈ 244 г), Свете по 20 % (≈ 156 г).",
+    "Гарнир взвесьте и разделите: булгур (готовый) — только Виталию, пополам (по ≈ 145 г); цветную капусту — Виталию по 27 % (≈ 125 г), Свете по 23 % (≈ 105 г). Каждому контейнеру — свой пакет с застёжкой.",
+    "В каждый контейнер Светы положите запечатанный стаканчик белого риса.",
+    "Все 4 обеда — в холодильник, крышки не защёлкивайте. Перед сном, не раньше чем через 3–4 ч, закройте их, а обеды на 18 февраля уберите в морозилку."
    ]
   },
   {
@@ -5839,7 +5822,7 @@
    "weekday": "ср",
    "breakfast": {
     "dish": "b_yogurt",
-    "name": "Кварк с мюсли, мёдом и грушей / йогурт с мёдом, миндалём и грушей",
+    "name": "Кварк с мюсли, мёдом и грушей; Свете — йогурт и миндаль вместо кварка и мюсли",
     "steps": [],
     "portions": {
      "vitaly": [
@@ -5882,9 +5865,9 @@
    },
    "lunch": {
     "dish": "l_vlaamse",
-    "name": "Фламандское рагу с цветной капустой и булгуром, Свете — рис",
+    "name": "Фламандское рагу с цветной капустой и булгуром; Свете — рис вместо булгура",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с гарниром вынуть. Мясо — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 1–2 мин, минута под крышкой."
+     "Микроволновка на 50–70 % мощности. Выньте пакет с гарниром. Мясо в контейнере — под крышкой 3 мин, перемешайте; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 3 мин, минуту под крышкой. Свете рис: стаканчик Lassie надорвите с края, 2 мин."
     ],
     "portions": {
      "vitaly": [
@@ -5919,14 +5902,14 @@
    },
    "dinner": {
     "dish": "d_squid",
-    "name": "Кальмар на сковороде с рисом и брокколи, чеснок, лимон",
+    "name": "Кальмар на сковороде с рисом и брокколи",
     "steps": [
-     "Кальмар оттаял в холодильнике: тушки разрезать вдоль, раскрыть, надрезать сеткой, обсушить, посолить LoSalt: Виталию 2,0 г, Свете 2,0 г.",
-     "Брокколи из морозилки, 350 г, — в кипящую воду в кастрюле 4 л (воду поставить на плиту заранее): снова до кипения и 4 мин (так на пачке). Вынуть шумовкой, воду оставить остывать в кастрюле.",
-     "Брокколи посолить LoSalt 1,4 г, разделить: Виталию 175 г, Свете 175 г.",
-     "Рис Lassie: Виталию 2 стаканчика бурого, Свете 1 стаканчик белого — надорвать край, в микроволновку на 60 % мощности пару 4 мин, потом один 2 мин, минута постоять.",
-     "Большая стальная сковорода, сильный огонь, масло 7 г: кальмар 1 мин, перевернуть, чеснок, ещё 1 мин — дольше станет резиновым.",
-     "Кальмар нарезать полосками и разделить по весу: Виталию 51 %, Свете 49 %. Тарелки ополоснуть горячей водой и вытереть. Лимонный сок, петрушка, оливковое масло."
+     "Поставьте кастрюлю 4 л с водой на сильный огонь под крышку.",
+     "Кальмар оттаял в холодильнике. Тушки разрежьте вдоль, раскройте, надрежьте сеткой, обсушите и посолите: 4 г соли на все.",
+     "Брокколи из морозилки, 350 г, — в кипящую воду: снова до кипения и 4 мин. Выньте шумовкой, посолите 1,4 г соли и разделите пополам, по 175 г. Воду оставьте остывать в кастрюле.",
+     "Рис Lassie надорвите с края: 2 стаканчика бурого (Виталию) — вместе 4 мин на 60 % мощности, потом стаканчик белого (Свете) — 2 мин; дайте постоять минуту.",
+     "Чеснок, 5 г, мелко нарежьте. Большая стальная сковорода, сильный огонь, подсолнечное масло — 7 г на все заходы. Жарьте по одной тушке: 1 мин, переверните, добавьте щепоть чеснока, ещё 1 мин — не дольше, иначе кальмар станет резиновым. Между заходами сковороду не мойте.",
+     "Ополосните тарелки горячей водой и вытрите. Кальмар нарежьте полосками и разделите пополам. Сверху лимонный сок, петрушка и оливковое масло."
     ],
     "portions": {
      "vitaly": [
@@ -5959,7 +5942,7 @@
        "grams": 3
       },
       {
-       "food": "оливковое масло (заправить)",
+       "food": "оливковое масло (для заправки)",
        "grams": 6
       }
      ],
@@ -5993,7 +5976,7 @@
        "grams": 2
       },
       {
-       "food": "оливковое масло (заправить)",
+       "food": "оливковое масло (для заправки)",
        "grams": 4
       }
      ]
@@ -6010,7 +5993,7 @@
         "grams": 150
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -6023,16 +6006,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -6055,7 +6038,7 @@
         "grams": 150
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 45
        }
       ]
@@ -6074,7 +6057,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -6097,7 +6080,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -6121,9 +6104,7 @@
     }
    },
    "evening": [
-    "Из морозилки в холодильник: обеды на 18 фев",
-    "Из морозилки в холодильник: пулд-порк 500 г (обеды 19–20 фев)",
-    "Из морозилки в холодильник: пакет гребешков на этот ужин (ужин 18 фев)"
+    "Из морозилки в холодильник: обеды на 18 февраля, пакет гребешков (ужин 18 февраля); из ларя: пулд-порк 500 г (обеды 19–20 февраля)."
    ]
   },
   {
@@ -6183,9 +6164,9 @@
    },
    "lunch": {
     "dish": "l_vlaamse",
-    "name": "Фламандское рагу с цветной капустой и булгуром, Свете — рис",
+    "name": "Фламандское рагу с цветной капустой и булгуром; Свете — рис вместо булгура",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с гарниром вынуть. Мясо — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 1–2 мин, минута под крышкой."
+     "Микроволновка на 50–70 % мощности. Выньте пакет с гарниром. Мясо в контейнере — под крышкой 3 мин, перемешайте; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 3 мин, минуту под крышкой. Свете рис: стаканчик Lassie надорвите с края, 2 мин."
     ],
     "portions": {
      "vitaly": [
@@ -6220,14 +6201,13 @@
    },
    "dinner": {
     "dish": "d_scallops",
-    "name": "Гребешки с пюре и горошком, лимонное масло",
+    "name": "Гребешки с пюре, горошком и лимонным маслом",
     "steps": [
-     "Гребешки оттаяли в холодильнике: обсушить бумажным полотенцем. Не солить: они солоноватые сами.",
-     "Горошек из морозилки, 225 г, — в кипящую воду в кастрюле 2 л (воду поставить на плиту заранее): 6–8 мин на среднем огне (так на пачке). Вынуть большим ситом, воду оставить остывать в кастрюле.",
-     "Горошек посолить LoSalt 0,9 г, разделить: Виталию 125 г, Свете 100 г.",
-     "Пюре — в кастрюлю 1,5 л с 2 ст. л. воды, под крышкой на слабом огне 6–8 мин, помешивая. Разделить: Виталию 225 г, Свете 225 г.",
-     "Блинная сковорода, сильный огонь, немного сливочного масла: гребешки не тесно, 1,5–2 мин до корочки, перевернуть, ещё 1 мин. Остальное масло растопить в кастрюле 750 мл, снять с огня, влить лимонный сок.",
-     "Гребешки разделить по весу: Виталию 50 %, Свете 50 %. Тарелки ополоснуть горячей водой и вытереть. Полить лимонным маслом, сверху петрушка."
+     "Поставьте кастрюлю 2 л с водой на сильный огонь под крышку.",
+     "Гребешки оттаяли в холодильнике. Обсушите их бумажным полотенцем. Не солите: они сами солоноватые.",
+     "Горошек из морозилки, 225 г, — в кипящую воду на 6–8 мин. Выньте большим ситом, посолите 0,9 г соли и разделите: Виталию 125 г, Свете 100 г. Воду оставьте остывать в кастрюле.",
+     "Пюре — в кастрюлю 1,5 л с 2 ст. л. воды, под крышкой на слабом огне 6–8 мин, помешивая. Разделите пополам, по 225 г.",
+     "Ополосните тарелки горячей водой и вытрите. Блинная сковорода, сильный огонь, 3 г сливочного масла: выложите гребешки свободно, не вплотную, 1,5–2 мин до корочки, переверните, ещё 1 мин; середина должна остаться чуть полупрозрачной. Гребешки — пополам на тарелки, по 5 шт. Сковороду снимите с огня, положите в неё остальное сливочное масло (8 г) и влейте лимонный сок, покачайте — полейте гребешки. Сверху петрушка."
     ],
     "portions": {
      "vitaly": [
@@ -6295,7 +6275,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -6308,16 +6288,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -6340,7 +6320,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 40
        }
       ]
@@ -6359,7 +6339,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -6382,7 +6362,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -6410,15 +6390,15 @@
     }
    },
    "evening": [
-    "Булгур: 72 г сухого и 140 мл воды в кастрюле 1,5 л с крышкой — до кипения, под крышкой на слабом огне 12 мин, 5 мин без огня. Слоем на противень духовки 30 × 40, на столе ≤ 30 мин.",
-    "Стручковую фасоль из морозилки, 310 г на 4 обеда, — в 2 л кипящей воды в кастрюле 4 л: 7–8 мин на среднем огне (так на пачке). Вынуть шумовкой в большую стальную миску с холодной водой, затем на дуршлаг. Воду оставить остывать в кастрюле.",
-    "Кукурузу и красную фасоль откинуть и промыть.",
-    "Обеды 19–20 фев (боул: пулд-порк, кукуруза, красная фасоль, стручковая фасоль и булгур, Свете — рис): пулд-порк 500 г — из холодильника. Подписать 4 контейнера (блюдо, кто, день): Виталию 2 × пластиковый 1 л, Свете 2 × пластиковый 750 мл.",
-    "Мясо с соусом взвесить и разделить большой стальной ложкой: Виталию по 28 %, Свете по 22 %.",
-    "Гарнир взвесить и разделить: булгур (готовый) — только Виталию, по 50 %; кукуруза — Виталию по 25 %, Свете по 25 %; красная фасоль — Виталию по 26 %, Свете по 24 %; стручковая фасоль (замор.) — Виталию по 27 %, Свете по 23 %; каждому контейнеру — свой пакет с застёжкой.",
-    "В каждый контейнер Светы — запечатанный стаканчик белого риса.",
-    "Все 4 обеда — в холодильник, крышки не защёлкивать. Перед сном, не раньше чем через 3–4 ч: закрыть, обеды на 20 фев — в морозилку.",
-    "Из морозилки в холодильник: пачка куриных бёдер (ужин 19 фев)"
+    "Из морозилки в холодильник: пачка куриных бёдер (ужин 19 февраля).",
+    "Булгур: 72 г сухого и 140 мл воды — в кастрюлю 1,5 л, доведите до кипения, затем 12 мин под крышкой на слабом огне и 5 мин без огня. Разложите слоем на противень 30 × 40 см и остудите на столе, не дольше 30 мин.",
+    "Стручковую фасоль из морозилки, 310 г на 4 обеда, — в 2 л кипящей воды в кастрюле 4 л: 3–4 мин на среднем огне (вдвое меньше, чем на пачке: дойдёт в микроволновке). Выньте шумовкой в большую стальную миску с холодной водой, затем — на дуршлаг. Воду оставьте остывать в кастрюле.",
+    "Кукурузу и красную фасоль откиньте на сито и промойте.",
+    "Обеды 19–20 февраля (пулд-порк с булгуром, кукурузой, красной и стручковой фасолью; Свете — рис вместо булгура): пулд-порк 500 г — из холодильника. Подпишите 4 контейнера (блюдо, кто, день): Виталию — 2 пластиковых по 1 л, Свете — 2 пластиковых по 750 мл.",
+    "Мясо с соусом взвесьте и разделите большой стальной ложкой: Виталию по 28 % (≈ 140 г), Свете по 22 % (≈ 110 г).",
+    "Гарнир взвесьте и разделите: булгур (готовый) — только Виталию, пополам (по ≈ 90 г); кукурузу — поровну на 4 контейнера (по ≈ 71 г); красную фасоль — Виталию по 26 % (≈ 64 г), Свете по 24 % (≈ 61 г); стручковую фасоль — Виталию по 27 % (≈ 85 г), Свете по 23 % (≈ 70 г). Каждому контейнеру — свой пакет с застёжкой.",
+    "В каждый контейнер Светы положите запечатанный стаканчик белого риса.",
+    "Все 4 обеда — в холодильник, крышки не защёлкивайте. Перед сном, не раньше чем через 3–4 ч, закройте их, а обеды на 20 февраля уберите в морозилку."
    ]
   },
   {
@@ -6427,12 +6407,12 @@
    "weekday": "пт",
    "breakfast": {
     "dish": "b_omelet",
-    "name": "Омлет с гаудой, черри и цельнозерновым тостом",
+    "name": "Омлет с гаудой, помидорами черри и цельнозерновым тостом",
     "steps": [],
     "portions": {
      "vitaly": [
       {
-       "food": "яйца",
+       "food": "яйца, 3 шт.",
        "grams": 150
       },
       {
@@ -6448,13 +6428,13 @@
        "grams": 4
       },
       {
-       "food": "черри",
+       "food": "помидоры черри",
        "grams": 140
       }
      ],
      "sveta": [
       {
-       "food": "яйца",
+       "food": "яйца, 2 шт.",
        "grams": 100
       },
       {
@@ -6470,7 +6450,7 @@
        "grams": 3
       },
       {
-       "food": "черри",
+       "food": "помидоры черри",
        "grams": 110
       }
      ]
@@ -6478,9 +6458,9 @@
    },
    "lunch": {
     "dish": "l_pulled_pork",
-    "name": "Боул: пулд-порк, кукуруза, красная фасоль, стручковая фасоль и булгур, Свете — рис",
+    "name": "Пулд-порк с булгуром, кукурузой, красной и стручковой фасолью; Свете — рис вместо булгура",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с гарниром вынуть. Мясо — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 1–2 мин, минута под крышкой. Свете рис: стаканчик надорвать, 2 мин."
+     "Микроволновка на 50–70 % мощности. Выньте пакет с гарниром. Мясо в контейнере — под крышкой 3 мин, перемешайте; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 3 мин, минуту под крышкой. Свете рис: стаканчик Lassie надорвите с края, 2 мин."
     ],
     "portions": {
      "vitaly": [
@@ -6531,18 +6511,18 @@
    },
    "dinner": {
     "dish": "d_chicken",
-    "name": "Куриные бёдра с рисом и капустой кале, лимон, петрушка",
+    "name": "Куриные бёдра с рисом и капустой кале",
     "steps": [
-     "Бёдра обсушить, посолить LoSalt 2,9 г. Большая стальная и блинная сковороды, масло 8 г на обе, средний огонь, не тесно: по 5–6 мин с каждой стороны, до 80–85 °C (щуп).",
-     "Капусту кале из морозилки, 225 г, — в кастрюлю 1,5 л с 50 мл воды, под крышкой на среднем огне, помешивая: 10–12 мин (на пачке — 10 мин на 225 г).",
-     "Капусту кале посолить LoSalt 0,9 г, разделить: Виталию 125 г, Свете 100 г.",
-     "Рис Lassie: Виталию 2 стаканчика бурого, Свете 1 стаканчик белого — надорвать край, в микроволновку на 60 % мощности пару 4 мин, потом один 2 мин, минута постоять.",
-     "Бёдра разделить по весу: Виталию 56 %, Свете 44 %. Тарелки ополоснуть горячей водой и вытереть. Сбрызнуть лимонным соком, сверху петрушка."
+     "Бёдра обсушите и посолите: 2,9 г соли на все. Большая стальная и блинная сковороды, подсолнечное масло 8 г на обе, средний огонь, бёдра не вплотную: по 5–6 мин с каждой стороны, до 80–85 °C (щуп).",
+     "Капусту кале из морозилки, 225 г, — в кастрюлю 1,5 л с 50 мл воды. Грейте под крышкой на среднем огне 10–12 мин, помешивая. Посолите 0,9 г соли и разделите: Виталию 125 г, Свете 100 г.",
+     "Рис Lassie надорвите с края: 2 стаканчика бурого (Виталию) — вместе 4 мин на 60 % мощности, потом стаканчик белого (Свете) — 2 мин; дайте постоять минуту.",
+     "Бёдра — на доску, дайте им полежать 3 мин. В каждую сковороду влейте по 2 ст. л. воды, за 30 с соскребите обжарку, слейте в одну и добавьте лимонный сок.",
+     "Ополосните тарелки горячей водой и вытрите. Бёдра разделите по весу: Виталию 56 %, Свете 44 %. Полейте соком из сковороды бёдра и рис, сверху петрушка."
     ],
     "portions": {
      "vitaly": [
       {
-       "food": "куриное бедро Label Rouge",
+       "food": "куриное бедро AH (Franse scharrelkip)",
        "grams": 200
       },
       {
@@ -6568,7 +6548,7 @@
      ],
      "sveta": [
       {
-       "food": "куриное бедро Label Rouge",
+       "food": "куриное бедро AH (Franse scharrelkip)",
        "grams": 160
       },
       {
@@ -6605,7 +6585,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -6618,16 +6598,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -6650,7 +6630,7 @@
         "grams": 155
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 40
        }
       ]
@@ -6669,7 +6649,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -6692,7 +6672,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -6716,9 +6696,7 @@
     }
    },
    "evening": [
-    "Из морозилки в холодильник: обеды на 20 фев",
-    "Из морозилки в холодильник: бургиньон 600 г (обеды 21–22 фев)",
-    "Из морозилки в холодильник: 2 стейка (ужин 20 фев)"
+    "Из морозилки в холодильник: обеды на 20 февраля; из ларя: бургиньон 600 г (обеды 21–22 февраля), 2 стейка (ужин 20 февраля)."
    ]
   },
   {
@@ -6727,7 +6705,7 @@
    "weekday": "сб",
    "breakfast": {
     "dish": "b_oats",
-    "name": "Овсянка на соевом напитке с арахисовой пастой и грушей / тост с гаудой и грушей",
+    "name": "Овсянка на соевом напитке с арахисовой пастой и грушей; Свете — тост с гаудой и грушей",
     "steps": [],
     "portions": {
      "vitaly": [
@@ -6766,9 +6744,9 @@
    },
    "lunch": {
     "dish": "l_pulled_pork",
-    "name": "Боул: пулд-порк, кукуруза, красная фасоль, стручковая фасоль и булгур, Свете — рис",
+    "name": "Пулд-порк с булгуром, кукурузой, красной и стручковой фасолью; Свете — рис вместо булгура",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с гарниром вынуть. Мясо — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 1–2 мин, минута под крышкой. Свете рис: стаканчик надорвать, 2 мин."
+     "Микроволновка на 50–70 % мощности. Выньте пакет с гарниром. Мясо в контейнере — под крышкой 3 мин, перемешайте; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 3 мин, минуту под крышкой. Свете рис: стаканчик Lassie надорвите с края, 2 мин."
     ],
     "portions": {
      "vitaly": [
@@ -6819,18 +6797,18 @@
    },
    "dinner": {
     "dish": "d_steak",
-    "name": "Говяжий стейк с тостом и брокколи, соус jus",
+    "name": "Говяжий стейк с тостом и брокколи",
     "steps": [
-     "Стейки обсушить, посолить LoSalt: Виталию 2,2 г, Свете 1,0 г. Большая стальная сковорода, сильный огонь: по 2–3 мин с каждой стороны, до 52–54 °C (щуп). 5 мин отдохнуть на доске.",
-     "Брокколи из морозилки, 250 г, — в кипящую воду в кастрюле 2 л (воду поставить на плиту заранее): снова до кипения и 4 мин (так на пачке). Вынуть шумовкой, воду оставить остывать в кастрюле.",
-     "Брокколи посолить LoSalt 1,0 г, разделить: Виталию 140 г, Свете 110 г.",
-     "Кубик соуса jus — в сковороду из-под стейков с ложкой воды, снять с огня, вмешать кусочек холодного масла и пару капель красного винного уксуса. Хлеб — в тостер.",
-     "Стейки нарезать и разделить по весу: Виталию 69 %, Свете 31 %. Тарелки ополоснуть горячей водой и вытереть. Полить соусом, петрушка."
+     "Поставьте кастрюлю 2 л с водой на сильный огонь под крышку. Стейки обсушите и посолите: 3,2 г соли на оба.",
+     "Брокколи из морозилки, 250 г, — в кипящую воду: снова до кипения и 4 мин. Выньте шумовкой, посолите 1 г соли и разделите: Виталию 140 г, Свете 110 г. Воду оставьте остывать в кастрюле.",
+     "Пока варится брокколи — стейки: большая стальная сковорода, сильный огонь, по 2–3 мин с каждой стороны, до 52–54 °C (щуп). Дайте мясу полежать на доске 5 мин.",
+     "Кубик соуса jus — в сковороду из-под стейков с 1 ст. л. воды, средний огонь 1–2 мин, до кипения, соскребая обжарку. Снимите с огня, вмешайте 9 г холодного сливочного масла и пару капель красного винного уксуса. Хлеб — в тостер.",
+     "Ополосните тарелки горячей водой и вытрите. Стейки нарежьте и разделите по весу: Виталию 69 %, Свете 31 %. Полейте соусом, сверху петрушка."
     ],
     "portions": {
      "vitaly": [
       {
-       "food": "кугельбифштекс",
+       "food": "говяжий стейк (kogelbiefstuk)",
        "grams": 275
       },
       {
@@ -6856,7 +6834,7 @@
      ],
      "sveta": [
       {
-       "food": "кугельбифштекс",
+       "food": "говяжий стейк (kogelbiefstuk)",
        "grams": 125
       },
       {
@@ -6893,7 +6871,7 @@
         "grams": 150
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -6906,16 +6884,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -6938,7 +6916,7 @@
         "grams": 150
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 45
        }
       ]
@@ -6957,7 +6935,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -6980,7 +6958,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -7004,13 +6982,13 @@
     }
    },
    "evening": [
-    "Кускус: 435 г сухого — в большую стеклянную миску. 580 мл воды вскипятить в кастрюле 1,5 л, залить (100 мл на 75 г, так на пачке), накрыть тарелкой на 5 мин, разрыхлить вилкой. Слоем на противень духовки 30 × 40, на столе ≤ 30 мин.",
-    "Стручковую фасоль из морозилки, 500 г на 4 обеда, — в 2 л кипящей воды в кастрюле 4 л: 7–8 мин на среднем огне (так на пачке). Вынуть шумовкой в большую стальную миску с холодной водой, затем на дуршлаг. Воду оставить остывать в кастрюле.",
-    "Обеды 21–22 фев (бургиньон с цельнозерновым кускусом и стручковой фасолью): бургиньон 600 г — из холодильника. Подписать 4 контейнера (блюдо, кто, день): Виталию 2 × пластиковый 1 л, Свете 2 × пластиковый 750 мл.",
-    "Мясо с соусом взвесить и разделить большой стальной ложкой: Виталию по 28 %, Свете по 22 %.",
-    "Гарнир взвесить и разделить: цельнозерновой кускус (готовый) — Виталию по 30 %, Свете по 20 %; стручковая фасоль (замор.) — Виталию по 29 %, Свете по 21 %; каждому контейнеру — свой пакет с застёжкой.",
-    "Все 4 обеда — в холодильник, крышки не защёлкивать. Перед сном, не раньше чем через 3–4 ч: закрыть, обеды на 22 фев — в морозилку.",
-    "Из морозилки в холодильник: свиная вырезка, 3 куска (ужин 21 фев)"
+    "Из ларя в холодильник: 3 куска свиной вырезки (ужин 21 февраля).",
+    "Кускус: 435 г сухого — в большую стеклянную миску. Вскипятите 580 мл воды в кастрюле 1,5 л и залейте кускус (100 мл на 75 г), накройте тарелкой на 5 мин, затем разрыхлите вилкой. Разложите слоем на противень 30 × 40 см и остудите на столе, не дольше 30 мин.",
+    "Стручковую фасоль из морозилки, 500 г на 4 обеда, — в 2 л кипящей воды в кастрюле 4 л: 3–4 мин на среднем огне (вдвое меньше, чем на пачке: дойдёт в микроволновке). Выньте шумовкой в большую стальную миску с холодной водой, затем — на дуршлаг. Воду оставьте остывать в кастрюле.",
+    "Обеды 21–22 февраля (бургиньон с цельнозерновым кускусом и стручковой фасолью): бургиньон 600 г — из холодильника. Подпишите 4 контейнера (блюдо, кто, день): Виталию — 2 пластиковых по 1 л, Свете — 2 пластиковых по 750 мл.",
+    "Мясо с соусом взвесьте и разделите большой стальной ложкой: Виталию по 28 % (≈ 167 г), Свете по 22 % (≈ 133 г).",
+    "Гарнир взвесьте и разделите: цельнозерновой кускус (готовый) — Виталию по 30 % (≈ 300 г), Свете по 20 % (≈ 200 г); стручковую фасоль — Виталию по 29 % (≈ 145 г), Свете по 21 % (≈ 105 г). Каждому контейнеру — свой пакет с застёжкой.",
+    "Все 4 обеда — в холодильник, крышки не защёлкивайте. Перед сном, не раньше чем через 3–4 ч, закройте их, а обеды на 22 февраля уберите в морозилку."
    ]
   },
   {
@@ -7056,7 +7034,7 @@
     "dish": "l_bourguignon",
     "name": "Бургиньон с цельнозерновым кускусом и стручковой фасолью",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с гарниром вынуть. Мясо — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 1–2 мин, минута под крышкой."
+     "Микроволновка на 50–70 % мощности. Выньте пакет с гарниром. Мясо в контейнере — под крышкой 3 мин, перемешайте; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 3 мин, минуту под крышкой."
     ],
     "portions": {
      "vitaly": [
@@ -7091,14 +7069,14 @@
    },
    "dinner": {
     "dish": "d_pork_tenderloin",
-    "name": "Свиная вырезка с рисом и цветной капустой, соус jus",
+    "name": "Свиная вырезка с рисом и цветной капустой",
     "steps": [
-     "Вырезку обсушить, посолить LoSalt: Виталию 2,0 г, Свете 1,6 г. Большая стальная сковорода, масло 6 г: со всех сторон 8–10 мин, до 60–63 °C (щуп). 5 мин отдохнуть на доске.",
-     "Цветную капусту из морозилки, 255 г, — в кипящую воду в кастрюле 2 л (воду поставить на плиту заранее): снова до кипения и 4–6 мин (так на пачке). Вынуть шумовкой, воду оставить остывать в кастрюле.",
-     "Цветную капусту посолить LoSalt 1,0 г, разделить: Виталию 140 г, Свете 115 г.",
-     "Рис Lassie: Виталию 2 стаканчика бурого, Свете 1 стаканчик белого — надорвать край, в микроволновку на 60 % мощности пару 4 мин, потом один 2 мин, минута постоять.",
-     "Кубик соуса jus — в сковороду с ложкой воды, снять с огня, вмешать кусочек холодного масла и пару капель красного винного уксуса.",
-     "Вырезку нарезать и разделить по весу: Виталию 57 %, Свете 43 %. Тарелки ополоснуть горячей водой и вытереть. Полить соусом, сверху петрушка."
+     "Поставьте кастрюлю 2 л с водой на сильный огонь под крышку.",
+     "Вырезку обсушите и посолите: 3,6 г соли на все куски. Большая стальная сковорода, подсолнечное масло 6 г, средний огонь: обжаривайте со всех сторон 8–10 мин, до 60–63 °C (щуп). Дайте мясу полежать на доске 5 мин.",
+     "Цветную капусту из морозилки, 255 г, — в кипящую воду: снова до кипения и 4–6 мин. Выньте шумовкой, посолите 1 г соли и разделите: Виталию 140 г, Свете 115 г. Воду оставьте остывать в кастрюле.",
+     "Рис Lassie надорвите с края: 2 стаканчика бурого (Виталию) — вместе 4 мин на 60 % мощности, потом стаканчик белого (Свете) — 2 мин; дайте постоять минуту.",
+     "Кубик соуса jus — в сковороду из-под вырезки с 1 ст. л. воды, средний огонь 1–2 мин, до кипения, соскребая обжарку. Снимите с огня, вмешайте 9 г холодного сливочного масла и пару капель красного винного уксуса.",
+     "Ополосните тарелки горячей водой и вытрите. Вырезку нарежьте и разделите по весу: Виталию 57 %, Свете 43 %. Полейте соусом, сверху петрушка."
     ],
     "portions": {
      "vitaly": [
@@ -7174,7 +7152,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -7187,16 +7165,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -7219,7 +7197,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 40
        }
       ]
@@ -7238,7 +7216,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -7261,7 +7239,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -7285,10 +7263,8 @@
     }
    },
    "evening": [
-    "Закупка AH 4: куриное филе — сразу в морозилку, подписать дату ужина; порцию гауды на эту неделю (48 г) — из морозилки в холодильник; бананы с прошлой недели — очистить, разломить и в морозилку для коктейля Виталия.",
-    "Из морозилки в холодильник: обеды на 22 фев",
-    "Из морозилки в холодильник: строганов 600 г (обеды 23–24 фев)",
-    "Из морозилки в холодильник: 2 шницеля (ужин 22 фев)"
+    "Из морозилки в холодильник: обеды на 22 февраля; из ларя: строганов 600 г (обеды 23–24 февраля), 2 шницеля (ужин 22 февраля).",
+    "Закупка AH 4: куриное филе — сразу в морозилку, подпишите дату ужина; 2 филе лосося — в морозилку (ужин 27 февраля); порцию гауды на эту неделю (48 г) переложите из морозилки в холодильник; бананы с прошлой недели очистите, разломите и уберите в морозилку для коктейля Виталия."
    ]
   },
   {
@@ -7297,12 +7273,12 @@
    "weekday": "пн",
    "breakfast": {
     "dish": "b_omelet",
-    "name": "Омлет с гаудой, черри и цельнозерновым тостом",
+    "name": "Омлет с гаудой, помидорами черри и цельнозерновым тостом",
     "steps": [],
     "portions": {
      "vitaly": [
       {
-       "food": "яйца",
+       "food": "яйца, 3 шт.",
        "grams": 150
       },
       {
@@ -7318,13 +7294,13 @@
        "grams": 4
       },
       {
-       "food": "черри",
+       "food": "помидоры черри",
        "grams": 140
       }
      ],
      "sveta": [
       {
-       "food": "яйца",
+       "food": "яйца, 2 шт.",
        "grams": 100
       },
       {
@@ -7340,7 +7316,7 @@
        "grams": 3
       },
       {
-       "food": "черри",
+       "food": "помидоры черри",
        "grams": 110
       }
      ]
@@ -7350,7 +7326,7 @@
     "dish": "l_bourguignon",
     "name": "Бургиньон с цельнозерновым кускусом и стручковой фасолью",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с гарниром вынуть. Мясо — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 1–2 мин, минута под крышкой."
+     "Микроволновка на 50–70 % мощности. Выньте пакет с гарниром. Мясо в контейнере — под крышкой 3 мин, перемешайте; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 3 мин, минуту под крышкой."
     ],
     "portions": {
      "vitaly": [
@@ -7385,13 +7361,13 @@
    },
    "dinner": {
     "dish": "d_schnitzel",
-    "name": "Шницель с пюре и горошком, лимон",
+    "name": "Шницель с пюре и горошком",
     "steps": [
-     "Шницели уже панированы и посолены. Блинная сковорода, масло 13 г, средний огонь: по 3 мин с каждой стороны.",
-     "Горошек из морозилки, 250 г, — в кипящую воду в кастрюле 2 л (воду поставить на плиту заранее): 6–8 мин на среднем огне (так на пачке). Вынуть большим ситом, воду оставить остывать в кастрюле.",
-     "Горошек посолить LoSalt 1,0 г, разделить: Виталию 125 г, Свете 125 г.",
-     "Пюре — в кастрюлю 1,5 л с 2 ст. л. воды, под крышкой на слабом огне 6–8 мин, помешивая. Разделить: Виталию 225 г, Свете 225 г.",
-     "Тарелки ополоснуть горячей водой и вытереть. Лимонные дольки и петрушка на тарелку."
+     "Поставьте кастрюлю 2 л с водой на сильный огонь под крышку.",
+     "Пюре — в кастрюлю 1,5 л с 2 ст. л. воды, под крышкой на слабом огне 6–8 мин, помешивая. Разделите пополам, по 225 г.",
+     "Горошек из морозилки, 250 г, — в кипящую воду на 6–8 мин. Выньте большим ситом, посолите 1 г соли и разделите пополам, по 125 г. Воду оставьте остывать в кастрюле.",
+     "Шницели уже панированы и посолены. Блинная сковорода, подсолнечное масло 13 г, средний огонь: по 3 мин с каждой стороны, до ровной золотистой корочки. Если оба не ложатся плашмя, жарьте по одному, а готовый держите на тёплой тарелке.",
+     "Ополосните тарелки горячей водой и вытрите. Шницели — на тарелки, сбрызните лимонным соком, сверху петрушка."
     ],
     "portions": {
      "vitaly": [
@@ -7459,7 +7435,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -7472,16 +7448,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -7504,7 +7480,7 @@
         "grams": 155
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 40
        }
       ]
@@ -7523,7 +7499,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -7540,7 +7516,7 @@
    "pills": {
     "vitaly": [
      {
-      "name": "Solgar Man Multiple",
+      "name": "мультивитамины Solgar Man Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -7550,7 +7526,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -7578,13 +7554,13 @@
     }
    },
    "evening": [
-    "Брокколи из морозилки, 470 г на 4 обеда, — в 2 л кипящей воды в кастрюле 4 л: снова до кипения и 4 мин (так на пачке). Вынуть шумовкой в большую стальную миску с холодной водой, затем на дуршлаг. Воду оставить остывать в кастрюле.",
-    "Обеды 23–24 фев (строганов с рисом и брокколи): строганов 600 г — из холодильника. Подписать 4 контейнера (блюдо, кто, день): Виталию 2 × пластиковый 1 л, Свете 2 × пластиковый 750 мл.",
-    "Мясо с соусом взвесить и разделить большой стальной ложкой: Виталию по 28 %, Свете по 22 %.",
-    "Гарнир взвесить и разделить: брокколи (замор.) — Виталию по 28 %, Свете по 22 %; каждому контейнеру — свой пакет с застёжкой.",
-    "В каждый контейнер — запечатанный стаканчик риса: Виталию бурого, Свете белого.",
-    "Все 4 обеда — в холодильник, крышки не защёлкивать. Перед сном, не раньше чем через 3–4 ч: закрыть, обеды на 24 фев — в морозилку.",
-    "Из морозилки в холодильник: скрей (ужин 23 фев)"
+    "Из морозилки в холодильник: скрей (ужин 23 февраля).",
+    "Брокколи из морозилки, 470 г на 4 обеда, — в 2 л кипящей воды в кастрюле 4 л: снова до кипения и 2 мин (вдвое меньше, чем на пачке: дойдёт в микроволновке). Выньте шумовкой в большую стальную миску с холодной водой, затем — на дуршлаг. Воду оставьте остывать в кастрюле.",
+    "Обеды 23–24 февраля (строганов с рисом и брокколи): строганов 600 г — из холодильника. Подпишите 4 контейнера (блюдо, кто, день): Виталию — 2 пластиковых по 1 л, Свете — 2 пластиковых по 750 мл.",
+    "Мясо с соусом взвесьте и разделите большой стальной ложкой: Виталию по 28 % (≈ 167 г), Свете по 22 % (≈ 133 г).",
+    "Брокколи взвесьте и разделите: Виталию по 28 % (≈ 130 г), Свете по 22 % (≈ 105 г); каждому контейнеру — свой пакет с застёжкой.",
+    "В каждый контейнер положите запечатанный стаканчик риса: Виталию бурого, Свете белого.",
+    "Все 4 обеда — в холодильник, крышки не защёлкивайте. Перед сном, не раньше чем через 3–4 ч, закройте их, а обеды на 24 февраля уберите в морозилку."
    ]
   },
   {
@@ -7646,7 +7622,7 @@
     "dish": "l_stroganoff",
     "name": "Строганов с рисом и брокколи",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с брокколи вынуть. Строганов — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; брокколи сверху, ещё 1–2 мин, минута под крышкой. Рис — стаканчик Lassie: надорвать край, 2 мин."
+     "Микроволновка на 50–70 % мощности. Выньте пакет с брокколи. Строганов в контейнере — под крышкой 3 мин, перемешайте; если в середине лёд — ещё 2 мин. Брокколи — сверху, ещё 3 мин, минуту под крышкой. Рис: стаканчик Lassie надорвите с края, 2 мин."
     ],
     "portions": {
      "vitaly": [
@@ -7681,19 +7657,19 @@
    },
    "dinner": {
     "dish": "d_skrei",
-    "name": "Скрей с пюре и горошком, лимонное масло, петрушка",
+    "name": "Скрей с пюре, горошком и лимонным маслом",
     "steps": [
-     "Скрей оттаял в холодильнике: обсушить, посолить LoSalt: Виталию 2,6 г, Свете 1,4 г.",
-     "Горошек из морозилки, 225 г, — в кипящую воду в кастрюле 2 л (воду поставить на плиту заранее): 6–8 мин на среднем огне (так на пачке). Вынуть большим ситом, воду оставить остывать в кастрюле.",
-     "Горошек посолить LoSalt 0,9 г, разделить: Виталию 125 г, Свете 100 г.",
-     "Пюре — в кастрюлю 1,5 л с 2 ст. л. воды, под крышкой на слабом огне 6–8 мин, помешивая. Разделить: Виталию 225 г, Свете 225 г.",
-     "Блинная сковорода, средний огонь, масло 7 г: по 3–4 мин с каждой стороны, до 52–55 °C в центре (щуп). Сливочное масло растопить в кастрюле 750 мл, снять с огня, влить лимонный сок.",
-     "Скрей разделить по весу: Виталию 64 %, Свете 36 %. Тарелки ополоснуть горячей водой и вытереть. Полить лимонным маслом, сверху петрушка."
+     "Поставьте кастрюлю 2 л с водой на сильный огонь под крышку.",
+     "Скрей оттаял в холодильнике. Обсушите его и посолите: 4 г соли на всё.",
+     "Горошек из морозилки, 225 г, — в кипящую воду на 6–8 мин. Выньте большим ситом, посолите 0,9 г соли и разделите: Виталию 125 г, Свете 100 г. Воду оставьте остывать в кастрюле.",
+     "Пюре — в кастрюлю 1,5 л с 2 ст. л. воды, под крышкой на слабом огне 6–8 мин, помешивая. Разделите пополам, по 225 г.",
+     "Блинная сковорода, подсолнечное масло 7 г, средний огонь: рыбу 4 мин не трогайте, один раз переверните широкой стальной лопаткой, ещё 2–3 мин, до 52–55 °C в центре (щуп). Рыбу — на доску. Сковороду снимите с огня, положите в неё сливочное масло (10 г) и влейте лимонный сок, покачайте — это лимонное масло.",
+     "Ополосните тарелки горячей водой и вытрите. Скрей разделите по весу: Виталию 64 %, Свете 36 %. Полейте лимонным маслом, сверху петрушка."
     ],
     "portions": {
      "vitaly": [
       {
-       "food": "скрей, филе",
+       "food": "филе скрея",
        "grams": 321
       },
       {
@@ -7723,7 +7699,7 @@
      ],
      "sveta": [
       {
-       "food": "скрей, филе",
+       "food": "филе скрея",
        "grams": 179
       },
       {
@@ -7764,7 +7740,7 @@
         "grams": 150
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -7777,16 +7753,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -7809,7 +7785,7 @@
         "grams": 150
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 45
        }
       ]
@@ -7828,7 +7804,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -7851,7 +7827,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -7875,9 +7851,7 @@
     }
    },
    "evening": [
-    "Из морозилки в холодильник: обеды на 24 фев",
-    "Из морозилки в холодильник: гороховый суп 1 л (обеды 25–26 фев)",
-    "Из морозилки в холодильник: пакет гребешков на этот ужин (ужин 24 фев)"
+    "Из морозилки в холодильник: обеды на 24 февраля, пакет гребешков (ужин 24 февраля); из ларя: гороховый суп 1 л (обеды 25–26 февраля)."
    ]
   },
   {
@@ -7886,7 +7860,7 @@
    "weekday": "ср",
    "breakfast": {
     "dish": "b_yogurt",
-    "name": "Кварк с мюсли, мёдом и грушей / йогурт с мёдом, миндалём и грушей",
+    "name": "Кварк с мюсли, мёдом и грушей; Свете — йогурт и миндаль вместо кварка и мюсли",
     "steps": [],
     "portions": {
      "vitaly": [
@@ -7931,7 +7905,7 @@
     "dish": "l_stroganoff",
     "name": "Строганов с рисом и брокколи",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с брокколи вынуть. Строганов — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; брокколи сверху, ещё 1–2 мин, минута под крышкой. Рис — стаканчик Lassie: надорвать край, 2 мин."
+     "Микроволновка на 50–70 % мощности. Выньте пакет с брокколи. Строганов в контейнере — под крышкой 3 мин, перемешайте; если в середине лёд — ещё 2 мин. Брокколи — сверху, ещё 3 мин, минуту под крышкой. Рис: стаканчик Lassie надорвите с края, 2 мин."
     ],
     "portions": {
      "vitaly": [
@@ -7966,14 +7940,13 @@
    },
    "dinner": {
     "dish": "d_scallops",
-    "name": "Гребешки с пюре и горошком, лимонное масло",
+    "name": "Гребешки с пюре, горошком и лимонным маслом",
     "steps": [
-     "Гребешки оттаяли в холодильнике: обсушить бумажным полотенцем. Не солить: они солоноватые сами.",
-     "Горошек из морозилки, 225 г, — в кипящую воду в кастрюле 2 л (воду поставить на плиту заранее): 6–8 мин на среднем огне (так на пачке). Вынуть большим ситом, воду оставить остывать в кастрюле.",
-     "Горошек посолить LoSalt 0,9 г, разделить: Виталию 125 г, Свете 100 г.",
-     "Пюре — в кастрюлю 1,5 л с 2 ст. л. воды, под крышкой на слабом огне 6–8 мин, помешивая. Разделить: Виталию 225 г, Свете 225 г.",
-     "Блинная сковорода, сильный огонь, немного сливочного масла: гребешки не тесно, 1,5–2 мин до корочки, перевернуть, ещё 1 мин. Остальное масло растопить в кастрюле 750 мл, снять с огня, влить лимонный сок.",
-     "Гребешки разделить по весу: Виталию 50 %, Свете 50 %. Тарелки ополоснуть горячей водой и вытереть. Полить лимонным маслом, сверху петрушка."
+     "Поставьте кастрюлю 2 л с водой на сильный огонь под крышку.",
+     "Гребешки оттаяли в холодильнике. Обсушите их бумажным полотенцем. Не солите: они сами солоноватые.",
+     "Горошек из морозилки, 225 г, — в кипящую воду на 6–8 мин. Выньте большим ситом, посолите 0,9 г соли и разделите: Виталию 125 г, Свете 100 г. Воду оставьте остывать в кастрюле.",
+     "Пюре — в кастрюлю 1,5 л с 2 ст. л. воды, под крышкой на слабом огне 6–8 мин, помешивая. Разделите пополам, по 225 г.",
+     "Ополосните тарелки горячей водой и вытрите. Блинная сковорода, сильный огонь, 3 г сливочного масла: выложите гребешки свободно, не вплотную, 1,5–2 мин до корочки, переверните, ещё 1 мин; середина должна остаться чуть полупрозрачной. Гребешки — пополам на тарелки, по 5 шт. Сковороду снимите с огня, положите в неё остальное сливочное масло (8 г) и влейте лимонный сок, покачайте — полейте гребешки. Сверху петрушка."
     ],
     "portions": {
      "vitaly": [
@@ -8041,7 +8014,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -8054,16 +8027,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -8086,7 +8059,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 40
        }
       ]
@@ -8105,7 +8078,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -8128,7 +8101,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -8152,10 +8125,11 @@
     }
    },
    "evening": [
-    "Обеды 25–26 фев (гороховый суп с копчёной колбасой и хлебом): гороховый суп 1 л — из холодильника. Подписать 4 контейнера (блюдо, кто, день): Виталию 2 × бумажный 500 мл, Свете 2 × бумажный 500 мл.",
-    "Суп взвесить и разделить стальным половником: Виталию по 25 %, Свете по 25 %. Хлеб не класть: его берут утром из морозилки.",
-    "Все 4 обеда — в холодильник, крышки не защёлкивать. Перед сном, не раньше чем через 3–4 ч: закрыть, обеды на 26 фев — в морозилку.",
-    "Из морозилки в холодильник: бризкет 400 г (ужин 25 фев)"
+    "Из ларя в холодильник: брискет 400 г (ужин 25 февраля).",
+    "Обеды 25–26 февраля (гороховый суп с рукворстом и хлебом): гороховый суп 1 л — из холодильника. Подпишите 4 контейнера (блюдо, кто, день): Виталию — 2 бумажных по 500 мл, Свете — 2 бумажных по 500 мл.",
+    "Суп взвесьте и разделите стальным половником поровну на 4 контейнера, по ≈ 262 г. Хлеб не кладите: его берут утром из морозилки.",
+    "Все 4 обеда — в холодильник, крышки не защёлкивайте. Перед сном, не раньше чем через 3–4 ч, закройте их, а обеды на 26 февраля уберите в морозилку.",
+    "Завтра утром переложите 2 бриоши из ларя в пакет — к ужину оттают."
    ]
   },
   {
@@ -8215,9 +8189,9 @@
    },
    "lunch": {
     "dish": "l_erwtensoep",
-    "name": "Гороховый суп с копчёной колбасой и хлебом",
+    "name": "Гороховый суп с рукворстом и хлебом",
     "steps": [
-     "Суп — в микроволновку на 50–70 % мощности под крышкой: 3 мин, перемешать, ещё 2–3 мин, минута под крышкой. Хлеб — утром из морозилки в пакет, к обеду оттает."
+     "Суп — в микроволновку на 50–70 % мощности под крышкой: 3 мин, перемешайте, ещё 2–3 мин, минуту под крышкой. Хлеб утром переложите из морозилки в пакет — к обеду оттает."
     ],
     "portions": {
      "vitaly": [
@@ -8244,18 +8218,18 @@
    },
    "dinner": {
     "dish": "d_brisket",
-    "name": "Бризкет в бриоши с бобами в томате, маринованный красный лук",
+    "name": "Брискет в бриоши с бобами в томате и маринованным луком",
     "steps": [
-     "Красный лук, 35 г, тонко нарезать, залить 2 ст. л. красного винного уксуса — на 10 мин.",
-     "Мясо — в сотейник с 2 ст. л. воды, под крышкой 8–10 мин, помешивая.",
-     "Бобы — банку целиком в кастрюлю 750 мл, 4 мин, помешивая.",
-     "Бриоши из морозилки — 30 с в микроволновке на разморозке, разрезать, подсушить срезом на сухой большой стальной сковороде 1 мин.",
-     "Разделить по весу: мясо — Виталию 56 %, Свете 44 %, бобы — Виталию 210 г, Свете 205 г. Тарелки ополоснуть горячей водой и вытереть. Сверху лук и петрушка."
+     "Красный лук, 35 г, тонко нарежьте и залейте 2 ст. л. красного винного уксуса на 10 мин.",
+     "Мясо — в сотейник с 2 ст. л. воды, под крышкой на среднем огне 8–10 мин, помешивая.",
+     "Бобы в томате — всю банку в кастрюлю 750 мл, грейте 4 мин на слабом огне, помешивая.",
+     "Бриоши оттаяли в пакете с утра. Разрежьте их и подсушите срезом на сухой большой стальной сковороде 1 мин.",
+     "Ополосните тарелки горячей водой и вытрите. Разделите по весу: мясо — Виталию 56 %, Свете 44 %; бобы — Виталию 210 г, Свете 205 г. Мясо — на нижние половинки бриошей, сверху лук и петрушка, накройте верхними; бобы — рядом."
     ],
     "portions": {
      "vitaly": [
       {
-       "food": "бризкет (The Butchery)",
+       "food": "брискет (The Butchery)",
        "grams": 223
       },
       {
@@ -8281,7 +8255,7 @@
      ],
      "sveta": [
       {
-       "food": "бризкет (The Butchery)",
+       "food": "брискет (The Butchery)",
        "grams": 177
       },
       {
@@ -8318,7 +8292,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -8331,16 +8305,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -8363,7 +8337,7 @@
         "grams": 155
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 40
        }
       ]
@@ -8382,7 +8356,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -8405,7 +8379,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -8433,9 +8407,7 @@
     }
    },
    "evening": [
-    "Из морозилки в холодильник: обеды на 26 фев",
-    "Из морозилки в холодильник: гуляш 600 г (обеды 27–28 фев)",
-    "Из морозилки в холодильник: осьминог, 2 щупальца (ужин 26 фев)"
+    "Из морозилки в холодильник: обеды на 26 февраля, 2 щупальца осьминога (ужин 26 февраля); из ларя: гуляш 600 г (обеды 27–28 февраля)."
    ]
   },
   {
@@ -8444,7 +8416,7 @@
    "weekday": "пт",
    "breakfast": {
     "dish": "b_yogurt",
-    "name": "Кварк с мюсли, мёдом и грушей / йогурт с мёдом, миндалём и грушей",
+    "name": "Кварк с мюсли, мёдом и грушей; Свете — йогурт и миндаль вместо кварка и мюсли",
     "steps": [],
     "portions": {
      "vitaly": [
@@ -8487,9 +8459,9 @@
    },
    "lunch": {
     "dish": "l_erwtensoep",
-    "name": "Гороховый суп с копчёной колбасой и хлебом",
+    "name": "Гороховый суп с рукворстом и хлебом",
     "steps": [
-     "Суп — в микроволновку на 50–70 % мощности под крышкой: 3 мин, перемешать, ещё 2–3 мин, минута под крышкой. Хлеб — утром из морозилки в пакет, к обеду оттает."
+     "Суп — в микроволновку на 50–70 % мощности под крышкой: 3 мин, перемешайте, ещё 2–3 мин, минуту под крышкой. Хлеб утром переложите из морозилки в пакет — к обеду оттает."
     ],
     "portions": {
      "vitaly": [
@@ -8516,14 +8488,14 @@
    },
    "dinner": {
     "dish": "d_octopus",
-    "name": "Осьминог на сковороде с пюре и стручковой фасолью, оливковое масло",
+    "name": "Осьминог на сковороде с пюре и стручковой фасолью",
     "steps": [
-     "Осьминог оттаял в холодильнике; он уже сварен и посолен — только обсушить.",
-     "Стручковую фасоль из морозилки, 225 г, — в кипящую воду в кастрюле 2 л (воду поставить на плиту заранее): 7–8 мин на среднем огне (так на пачке). Вынуть шумовкой, воду оставить остывать в кастрюле.",
-     "Стручковую фасоль посолить LoSalt 0,9 г, разделить: Виталию 125 г, Свете 100 г.",
-     "Пюре — в кастрюлю 1,5 л с 2 ст. л. воды, под крышкой на слабом огне 6–8 мин, помешивая. Разделить: Виталию 225 г, Свете 225 г.",
-     "Блинная сковорода, сильный огонь, масло 7 г: щупальца по 2–3 мин с каждой стороны, до корочки.",
-     "Нарезать и разделить по весу: Виталию 58 %, Свете 42 %. Тарелки ополоснуть горячей водой и вытереть. Оливковое масло, лимонный сок, петрушка."
+     "Поставьте кастрюлю 2 л с водой на сильный огонь под крышку.",
+     "Осьминог оттаял в холодильнике. Он уже сварен и посолен — только обсушите.",
+     "Стручковую фасоль из морозилки, 225 г, — в кипящую воду, 7–8 мин на среднем огне. Выньте шумовкой, посолите 0,9 г соли и разделите: Виталию 125 г, Свете 100 г. Воду оставьте остывать в кастрюле.",
+     "Пюре — в кастрюлю 1,5 л с 2 ст. л. воды, под крышкой на слабом огне 6–8 мин, помешивая. Разделите пополам, по 225 г.",
+     "Блинная сковорода, подсолнечное масло 7 г, сильный огонь: щупальца по 2–3 мин с каждой стороны, до корочки. Затем средний огонь и ещё 3 мин, переворачивая, пока толстая часть не прогреется в середине (щуп, 60 °C).",
+     "Ополосните тарелки горячей водой и вытрите. Осьминога нарежьте и разделите по весу: Виталию 58 %, Свете 42 %. Сверху оливковое масло, лимонный сок и петрушка."
     ],
     "portions": {
      "vitaly": [
@@ -8552,7 +8524,7 @@
        "grams": 3
       },
       {
-       "food": "оливковое масло (заправить)",
+       "food": "оливковое масло (для заправки)",
        "grams": 6
       }
      ],
@@ -8582,7 +8554,7 @@
        "grams": 2
       },
       {
-       "food": "оливковое масло (заправить)",
+       "food": "оливковое масло (для заправки)",
        "grams": 4
       }
      ]
@@ -8599,7 +8571,7 @@
         "grams": 150
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -8612,16 +8584,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -8644,7 +8616,7 @@
         "grams": 150
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 45
        }
       ]
@@ -8663,7 +8635,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -8686,7 +8658,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -8710,13 +8682,13 @@
     }
    },
    "evening": [
-    "Кускус: 430 г сухого — в большую стеклянную миску. 570 мл воды вскипятить в кастрюле 1,5 л, залить (100 мл на 75 г, так на пачке), накрыть тарелкой на 5 мин, разрыхлить вилкой. Слоем на противень духовки 30 × 40, на столе ≤ 30 мин.",
-    "Горошек из морозилки, 380 г на 4 обеда, — в 2 л кипящей воды в кастрюле 4 л: 6–8 мин на среднем огне (так на пачке). Вынуть большим ситом в большую стальную миску с холодной водой, затем на дуршлаг. Воду оставить остывать в кастрюле.",
-    "Обеды 27–28 фев (гуляш с цельнозерновым кускусом и горошком): гуляш 600 г — из холодильника. Подписать 4 контейнера (блюдо, кто, день): Виталию 2 × пластиковый 1 л, Свете 2 × пластиковый 750 мл.",
-    "Мясо с соусом взвесить и разделить большой стальной ложкой: Виталию по 28 %, Свете по 22 %.",
-    "Гарнир взвесить и разделить: цельнозерновой кускус (готовый) — Виталию по 30 %, Свете по 20 %; зелёный горошек (замор.) — Виталию по 28 %, Свете по 22 %; каждому контейнеру — свой пакет с застёжкой.",
-    "Все 4 обеда — в холодильник, крышки не защёлкивать. Перед сном, не раньше чем через 3–4 ч: закрыть, обеды на 28 фев — в морозилку.",
-    "Из морозилки в холодильник: лосось, 3 филе (ужин 27 фев)"
+    "Из морозилки в холодильник: 3 филе лосося (ужин 27 февраля).",
+    "Кускус: 430 г сухого — в большую стеклянную миску. Вскипятите 570 мл воды в кастрюле 1,5 л и залейте кускус (100 мл на 75 г), накройте тарелкой на 5 мин, затем разрыхлите вилкой. Разложите слоем на противень 30 × 40 см и остудите на столе, не дольше 30 мин.",
+    "Горошек из морозилки, 380 г на 4 обеда, — в 2 л кипящей воды в кастрюле 4 л: 6–8 мин на среднем огне. Выньте большим ситом в большую стальную миску с холодной водой, затем — на дуршлаг. Воду оставьте остывать в кастрюле.",
+    "Обеды 27–28 февраля (гуляш с цельнозерновым кускусом и горошком): гуляш 600 г — из холодильника. Подпишите 4 контейнера (блюдо, кто, день): Виталию — 2 пластиковых по 1 л, Свете — 2 пластиковых по 750 мл.",
+    "Мясо с соусом взвесьте и разделите большой стальной ложкой: Виталию по 28 % (≈ 167 г), Свете по 22 % (≈ 133 г).",
+    "Гарнир взвесьте и разделите: цельнозерновой кускус (готовый) — Виталию по 30 % (≈ 300 г), Свете по 20 % (≈ 195 г); зелёный горошек — Виталию по 28 % (≈ 105 г), Свете по 22 % (≈ 85 г). Каждому контейнеру — свой пакет с застёжкой.",
+    "Все 4 обеда — в холодильник, крышки не защёлкивайте. Перед сном, не раньше чем через 3–4 ч, закройте их, а обеды на 28 февраля уберите в морозилку."
    ]
   },
   {
@@ -8725,7 +8697,7 @@
    "weekday": "сб",
    "breakfast": {
     "dish": "b_weetabix",
-    "name": "Weetabix с бананом: Виталию на соевом напитке, Свете на молоке",
+    "name": "Weetabix с бананом на соевом напитке; Свете — на молоке",
     "steps": [],
     "portions": {
      "vitaly": [
@@ -8762,7 +8734,7 @@
     "dish": "l_goulash",
     "name": "Гуляш с цельнозерновым кускусом и горошком",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с гарниром вынуть. Мясо — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 1–2 мин, минута под крышкой."
+     "Микроволновка на 50–70 % мощности. Выньте пакет с гарниром. Мясо в контейнере — под крышкой 3 мин, перемешайте; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 3 мин, минуту под крышкой."
     ],
     "portions": {
      "vitaly": [
@@ -8797,19 +8769,19 @@
    },
    "dinner": {
     "dish": "d_salmon",
-    "name": "Лосось с рисом и брокколи, лимон, петрушка, оливковое масло",
+    "name": "Лосось с рисом и брокколи",
     "steps": [
-     "Лосось обсушить, посолить LoSalt: Виталию 2,0 г, Свете 1,0 г.",
-     "Брокколи из морозилки, 280 г, — в кипящую воду в кастрюле 2 л (воду поставить на плиту заранее): снова до кипения и 4 мин (так на пачке). Вынуть шумовкой, воду оставить остывать в кастрюле.",
-     "Брокколи посолить LoSalt 1,1 г, разделить: Виталию 140 г, Свете 140 г.",
-     "Рис Lassie: Виталию 2 стаканчика бурого, Свете 1 стаканчик белого — надорвать край, в микроволновку на 60 % мощности пару 4 мин, потом один 2 мин, минута постоять.",
-     "Блинная сковорода, средний огонь, масло 6 г: лосось по 3–4 мин с каждой стороны, до 48–50 °C в центре (щуп). Виталию 2 филе, Свете 1.",
-     "Тарелки ополоснуть горячей водой и вытереть. На тарелке — лимонный сок, рубленая петрушка, оливковое масло."
+     "Поставьте кастрюлю 2 л с водой на сильный огонь под крышку.",
+     "Лосось обсушите и посолите: 3 г соли на все 3 филе.",
+     "Брокколи из морозилки, 280 г, — в кипящую воду: снова до кипения и 4 мин. Выньте шумовкой, посолите 1,1 г соли и разделите пополам, по 140 г. Воду оставьте остывать в кастрюле.",
+     "Блинная сковорода, подсолнечное масло 6 г, средний огонь: лосось по 3–4 мин с каждой стороны, до 48–50 °C в центре (щуп).",
+     "Рис Lassie надорвите с края: 2 стаканчика бурого (Виталию) — вместе 4 мин на 60 % мощности, потом стаканчик белого (Свете) — 2 мин; дайте постоять минуту.",
+     "Ополосните тарелки горячей водой и вытрите. Виталию 2 филе, Свете 1. Сверху лимонный сок, рубленая петрушка и оливковое масло."
     ],
     "portions": {
      "vitaly": [
       {
-       "food": "лосось, филе по 125 г",
+       "food": "филе лосося (по 125 г)",
        "grams": 250
       },
       {
@@ -8833,13 +8805,13 @@
        "grams": 3
       },
       {
-       "food": "оливковое масло (заправить)",
+       "food": "оливковое масло (для заправки)",
        "grams": 6
       }
      ],
      "sveta": [
       {
-       "food": "лосось, филе по 125 г",
+       "food": "филе лосося (по 125 г)",
        "grams": 125
       },
       {
@@ -8863,7 +8835,7 @@
        "grams": 2
       },
       {
-       "food": "оливковое масло (заправить)",
+       "food": "оливковое масло (для заправки)",
        "grams": 4
       }
      ]
@@ -8880,7 +8852,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -8893,16 +8865,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -8925,7 +8897,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 40
        }
       ]
@@ -8944,7 +8916,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -8967,7 +8939,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -8991,8 +8963,7 @@
     }
    },
    "evening": [
-    "Из морозилки в холодильник: обеды на 28 фев",
-    "Из морозилки в холодильник: пачка куриного филе (ужин 28 фев)"
+    "Из морозилки в холодильник: обеды на 28 февраля, пачка куриного филе (ужин 28 февраля)."
    ]
   },
   {
@@ -9038,7 +9009,7 @@
     "dish": "l_goulash",
     "name": "Гуляш с цельнозерновым кускусом и горошком",
     "steps": [
-     "Микроволновка на 50–70 % мощности. Пакет с гарниром вынуть. Мясо — в контейнере под крышкой 4 мин, перемешать, ещё 2 мин; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 1–2 мин, минута под крышкой."
+     "Микроволновка на 50–70 % мощности. Выньте пакет с гарниром. Мясо в контейнере — под крышкой 3 мин, перемешайте; если в середине лёд — ещё 2 мин. Гарнир из пакета — сверху, ещё 3 мин, минуту под крышкой."
     ],
     "portions": {
      "vitaly": [
@@ -9075,19 +9046,19 @@
     "dish": "d_chicken_breast",
     "name": "Куриное филе в томатном соусе с капустой кале и тостом",
     "steps": [
-     "Филе посолить LoSalt: Виталию 1,6 г, Свете 1,2 г. Большая стальная сковорода, масло 13 г: по 4–5 мин с каждой стороны, до 65 °C (щуп), 3 мин отдохнуть.",
-     "В сотейник: банка полпы, капуста кале из морозилки, 50 мл воды, LoSalt 2,4 г. Под крышкой 12–15 мин на среднем огне, помешивая, до горячего в середине.",
-     "Хлеб — в тостер. Соус с капустой разделить: Виталию 305 г, Свете 285 г.",
-     "Филе нарезать и разделить по весу: Виталию 57 %, Свете 43 %. Тарелки ополоснуть горячей водой и вытереть. Филе на соус, сверху петрушка."
+     "Соус: в сотейник — банку томатной мякоти Mutti Polpa (400 г), капусту кале из морозилки (190 г), 50 мл воды и 2,4 г соли. Грейте под крышкой на среднем огне 12–15 мин, помешивая, до горячего в середине.",
+     "Пока греется соус — филе: посолите, 2,8 г соли на всё. Большая стальная сковорода, подсолнечное масло 13 г, средний огонь: по 4–5 мин с каждой стороны, до 65 °C (щуп). Дайте полежать 3 мин.",
+     "Хлеб — в тостер. Соус с капустой разделите: Виталию 305 г, Свете 285 г.",
+     "Ополосните тарелки горячей водой и вытрите. Филе нарежьте и разделите по весу: Виталию 57 %, Свете 43 %. Филе — на соус, сверху петрушка."
     ],
     "portions": {
      "vitaly": [
       {
-       "food": "куриное филе Label Rouge",
+       "food": "куриное филе AH (Franse scharrelkip)",
        "grams": 195
       },
       {
-       "food": "Mutti polpa",
+       "food": "томатная мякоть Mutti Polpa",
        "grams": 200
       },
       {
@@ -9109,11 +9080,11 @@
      ],
      "sveta": [
       {
-       "food": "куриное филе Label Rouge",
+       "food": "куриное филе AH (Franse scharrelkip)",
        "grams": 150
       },
       {
-       "food": "Mutti polpa",
+       "food": "томатная мякоть Mutti Polpa",
        "grams": 200
       },
       {
@@ -9146,7 +9117,7 @@
         "grams": 170
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 50
        }
       ]
@@ -9159,16 +9130,16 @@
         "grams": 12
        },
        {
-        "food": "мандарин",
+        "food": "мандарины, ≈ 4 шт.",
         "grams": 250
        }
       ]
      },
      {
-      "slot": "Вечером дома",
+      "slot": "Вечерний перекус",
       "items": [
        {
-        "food": "протеин",
+        "food": "сывороточный протеин",
         "grams": 60
        },
        {
@@ -9191,7 +9162,7 @@
         "grams": 155
        },
        {
-        "food": "морковки (снек)",
+        "food": "мини-морковь",
         "grams": 40
        }
       ]
@@ -9210,7 +9181,7 @@
       ]
      },
      {
-      "slot": "Вечером",
+      "slot": "Вечерний перекус",
       "items": [
        {
         "food": "молоко 1,5 %",
@@ -9233,7 +9204,7 @@
     ],
     "sveta": [
      {
-      "name": "Solgar Woman Multiple",
+      "name": "мультивитамины Solgar Woman Multiple",
       "dose": "2 капсулы"
      },
      {
@@ -9365,12 +9336,12 @@
     "fromFood": 343
    },
    {
-    "name": "B1",
+    "name": "Витамин B1",
     "withPills": 547,
     "fromFood": 287
    },
    {
-    "name": "B2",
+    "name": "Витамин B2",
     "withPills": 435,
     "fromFood": 257
    },
@@ -9380,7 +9351,7 @@
     "fromFood": 159
    },
    {
-    "name": "B6",
+    "name": "Витамин B6",
     "withPills": 286,
     "fromFood": 248
    },
@@ -9390,7 +9361,7 @@
     "fromFood": 140
    },
    {
-    "name": "B12",
+    "name": "Витамин B12",
     "withPills": 2871,
     "fromFood": 320
    },
@@ -9430,7 +9401,7 @@
     "fromFood": 100
    },
    {
-    "name": "EPA+DHA",
+    "name": "Омега-3 (EPA + DHA)",
     "withPills": 109,
     "fromFood": 109
    }
@@ -9462,12 +9433,12 @@
     "fromFood": 269
    },
    {
-    "name": "B1",
+    "name": "Витамин B1",
     "withPills": 1929,
     "fromFood": 111
    },
    {
-    "name": "B2",
+    "name": "Витамин B2",
     "withPills": 1352,
     "fromFood": 102
    },
@@ -9477,7 +9448,7 @@
     "fromFood": 127
    },
    {
-    "name": "B6",
+    "name": "Витамин B6",
     "withPills": 412,
     "fromFood": 145
    },
@@ -9487,7 +9458,7 @@
     "fromFood": 101
    },
    {
-    "name": "B12",
+    "name": "Витамин B12",
     "withPills": 875,
     "fromFood": 161
    },
@@ -9527,7 +9498,7 @@
     "fromFood": 87
    },
    {
-    "name": "EPA+DHA",
+    "name": "Омега-3 (EPA + DHA)",
     "withPills": 111,
     "fromFood": 56
    }

@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Февраль 2027 — подборка — Меню</title>
-<meta name="description" content="Подборка на 28 дней для двоих: готовая еда The Butchery, рыба и морепродукты Vis Winkel Online, четыре закупки в Albert Heijn и витамины Solgar. Календарь завтраков, обедов и ужинов с граммовками на каждого, недельные КБЖУ, клетчатка по дням, витамины и минералы, заказы и бюджет по расходу.">
+<meta name="description" content="Меню на февраль 2027 для двоих: 28 дней, The Butchery, Vis Winkel Online и AH. Календарь с граммовками, КБЖУ, витамины, заказы и бюджет.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -20,7 +21,7 @@ h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(24px,3vw,32px)}h3{font-size
 .top{background:var(--red);color:var(--redink)}
 .top p{max-width:68ch}
 .back{display:inline-block;margin-bottom:14px;color:inherit;opacity:.85;text-decoration:none;font-weight:600}.back:hover{opacity:1;text-decoration:underline}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:22px 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:22px 0}
 .kpi{border-top:2px solid rgba(255,255,255,.5);padding-top:8px}
 .kpi b{display:block;font:700 clamp(26px,3.4vw,38px)/1.1 Rubik,sans-serif}
 .kpi span{opacity:.9;font-size:14px}
@@ -41,6 +42,7 @@ nav a{color:var(--ink)}
 .day{margin-top:18px;background:var(--card);border-radius:12px;padding:18px}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:18px}
 .meal{margin:0 0 14px}.meal h4{margin:0 0 4px;font:600 15px Inter,sans-serif}
+.who{font-size:13px;color:var(--soft);margin:6px 0 2px}.slot{font-weight:600;font-size:14px;margin:10px 0 2px}
 .meal table{width:100%;border-collapse:collapse;font-size:14px}
 .meal td{padding:2px 0;border-bottom:1px solid var(--line)}.meal td+td{text-align:right;white-space:nowrap;padding-left:12px}
 .tot{font-size:14px;color:var(--soft)}
@@ -68,9 +70,9 @@ details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;f
 .cost div:last-child i{background:var(--yel)}
 .note{font-size:14px;color:var(--soft)}
 ul.flags li{margin:.5em 0}
-.pill{display:inline-block;background:var(--yel);color:#1b1a17;border-radius:6px;padding:0 6px;font-weight:600;font-size:13px}
+.pill{display:inline-block;white-space:nowrap;background:var(--line);color:var(--ink);border-radius:6px;padding:0 6px;font-weight:600;font-size:13px}
 .ask{border-top:0}.ask summary{font-size:16px;padding:0}.ask[open] summary{margin-bottom:6px}
-.dayhead{display:flex;align-items:center;gap:10px;margin-bottom:12px}.dayhead h3{margin:0;flex:1}
+.dayhead{display:flex;align-items:center;gap:10px;margin-bottom:12px}.dayhead h3{margin:0;flex:1}.dayhead+.note{margin:-4px 0 12px}
 .step{all:unset;cursor:pointer;flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--bg);border:1px solid var(--line);font:600 20px/1 Inter,sans-serif}
 .step:disabled{opacity:.3;cursor:default}.step:focus-visible{outline:3px solid var(--yel)}
 .day{scroll-margin-top:64px}.fold summary{font-size:15px}
@@ -87,7 +89,7 @@ body.tabbed section.band:not(.on){display:none}
 .pswitch{display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--line);width:max-content;margin:0 0 14px}
 .pswitch button{all:unset;cursor:pointer;padding:6px 18px;border-radius:999px;font-weight:600;font-size:15px}
 .pswitch button[aria-pressed=true]{background:var(--bg);box-shadow:0 1px 2px rgba(0,0,0,.15)}
-[data-p].off{display:none}.day [data-p]>h3,#macro h3,#micro h3{display:none}
+[data-p].off{display:none}.who,#macro h3,#micro h3{display:none}
 .mrow{grid-template-columns:7em minmax(0,1fr) 6.5em}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:flex;flex-wrap:wrap;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:0;text-align:start;white-space:normal}.stack td:first-child{flex:0 0 calc(100% - 6em);font-weight:600}.stack td:nth-child(4){flex:0 0 6em;text-align:end;order:1}.stack td:nth-child(n+2):not(:nth-child(4)){order:2;margin-right:10px;color:var(--soft)}.stack td:nth-child(3)::before{content:'× '}.stack td:nth-child(5)::before{content:'код '}}
 </style>
@@ -95,53 +97,61 @@ body.tabbed section.band:not(.on){display:none}
 <body>
 <header class="band top"><div class="wrap">
 <a class="back" href="../">← Все подборки</a>
-<h1>Февраль 2027: The Butchery, рыба из Vis Winkel Online, остальное из AH</h1>
-<p class="intro">Подборка на 28 дней (1–28 февраля 2027, пн–вс) для двоих: проверенное меню с магазинами, цены обычные, запасы не учтены. Порции подобраны расчётом под каждого: КБЖУ в цели каждую неделю, клетчатка — каждый день, витамины и минералы — в среднем за неделю. Дня готовки нет: вечером собрать обед и переложить продукты из морозилки, на ужин разогреть и довести. Гарниры к ужину не варятся с нуля: пюре, рис-минутка, тост, чечевица из банки, свежая паста за 2–3 минуты, замороженные овощи AH — по времени с пачки.</p>
+<h1>Февраль 2027</h1>
+<p>The Butchery, рыба из Vis Winkel Online, остальное из AH</p>
+<p class="intro">Подборка на 28 дней (1–28 февраля 2027, пн–вс) для двоих: меню с магазинами и заказами, цены обычные, запасы не учтены. Порции подобраны расчётом под каждого: КБЖУ в пределах цели каждую неделю, клетчатка — каждый день, витамины и минералы — в среднем за неделю. Дня готовки нет: вечером собираем обеды и перекладываем продукты из ларя и морозилки, на ужин разогреваем и доводим. Гарниры к ужину не варятся с нуля: пюре, рис-минутка, тост, чечевица из банки, свежая паста за 2–3 минуты, замороженные овощи AH — по времени с пачки.</p>
 <div class="kpis" id="kpis"></div>
-<details class="ask" id="ask"><summary>Что дотюнить перед подготовкой и что уже учтено</summary>
+<details class="ask" id="ask"><summary>Что поправить перед подготовкой и что уже учтено</summary>
 <ol>
-<li><b>Февраль — разнообразный: 13 ужинов из 28 — рыба и морепродукты.</b> Один заказ в Vis Winkel Online (Йерсеке), привозят 1 февраля вечером: мидии (2 фев), лингвине со скампи (3 фев), гребешки дважды, кальмар дважды, осьминог, дорада и скрей. Лосось AH — 4 ужина, по одному в неделю: без него в неделе не хватает омега-3. Треску AH убрал — скрей та же треска. Филе ягнёнка The Butchery — вместо одной утиной грудки; шпажки с креветками убраны. Вонголе убраны: €32 за сетку, в которой ≈ 180 г мяса, — паста теперь только со скампи. Что не зайдёт — отметьте, в марте уберу.</li>
-<li><b>Курица — из AH, французская, 2 звезды Beter Leven,</b> вместо Label Rouge The Butchery: филе ≈ 345 г и бёдра ≈ 360 г, по пачке на ужин, ≈ €17 в месяц дешевле. Приходит свежей с доставкой AH — сразу в морозилку, размораживать накануне, как всё мясо.</li>
-<li><b>Скрей — сезонный, январь–март,</b> сейчас его ещё нельзя заказать. Если к заказу его не будет, там же берём филе трески без кожи 500 г за €26,65 — в расчёте уже эта цена и треска по составу.</li>
-<li><b>Бюджет — по расходу.</b> Каждый продукт стоит цену за килограмм (или за дозу) × сколько его в техкарте. На кассе платите целые упаковки — это больше; остатки витаминов, протеина, соуса, масла и уксуса переходят на март. Запасы дома не учитываю: в расчёте покупается всё. Фрукты и морковь — обычные, не био; вес грозди бананов AH не указан, считаю за 5 штук.</li>
-<li><b>Протеин — Optimum Nutrition Gold Standard 100% Whey 2,27 кг</b> отдельной покупкой онлайн (≈ €88, лучшая цена на vergelijk.nl): в AH он только по 300 г, €66 за кг. Цинк в нём не добавлен.</li>
-<li><b>Обед без тарелки.</b> Гарнир, как в ваших правилах, — в пакете с застёжкой в том же контейнере. На работе пакет вынимают, мясо греют в контейнере, потом гарнир высыпают сверху и греют ещё 1–2 минуты: так он не размокает. Пластиковые (вы подтвердили) и бумажные 500 мл из Sligro (по вашему списку, они под гороховый суп) — в микроволновку можно. <span id="boxes"></span>.</li>
-<li><b>Свете — без соевого напитка Alpro, овсянки, булгура, бурого риса, чечевицы, нута и красной капусты с яблоком</b>; заменено только в её порциях: белый рис Lassie, молоко 1,5 %, тост с гаудой, стручковая фасоль. Если где-то просядет, это видно на графиках ниже: дни с клетчаткой ниже нормы — жёлтым, витамины ниже 100 % — красным.</li>
-<li><b>Таблетки — Solgar, без изменений.</b> Свете каждый день Woman Multiple (2 капсулы) и Calcium Citrate с D3, в пн и чт — Omega-3 Triple Strength. Виталию — D3 25 мкг каждый день и Man Multiple по понедельникам. В мультивитаминах есть травяные экстракты: если пьёте лекарства от давления, сахара или разжижающие кровь, уточните у врача.</li>
-<li><b>Блюда The Butchery вы ещё не пробовали.</b> У рагу Black Angus и утиной грудки не указаны ни Beter Leven, ни происхождение — по вашим правилам это можно, только если вы уверены в качестве. Посмотрите, когда будет время.</li>
-<li><b>Время — <span id="timeq"></span> в месяц</b> при пределе 15 ч. Новое: разобрать рыбу по пакетам при получении (15 мин), кубики соуса jus (5 мин), мидии — 15 минут рук.</li>
+<li><b>Февраль разнообразный: из 28 ужинов 13 — рыба и морепродукты.</b> Один заказ в Vis Winkel Online (Йерсеке): мидии (2 февраля), лингвини со скампи (3 февраля), гребешки дважды, кальмар дважды, осьминог, дорада и скрей. Лосось AH — 4 ужина, по одному в неделю: это главный источник EPA и DHA. Во 2-ю неделю другой рыбы нет, и из еды у Виталия выходит ≈ 110 % нормы, у Светы ≈ 55 % — остальное ей добирает капсула рыбьего жира. Треску AH не берём — скрей та же треска. Вместо одной утиной грудки — филе ягнёнка The Butchery. Шпажки с креветками и вонголе убраны: сетка вонголе стоит 32&nbsp;€, а мяса в ней ≈ 180 г, поэтому паста теперь только со скампи. Что не зайдёт — отметьте, в марте уберём.</li>
+<li><b>Курица — из AH, французская, 2 звезды Beter Leven,</b> вместо Label Rouge The Butchery: филе ≈ 345 г и бёдра ≈ 360 г, по пачке на ужин, ≈ 17&nbsp;€ в месяц дешевле. Приходит свежей с доставкой AH — сразу в морозилку, размораживаем накануне, как всё мясо.</li>
+<li><b>Скрей — сезонный, январь–март,</b> сейчас его ещё нельзя заказать. Если к заказу его не будет, там же берём филе трески без кожи 500 г за 26,65&nbsp;€ — в расчёте уже заложены и эта цена, и состав трески.</li>
+<li><b>Бюджет — по расходу.</b> Стоимость продукта — цена за килограмм (или за дозу) × сколько его уходит в меню. Платите вы за целые упаковки — это дороже; остатки витаминов, протеина, соуса, масла и уксуса переходят на март. Фрукты и морковь — обычные, не био; вес грозди бананов AH не указан, считаем за 5 штук.</li>
+<li><b>Протеин — Optimum Nutrition Gold Standard 100% Whey 2,27 кг</b> отдельной покупкой онлайн (≈ 88&nbsp;€, лучшая цена на vergelijk.nl): в AH он только по 300 г, 66&nbsp;€ за кг.</li>
+<li><b>Обед без тарелки.</b> Гарнир — в пакете с застёжкой в том же контейнере, как в ваших правилах: так он не размокает. В микроволновку можно и пластиковые контейнеры, и бумажные 500 мл из Sligro — те, что для горохового супа. Контейнеры — по одному на обед, за месяц: <span id="boxes"></span>.</li>
+<li><b>Свете — без соевого напитка Alpro, овсянки, булгура, бурого риса, чечевицы, нута и красной капусты с яблоком</b>; заменено только в её порциях: белый рис Lassie, молоко 1,5 %, тост с гаудой, стручковая фасоль. Что просело, видно на графиках ниже: <span id="gaps"></span>.</li>
+<li><b>Таблетки — Solgar; кальций Свете теперь вечером.</b> Calcium Citrate с D3 — с вечерним молоком и бананом, а не с завтраком: рядом с Woman Multiple кальций мешает усвоению железа, а железа из еды у Светы мало. В мультивитаминах есть травяные экстракты: если пьёте лекарства от давления, сахара или разжижающие кровь, уточните у врача.</li>
+<li><b>Блюда The Butchery вы ещё не пробовали.</b> У хаше Black Angus и утиной грудки не указаны ни Beter Leven, ни происхождение — по вашим правилам это можно, только если вы уверены в качестве. Посмотрите, когда будет время.</li>
+<li><b>Время — активно <span id="timeq"></span> за месяц из 15 ч.</b> Новое: разложить рыбу по пакетам при получении — 15 мин, заморозить соус jus кубиками — 5 мин, приготовить мидии — 15 мин.</li>
 </ol></details>
 </div></header>
 <nav class="scroll"><a href="#calendar">Календарь</a><a href="#norms">КБЖУ</a><a href="#micros">Витамины</a><a href="#orders">Заказы</a><a href="#money">Деньги и время</a><a href="#how">Как устроено</a></nav>
 
 <section class="band" id="calendar"><div class="wrap">
 <h2>Календарь</h2>
-<p class="note">Цвет — основной белок ужина. Нажмите на день: что на завтрак, обед и ужин, граммовки на каждого, как довести обед и ужин, что сделать вечером.</p>
+<p class="note">Цвет — основной белок ужина. Нажмите на день: что на завтрак, обед и ужин, граммовки на каждого, как разогреть обед и довести ужин, что сделать вечером.</p>
 <div class="key" id="kinds"></div>
 <div class="cal" id="cal"></div>
 <div class="day" id="day" aria-live="polite"></div>
 </div></section>
 
 <section class="band" id="norms" style="background:var(--card)"><div class="wrap">
-<h2>КБЖУ в цели каждую неделю</h2>
-<div class="pswitch"></div>
-<p class="note">Цели: Виталий 2500 ккал ±3 %, белок ≥ 180 г; Света 1600 ккал ±3 %, белок ≤ 95 г в каждый день. Жиры 20–35 % энергии, углеводы ≥ 40 %, насыщенные жиры &lt; 10 %, соль ≤ 6 г.</p>
+<h2>КБЖУ в пределах цели каждую неделю</h2>
+<div class="pswitch" role="group" aria-label="Кого показать"></div>
+<p class="note">Цели — в среднем за день по неделе. Виталий: 2500 ккал ± 3 %, белок 180–215 г, соль до 7 г. Света: 1600 ккал ± 3 %, белок до 95 г в любой день, соль до 6 г. У обоих жиры — 20–35 % энергии, углеводы — от 40 %, насыщенные жиры — до 10 %.</p>
 <div class="two" id="macro"></div>
-<h3 style="margin-top:28px">Клетчатка по дням, % от нормы 3,4 г на МДж</h3>
+<h3 style="margin-top:28px">Клетчатка по дням, % от нормы</h3>
+<p class="note">Норма — 3,4 г на МДж (≈ 14 г на 1000 ккал), поэтому зависит от калорий дня.</p>
 <div class="two" id="fiber"></div>
 </div></section>
 
 <section class="band" id="micros"><div class="wrap">
-<h2>Витамины и минералы: худшая неделя месяца</h2>
-<div class="pswitch"></div>
+<h2>Витамины и минералы в самую слабую неделю</h2>
+<div class="pswitch" role="group" aria-label="Кого показать"></div>
 <div class="key"><span><i style="background:var(--red)"></i>из еды</span><span><i style="background:var(--yel)"></i>добавляют таблетки</span><span><i style="background:var(--ink);width:2px"></i>норма</span></div>
 <div class="two" id="micro"></div>
-<p class="note">Нормы Gezondheidsraad 2018 / EFSA для 19–50 лет: Света — женщина, Виталий — мужчина. Йод — оценка: в USDA его нет, взяты типичные значения для NL (хлеб на йодированной соли, треска и морепродукты, яйца, молочное) и этикетка LoSalt с йодом (5 мг на 100 г).</p>
+<p class="note">Для каждого вещества — среднее за день в его самую слабую неделю из четырёх. Таблетки, которые пьют не каждый день (Man Multiple по понедельникам, рыбий жир в пн и чт), разнесены поровну на 7 дней — это среднее, а не ежедневная доза. Нормы — Gezondheidsraad 2018 / EFSA для женщин (Света) и мужчин (Виталий) 19–50 лет; омега-3 (EPA + DHA) — 450 мг в день (Gezondheidsraad 2006, строже EFSA с её 250 мг). Йод — оценка: в базе USDA его нет, поэтому взяты типичные значения для Нидерландов: хлеб на йодированной соли, треска и морепродукты, яйца, молочные продукты, йодированная соль.</p>
 </div></section>
 
 <section class="band" id="orders" style="background:var(--card)"><div class="wrap">
-<h2>Заказы: The Butchery, Vis Winkel Online, четыре в AH, витамины и протеин</h2>
-<p class="note">The Butchery: всё приходит шоковой заморозкой и хранится от 6 месяцев; один заказ к 29 января, в морозильный ларь. Vis Winkel Online: один заказ, доставка 1 февраля с 17 до 22 ч, бесплатно от €100; мидии живые — в холодильник, остальное сразу по пакетам в морозилку. AH: доставка по воскресеньям (31 января, 7, 14 и 21 февраля), свежее — на свою неделю. Витамины Solgar — vitaminstore.nl, протеин — онлайн, оба к 29 января. Цены обычные, без бонусов. Суммы в заказах — к оплате, целыми упаковками; бюджет месяца ниже, в «Деньгах», — по расходу.</p>
+<h2>Заказы</h2>
+<ul class="note">
+<li>The Butchery — всё приходит шоковой заморозкой и хранится не меньше 6 месяцев: сразу в морозильный ларь.</li>
+<li>Vis Winkel Online — доставка бесплатно от 100&nbsp;€; мидии живые — в холодильник, остальное сразу по пакетам в морозилку.</li>
+<li>AH — по воскресеньям, свежее — на свою неделю.</li>
+<li>Витамины Solgar — на vitaminstore.nl, протеин — онлайн.</li>
+</ul>
+<p class="note">Цены обычные, без бонусов. Суммы в заказах — к оплате, целыми упаковками. Бюджет месяца считается по расходу — см. раздел «Деньги и время».</p>
 <details><summary>До старта</summary><ul id="pre"></ul></details>
 <div id="ord"></div>
 </div></section>
@@ -153,18 +163,19 @@ body.tabbed section.band:not(.on){display:none}
 </div></section>
 
 <section class="band" id="how" style="background:var(--card)"><div class="wrap">
-<h2>Как это работает</h2>
+<h2>Как устроено</h2>
 <ul class="flags">
-<li><b>Обеды блоками по два дня.</b> За два вечера до блока пачку из ларя перекладывают в холодильник, а вечером накануне раскладывают на 4 подписанных контейнера: Виталию два на работу, Свете два домой. Рагу и гарнир делят по весу в долях («Виталию по 28 %»), а не граммами: выход у крупы и овощей плавает, так ничего не остаётся. Булгур и кускус остывают слоем на противне, овощи — в миске с холодной водой. Все 4 обеда — в холодильник, а перед сном, через 3–4 часа, обеды на второй день — в морозилку; вечером накануне их возвращают в холодильник. Гарнир — в пакете с застёжкой в том же контейнере: на работе мясо греют первым, гарнир высыпают сверху на последние 1–2 минуты. Рис — запечатанный стаканчик, греется в нём же.</li>
-<li><b>Пачки и банки — целиком.</b> Порции подобраны так, чтобы пачка мяса, пюре, рис-минутка, банка чечевицы, нута или бобов съедались за один раз, без остатка. Стейк и утку The Butchery, курицу AH продают в диапазоне веса — расчёт на верхнюю границу, а готовое мясо делится по весу в долях. Рукворст режется пополам при получении.</li>
-<li><b>Обеды и ужины не повторяют белок в один день:</b> если в обед свинина, на ужин не свинина, и так же с говядиной. Каждое блюдо — либо обед, либо ужин: пулд-порк только в обеде, бризкет только на ужин.</li>
-<li><b>Рыба и морепродукты — 13 ужинов из 28, одно блюдо на двоих.</b> Лосось AH — целыми филе по 125 г: Виталию 2, Свете 1, раз в неделю. Vis Winkel Online привозит всё 1 февраля вечером: мидии живые — их готовим 2 февраля, гребешки и кальмар делятся на 2 пакета по ужинам, остальное — по пакету на ужин, всё в морозилку и накануне в холодильник. Мидии, гребешки и осьминог солёные сами — их не солим. Свете — ещё капсула рыбьего жира в пн и чт.</li>
-<li><b>Соль — граммами, LoSalt с йодом.</b> Сырые мясо и рыбу — 0,8 % от веса, как в ваших правилах; замороженные овощи и томаты к ужину — 0,4 %. Граммовка — в шагах ужина, отдельно Виталию и Свете. Гарниры к обеду не солим: рагу The Butchery солёное (0,4–1,1 % соли), к нему гарнир идёт пресным. Готовое пюре, рис, нут, чечевица, фасоль и красная капуста уже с солью (0,2–0,6 %) — не досаливаем. Яйца не солим, рядом гауда.</li>
-<li><b>Шаги ужина — только плита и микроволновка</b>, духовка не нужна: камера одна. Овощи из морозилки варятся на плите по времени с пачки, пюре греется на плите, рис-минутка — в микроволновке на 60 %. Посуда — ваша: большая стальная и блинная сковороды, сотейник, кастрюли 750 мл, 1,5, 2 и 4 л. Чайник не нужен: вода греется в кастрюле. Кипяток в раковину не сливаем: овощи вынимаем шумовкой или ситом, а вода остывает в кастрюле. Мясо, которое режут, делится по весу. Готовность — щупом: лосось 48–50 °C, грудка 65 °C, бедро 80–85 °C, утка 55–57 °C, стейк 52–54 °C, вырезка 60–63 °C, дорада 50–52 °C, скрей 52–55 °C, ягнёнок 56–58 °C. Обед в офисе — на 50–70 % мощности.</li>
-<li><b>Гарниры за 56 обедов и ужинов:</b> <span id="sides"></span>. Один и тот же гарнир или овощ не повторяется в обед и ужин в один день, накануне и на следующий день. На ужин гарнир только разогревается.</li>
-<li><b>Запасы не учитываем:</b> всё в расчёте покупается — лосось, овсянка, арахисовая паста, фасоль, горчица, оливковое масло, винный уксус, протеин; демиглас из запаса заменён соусом jus The Butchery, его при получении замораживают кубиками по 35 мл.</li>
-<li><b>Завтраки.</b> Кварк с мюсли (Виталию) и йогурт (Свете) — два раза в неделю, не дальше трёх дней друг от друга, чтобы открытые пачки не стояли неделю. Ветчина — раз в неделю: скрэмбл с ветчиной я убрал, с ним у Виталия соль выходила за 6 г.</li>
-<li><b>Перекусы — ровно три в день:</b> фрукт с морковками после завтрака; после обеда Виталию миндаль с мандаринами, Свете йогурт с мандарином; вечером Виталию коктейль, Свете молоко с бананом. Таблетки — с завтраком: Свете Woman Multiple и кальций каждый день, рыбий жир в пн и чт; Виталию витамин D каждый день и Man Multiple по понедельникам.</li>
+<li><b>Обеды блоками по два дня.</b> За два вечера до блока пачку из ларя перекладываем в холодильник, а вечером накануне раскладываем на 4 подписанных контейнера: Виталию два на работу, Свете два домой. Мясо с соусом и гарнир делим по весу в долях («Виталию по 28 %»), граммы в скобках — ориентир: выход у крупы и овощей плавает, а так ничего не остаётся. Булгур и кускус остывают слоем на противне, овощи — в миске с холодной водой. Все 4 обеда — в холодильник, а перед сном, через 3–4 часа, обеды на второй день — в морозилку; вечером накануне их возвращаем в холодильник. Рис — запечатанный стаканчик, греется в нём же.</li>
+<li><b>Пачки и банки — целиком.</b> Порции подобраны так, чтобы пачка мяса или пюре, стаканчик риса, банка чечевицы или бобов уходили за один раз, без остатка. Стейк и утку The Butchery, курицу AH продают в диапазоне веса — расчёт на верхнюю границу, а готовое мясо делим по весу в долях. Рукворст режем пополам при получении.</li>
+<li><b>Обеды и ужины не повторяют белок в один день:</b> если в обед свинина, на ужин не свинина, и так же с говядиной. Каждое блюдо — либо обед, либо ужин: пулд-порк только на обед, брискет только на ужин.</li>
+<li><b>Рыба и морепродукты — одно блюдо на двоих.</b> Лосось AH — целыми филе по 125 г: Виталию 2, Свете 1, раз в неделю. Мидии живые — их готовим на следующий день после доставки, 2 февраля. Остальное сразу в морозилку: гребешки и кальмар — по 2 пакета, прочее — по пакету на ужин; накануне ужина пакет переходит в холодильник. Мидии, гребешки и осьминог сами солёные — их не солим.</li>
+<li><b>Соль — граммами, обычная йодированная.</b> Сырые мясо и рыбу — 0,8 % от веса, как в ваших правилах; замороженные овощи и томаты к ужину — 0,4 %. Граммовка — в шагах ужина. Гарниры к обеду не солим: блюда The Butchery солёные (0,4–1,1 % соли), к ним гарнир идёт пресным. Готовое пюре, рис, чечевица, фасоль и красная капуста уже с солью (0,2–0,6 %) — не досаливаем. Яйца не солим, рядом гауда.</li>
+<li><b>Шаги ужина — только плита и микроволновка</b>, духовка не нужна: у вас она и микроволновка — одна камера; противень берём только чтобы остудить гарнир на столе. Овощи из морозилки варятся на плите по времени с пачки, пюре греется на плите, рис-минутка — в микроволновке на 60 %. Посуда — ваша: большая стальная и блинная сковороды, сотейник, кастрюли 750 мл, 1,5, 2 и 4 л. Чайник не нужен: вода греется в кастрюле. Кипяток в раковину не сливаем: овощи вынимаем шумовкой или ситом, а вода остывает в кастрюле. Готовность — щупом: лосось 48–50 °C, куриное филе 65 °C, куриное бедро 80–85 °C, утиная грудка 55–57 °C, стейк 52–54 °C, вырезка 60–63 °C, дорада 50–52 °C, скрей 52–55 °C, ягнёнок 56–58 °C. Обед греется на 50–70 % мощности.</li>
+<li><b>Гарниры Виталия за 56 обедов и ужинов:</b> <span id="sides"></span>. У Светы вместо бурого риса, булгура и чечевицы — белый рис, 24 раза. Гарнир и овощ обеда не совпадают с гарниром и овощем ужина — ни в тот же день, ни накануне, ни на следующий день. Исключения: у Светы белый рис 4, 17 и 19 февраля и в обед, и на ужин; 12 и 25 февраля у обоих хлеб в обед и бриошь на ужин. На ужин гарнир только разогревается.</li>
+<li><b>Запасы не учитываем:</b> всё в расчёте покупается — лосось, овсянка, арахисовая паста, фасоль, горчица, оливковое масло, винный уксус, протеин; демиглас из запаса заменён соусом jus The Butchery, его при получении замораживаем кубиками по 35 мл.</li>
+<li><b>Завтраки.</b> Кварк с мюсли (Виталию) и йогурт (Свете) — два раза в неделю, с перерывом не больше трёх дней, чтобы открытые пачки не стояли неделю. Тосты с ветчиной — со второй недели, раз в неделю (12, 18 и 23 февраля).</li>
+<li><b>Перекусы — ровно три в день:</b> фрукт и мини-морковь после завтрака; после обеда Виталию миндаль с мандаринами, Свете йогурт с мандарином; вечером Виталию коктейль, Свете молоко с бананом.</li>
+<li><b>Таблетки Solgar.</b> С завтраком: Свете Woman Multiple (2 капсулы) каждый день и рыбий жир Omega-3 Triple Strength в пн и чт; Виталию витамин D3 25 мкг каждый день и Man Multiple по понедельникам. Свете кальций с D3 — вечером, с молоком и бананом.</li>
 </ul>
 </div></section>
 
@@ -173,8 +184,20 @@ body.tabbed section.band:not(.on){display:none}
 {
 const D = JSON.parse(document.getElementById('data').textContent);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const eur = x => '€' + x.toFixed(2).replace('.', ',');
-const hours = min => (min / 60).toFixed(1).replace('.', ',') + ' ч';
+// Как formatNumber, formatMoney, formatPrice, formatDuration и plural в src/lib/format.ts.
+const nbsp = s => s.replace(/\s/g, '\u00a0');
+const num = x => nbsp(x.toLocaleString('ru-RU', {maximumFractionDigits: 2}));
+const money = x => nbsp(x.toLocaleString('ru-RU', {style: 'currency', currency: 'EUR', minimumFractionDigits: 0, maximumFractionDigits: 0}));
+const price = x => nbsp(x.toLocaleString('ru-RU', {style: 'currency', currency: 'EUR'}));
+function duration(min) {
+  const m = Math.round(min), h = Math.floor(m / 60), rest = m % 60;
+  if (m < 60) return `${m} мин`;
+  return rest === 0 ? `${h} ч` : `${h} ч ${rest} мин`;
+}
+const plural = (n, [one, few, many]) =>
+  n % 10 === 1 && n % 100 !== 11 ? one : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? few : many;
+const and = xs => xs.length > 1 ? `${xs.slice(0, -1).join(', ')} и ${xs.at(-1)}` : xs.join('');
+const lower = s => /^[А-ЯЁ][а-яё]/.test(s) ? s[0].toLowerCase() + s.slice(1) : s;
 const dayMonth = iso => new Date(iso + 'T00:00:00').toLocaleDateString('ru', {day: 'numeric', month: 'long'});
 const KINDNAME = {fish: 'рыба', beef: 'говядина', pork: 'свинина', poultry: 'птица', lamb: 'баранина'};
 const short = s => s.replace(/ с .*/, '');
@@ -206,9 +229,9 @@ const weekOk = (p, w) => Object.entries(D.targets[p]).every(([k, r]) => inRange(
 const weeksOk = D.weeks[PEOPLE[0][0]].filter((_, i) => PEOPLE.every(([p]) => weekOk(p, D.weeks[p][i]))).length;
 const fiberOk = D.days.filter(d => PEOPLE.every(([p]) => d.totals[p].fiber >= d.totals[p].fiberNorm)).length;
 document.getElementById('kpis').innerHTML = [
-  [eur(D.budget.used), `по расходу на двоих, бюджет €${D.budget.limit}`],
-  [hours(minutes), `рук за всё время, предел ${D.time.limitHours} ч`],
-  [`${weeksOk} из ${D.weeks[PEOPLE[0][0]].length}`, 'недель в цели по КБЖУ у обоих'],
+  [money(D.budget.used), `по расходу на двоих, бюджет ${money(D.budget.limit)}`],
+  [duration(minutes), `активной работы за месяц, предел ${D.time.limitHours} ч`],
+  [`${weeksOk} из ${D.weeks[PEOPLE[0][0]].length}`, 'недель, когда КБЖУ в пределах цели у обоих'],
   [`${fiberOk} из ${D.days.length}`, 'дней с клетчаткой не ниже нормы у обоих'],
 ].map(([b, s]) => `<div class="kpi"><b>${b}</b><span>${s}</span></div>`).join('');
 
@@ -217,32 +240,38 @@ cal.innerHTML = WD.map(w => `<div class="wd">${w}</div>`).join('') +
   D.days.map((d, i) => {
     const k = d.dinner.kind;
     const col = i === 0 ? ` style="grid-column-start:${WD.indexOf(d.weekday) + 1}"` : '';
-    return `<button class="cell ${k}" data-i="${i}" aria-pressed="false"${col}><span class="n">${d.day} <span class="tag">${d.weekday} · ${KINDNAME[k]}</span></span><span class="dn">${esc(d.dinner.name)}</span><span class="l">Обед: ${esc(short(d.lunch.name))}</span><span class="b">Завтрак: ${esc(short(d.breakfast.name))}</span></button>`;
+    return `<button class="cell ${k}" data-i="${i}" aria-pressed="false" aria-label="${dayMonth(d.date)}, ${d.weekday}: ${esc(d.dinner.name)}"${col}><span class="n">${d.day} <span class="tag">${d.weekday} · ${KINDNAME[k]}</span></span><span class="dn">${esc(d.dinner.name)}</span><span class="l">Обед: ${esc(short(d.lunch.name))}</span><span class="b">Завтрак: ${esc(short(d.breakfast.name))}</span></button>`;
   }).join('');
 const kinds = new Set(D.days.map(d => d.dinner.kind));
 document.getElementById('kinds').innerHTML = Object.keys(KINDNAME).filter(k => kinds.has(k)).map(k => `<span><i class="${k}"></i>${KINDNAME[k]}</span>`).join('');
 
-const rows = items => items.map(it => `<tr><td>${esc(it.food)}</td><td>${it.grams} г</td></tr>`).join('');
+const rows = items => items.map(it => `<tr><td>${esc(it.food)}</td><td>${num(it.grams)} г</td></tr>`).join('');
 const pillRows = pills => pills.map(it => `<tr><td>${esc(it.name)}</td><td>${esc(it.dose)}</td></tr>`).join('');
-function person(d, p, name) {
-  const t = d.totals[p];
-  const meals = [['Завтрак', d.breakfast], ['Обед', d.lunch], ['Ужин', d.dinner]];
-  const body = meals.map(([h, m]) => `<div class="meal"><h4>${h}: ${esc(m.name)}</h4><table>${rows(m.portions[p])}${h === 'Завтрак' ? pillRows(d.pills[p]) : ''}</table></div>`).join('') +
-    d.snacks[p].map(s => s.items.length ? `<div class="meal"><h4>${esc(s.slot)}</h4><table>${rows(s.items)}</table></div>` : '').join('');
-  return `<div data-p="${p}"><h3>${esc(name)}</h3>${body}<p class="tot">За день: ${t.kcal} ккал, белок ${t.protein} г, клетчатка ${t.fiber} г при норме ${t.fiberNorm} г</p></div>`;
+const byPerson = body => `<div class="two">${PEOPLE.map(([p, n]) => `<div data-p="${p}"><div class="who">${esc(n)}</div>${body(p)}</div>`).join('')}</div>`;
+const list = (tag, items) => `<${tag}>${items.map(s => `<li>${esc(s)}</li>`).join('')}</${tag}>`;
+const fold = (title, body, open) => `<details class="fold"${open ? ' open' : ''}><summary>${title}</summary>${body}</details>`;
+const snacks = (d, p) => d.snacks[p].filter(s => s.items.length).map(s => `<div class="slot">${esc(s.slot)}</div><table>${rows(s.items)}</table>`).join('');
+function dayTotal(t) {
+  return `<p class="tot">За день: ${num(t.kcal)} ккал и белок ${num(t.protein)} г (цель — в среднем за неделю), клетчатка ${num(t.fiber)} г при норме ${num(t.fiberNorm)} г</p>`;
+}
+function meal(title, m, extraRows, how) {
+  return `<div class="meal"><h4>${title}: ${esc(m.name)}</h4>${byPerson(p => `<table>${rows(m.portions[p])}${extraRows(p)}</table>`)}${how}</div>`;
 }
 const dayEl = document.getElementById('day');
-const list = (tag, items) => `<${tag}>${items.map(s => `<li>${esc(s)}</li>`).join('')}</${tag}>`;
 let cur = 0;
 function show(i) {
   cur = i;
   const d = D.days[i];
   for (const c of cal.querySelectorAll('.cell')) c.setAttribute('aria-pressed', c.dataset.i == i);
-  const fold = (title, body) => `<details class="fold"${phone.matches ? '' : ' open'}><summary>${title}</summary>${body}</details>`;
-  const how = [['Обед', d.lunch], ['Ужин', d.dinner]].map(([h, m]) => fold(`${h}: как довести`, list('ol', m.steps))).join('');
-  const eve = d.evening.length ? fold('Вечером', list('ul', d.evening)) : '';
+  const none = () => '';
   const step = (dir, label, off) => `<button class="step" data-step="${dir}" aria-label="${label}"${off ? ' disabled' : ''}>${dir < 0 ? '‹' : '›'}</button>`;
-  dayEl.innerHTML = `<div class="dayhead">${step(-1, 'Предыдущий день', i === 0)}<h3>${dayMonth(d.date)}, ${d.weekday} · ${KINDNAME[d.dinner.kind]}</h3>${step(1, 'Следующий день', i === D.days.length - 1)}</div><div class="pswitch">${switchHtml()}</div><div class="two">${PEOPLE.map(([p, n]) => person(d, p, n)).join('')}</div><div class="two">${how}</div>${eve}`;
+  dayEl.innerHTML = `<div class="dayhead">${step(-1, 'Предыдущий день', i === 0)}<h3>${dayMonth(d.date)}, ${d.weekday} · ${KINDNAME[d.dinner.kind]}</h3>${step(1, 'Следующий день', i === D.days.length - 1)}</div>` +
+    `<p class="note">Ужин: ${esc(d.dinner.name)}</p><div class="pswitch" role="group" aria-label="Кого показать">${switchHtml()}</div>` +
+    meal('Завтрак', d.breakfast, p => pillRows(d.pills[p]), '') +
+    meal('Обед', d.lunch, none, fold('Как разогреть', list('ol', d.lunch.steps), !phone.matches)) +
+    meal('Ужин', d.dinner, none, fold('Как довести', list('ol', d.dinner.steps), true)) +
+    `<div class="meal"><h4>Перекусы</h4>${byPerson(p => snacks(d, p) + dayTotal(d.totals[p]))}</div>` +
+    (d.evening.length ? fold('Дела на вечер', list('ul', d.evening), !phone.matches) : '');
   applyWho();
 }
 cal.addEventListener('click', e => { const c = e.target.closest('.cell'); if (c) show(+c.dataset.i); });
@@ -254,52 +283,59 @@ dayEl.addEventListener('click', e => {
 });
 show(Math.max(0, D.days.findIndex(d => d.date === new Date().toLocaleDateString('sv'))));
 
-const ok = (v, r) => `<span class="${inRange(v, r) ? 'ok' : 'bad'}">${v}</span>`;
+const ok = (v, r) => `<span class="${inRange(v, r) ? 'ok' : 'bad'}">${num(v)}</span>`;
 const METRICS = [['ккал', 'kcal'], ['белок, г', 'protein'], ['жиры, %', 'fatPct'], ['насыщ. жиры, %', 'satFatPct'], ['углеводы, %', 'carbsPct'], ['соль, г', 'saltG'], ['клетчатка, г', 'fiberG']];
 document.getElementById('macro').innerHTML = PEOPLE.map(([p, n]) => {
   const t = D.targets[p], ws = D.weeks[p];
-  const cell = (k, v) => t[k] ? ok(v, t[k]) : v;
+  const cell = (k, v) => t[k] ? ok(v, t[k]) : num(v);
   return `<div data-p="${p}"><h3>${esc(n)}</h3><table class="t"><thead><tr><th>Неделя</th>${ws.map((_, i) => `<th>${i + 1}</th>`).join('')}</tr></thead><tbody>${
     METRICS.map(([label, k]) => `<tr><td>${label}</td>${ws.map(w => `<td>${cell(k, w[k])}</td>`).join('')}</tr>`).join('')
   }</tbody></table></div>`;
 }).join('');
 
 document.getElementById('fiber').innerHTML = PEOPLE.map(([p, n]) => {
+  const norms = D.days.map(d => d.totals[p].fiberNorm);
   const v = D.days.map(d => 100 * d.totals[p].fiber / d.totals[p].fiberNorm);
   const top = Math.max(...v) * 1.05;
-  const minv = Math.min(...v);
   const low = v.filter(x => x < 100).length;
-  return `<div data-p="${p}"><h3>${esc(n)}: минимум ${Math.round(minv)} % нормы${low ? `, ниже нормы ${low} дн.` : ''}</h3><div class="bars">${v.map((x, i) => `<i${x < 100 ? ' class="lo"' : ''} style="height:${(100 * x / top).toFixed(1)}%" title="${dayMonth(D.days[i].date)}: ${Math.round(x)} %"></i>`).join('')}<div class="norm" style="bottom:${(100 * 100 / top).toFixed(1)}%"><span>норма</span></div></div><p class="note">${dayMonth(D.days[0].date)} — ${dayMonth(D.days[D.days.length - 1].date)}</p></div>`;
+  const head = `${esc(n)}: норма ${Math.round(Math.min(...norms))}–${Math.round(Math.max(...norms))} г, минимум ${Math.round(Math.min(...v))} %`;
+  return `<div data-p="${p}"><h3>${head}${low ? `, ниже нормы ${low} ${plural(low, ['день', 'дня', 'дней'])}` : ''}</h3><div class="bars">${v.map((x, i) => `<i${x < 100 ? ' class="lo"' : ''} style="height:${(100 * x / top).toFixed(1)}%" title="${dayMonth(D.days[i].date)}: ${Math.round(x)} %"></i>`).join('')}<div class="norm" style="bottom:${(100 * 100 / top).toFixed(1)}%"><span>норма</span></div></div><p class="note">${dayMonth(D.days[0].date)} — ${dayMonth(D.days[D.days.length - 1].date)}</p></div>`;
 }).join('');
 
 document.getElementById('micro').innerHTML = PEOPLE.map(([p, n]) => {
   const top = 300;
   return `<div data-p="${p}"><h3>${esc(n)}</h3>${D.micros[p].map(r => {
     const f = Math.max(0, Math.min(r.fromFood, top)), a = Math.min(r.withPills, top);
-    return `<div class="mrow"><span>${esc(r.name)}</span><span class="track"><i class="a" style="width:${(100 * a / top).toFixed(1)}%"></i><i class="f" style="width:${(100 * f / top).toFixed(1)}%"></i><span class="line" style="left:${(100 * 100 / top).toFixed(1)}%"></span></span><span class="${r.withPills < 100 ? 'bad' : ''}">${r.withPills > 300 ? '&gt; 300' : r.withPills} %${r.fromFood < 100 ? ` <span class="pill">еда ${Math.max(0, r.fromFood)} %</span>` : ''}</span></div>`;
+    return `<div class="mrow"><span>${esc(r.name)}</span><span class="track"><i class="a" style="width:${(100 * a / top).toFixed(1)}%"></i><i class="f" style="width:${(100 * f / top).toFixed(1)}%"></i><span class="line" style="left:${(100 * 100 / top).toFixed(1)}%"></span></span><span class="${r.withPills < 100 ? 'bad' : ''}">${r.withPills > 300 ? '&gt; 300' : num(r.withPills)} %${r.fromFood < 100 ? ` <span class="pill">из еды ${Math.max(0, r.fromFood)} %</span>` : ''}</span></div>`;
   }).join('')}</div>`;
 }).join('');
 
 const table = (lines, withRef) => `<div class="scroll"><table class="t stack"><thead><tr><th>Товар</th><th>Упаковка</th><th>Шт.</th><th>Сумма</th>${withRef ? '<th>Код AH</th>' : ''}</tr></thead><tbody>${
-  lines.map(l => `<tr><td>${esc(l.product)}</td><td>${esc(l.size)}</td><td>${l.packs}</td><td>${eur(l.cost)}</td>${withRef ? `<td>${esc(l.ref)}</td>` : ''}</tr>`).join('')}</tbody></table></div>`;
-document.getElementById('timeq').textContent = hours(minutes);
+  lines.map(l => `<tr><td>${esc(l.product)}</td><td>${esc(l.size)}</td><td>${l.packs}</td><td>${price(l.cost)}</td>${withRef ? `<td>${esc(l.ref)}</td>` : ''}</tr>`).join('')}</tbody></table></div>`;
+document.getElementById('timeq').textContent = duration(minutes);
 const boxList = bs => bs.map(b => `${b.count} × ${b.name}`).join(', ');
-document.getElementById('boxes').textContent = PEOPLE.map(([p, n]) => `${n}: ${boxList(D.containers[p])}`).join('; ');
+document.getElementById('boxes').textContent = PEOPLE.map(([p, n]) => `${n} — ${boxList(D.containers[p])}`).join('; ');
+const svetaLowFiber = D.days.filter(d => d.totals.sveta.fiber < d.totals.sveta.fiberNorm).length;
+const svetaGaps = D.micros.sveta.filter(r => r.fromFood < 100).map(r => `${lower(r.name)} ${Math.max(0, r.fromFood)} %`);
+const svetaFiber = svetaLowFiber ? `дней с клетчаткой ниже нормы — ${svetaLowFiber}, они жёлтые` : 'дней с клетчаткой ниже нормы нет (они были бы жёлтыми)';
+document.getElementById('gaps').textContent = svetaGaps.length
+  ? `${svetaFiber}; из еды ниже нормы: ${and(svetaGaps)} — у них на графике метка «из еды N %», а число справа — уже с таблетками`
+  : svetaFiber;
 document.getElementById('sides').textContent = D.sides.map(s => `${s.side.toLowerCase()} — ${s.meals}`).join(', ');
 document.getElementById('pre').innerHTML = D.beforeStart.map(t => `<li>${esc(t)}</li>`).join('');
 document.getElementById('ord').innerHTML =
-  D.orders.month.map((o, i) => `<details${i ? '' : ' open'}><summary>${esc(o.shop)}, ${esc(o.when)} — ${eur(sum(o.lines))}</summary>${table(o.lines, false)}</details>`).join('') +
-  D.orders.weekly.map((o, i) => `<details><summary>${esc(o.shop)}, закупка ${i + 1}, доставка ${esc(o.when)} — ${eur(sum(o.lines))}, ${o.lines.length} позиций</summary>${table(o.lines, true)}</details>`).join('') +
-  `<p class="note">Всего к оплате — ${eur(D.budget.pay)}; по расходу — ${eur(D.budget.used)}, разница остаётся запасом.</p>`;
+  D.orders.month.map((o, i) => `<details${i ? '' : ' open'}><summary>${esc(o.shop)}, ${esc(o.when)} — ${price(sum(o.lines))}</summary>${table(o.lines, false)}</details>`).join('') +
+  D.orders.weekly.map((o, i) => `<details><summary>${esc(o.shop)}, закупка ${i + 1}, доставка ${esc(o.when)} — ${price(sum(o.lines))}, ${o.lines.length} ${plural(o.lines.length, ['позиция', 'позиции', 'позиций'])}</summary>${table(o.lines, true)}</details>`).join('') +
+  `<p class="note">Всего к оплате — ${money(D.budget.pay)}; по расходу — ${money(D.budget.used)}, разница остаётся запасом.</p>`;
 
 const bars = (el, items, fmt) => {
   const top = Math.max(...items.map(x => x[1]));
   document.getElementById(el).innerHTML = items.map(([n, v]) => `<div><span>${esc(n)}</span><i style="width:${(100 * v / top).toFixed(1)}%"></i><span>${fmt(v)}</span></div>`).join('');
 };
-document.getElementById('costh').textContent = `${eur(D.budget.used)} по расходу`;
-bars('cost', [...D.budget.byShop.map(s => [s.shop, s.euro]).sort((x, y) => y[1] - x[1]), ['Остаток бюджета', D.budget.limit - D.budget.used]], eur);
-document.getElementById('timeh').textContent = `${hours(minutes)} рук за всё время`;
-bars('time', D.time.tasks.map(t => [t.task, t.minutes]), v => `${v} мин`);
+document.getElementById('costh').textContent = `${money(D.budget.used)} по расходу`;
+bars('cost', [...D.budget.byShop.map(s => [s.shop, s.euro]).sort((x, y) => y[1] - x[1]), ['Остаток бюджета', D.budget.limit - D.budget.used]], money);
+document.getElementById('timeh').textContent = `Активно ${duration(minutes)} из ${D.time.limitHours} ч`;
+bars('time', D.time.tasks.map(t => [t.task, t.minutes]), duration);
 applyWho();
 
 document.getElementById('ask').open = !phone.matches;
