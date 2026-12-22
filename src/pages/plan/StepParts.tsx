@@ -1,4 +1,5 @@
 import { Flame, Hourglass, MapPin, Play, Timer as TimerIcon } from 'lucide-preact';
+import { RestartTimerButton } from '../../components/Steps.tsx';
 import { formatAmount, formatCountdown, formatDuration } from '../../lib/format.ts';
 import { remainingMs, startTimer, useNow, useTimers } from '../../lib/timers.ts';
 import { ZONE_LABELS } from '../../lib/zones.ts';
@@ -55,6 +56,7 @@ export function StepBadges(props: {
       <span class="step-dur num">
         {step.passive ? <Hourglass aria-hidden="true" /> : null}
         {formatDuration(step.duration)}
+        {step.passive && ' · руки свободны'}
       </span>
       {step.zones && (
         <span class="badge">
@@ -69,7 +71,7 @@ export function StepBadges(props: {
         </span>
       )}
       {dishes.length > 0 && (
-        <span class="dish-tags" title={dishes.map((d) => d.name).join(', ')}>
+        <span class="dish-tags">
           <span class="dish-dots">
             {dishes.map((d) => (
               <span key={d.id} class={`dot tone-${tones.get(d.id)}`} />
@@ -83,7 +85,7 @@ export function StepBadges(props: {
   );
 }
 
-/** Кнопка таймера шага: показывает живой обратный отсчёт, если таймер уже идёт. */
+/** Кнопка таймера шага. Идущий показывает живой обратный отсчёт и не сбрасывается нажатием — перезапуск отдельной кнопкой. */
 export function StepTimerButton({ plan, step, size = 'md' }: { plan: CookPlan; step: PlanStep; size?: 'md' | 'lg' }) {
   const timers = useTimers();
   const timer = step.timer ? timers.find((t) => t.source.path === planPath(plan) && t.source.stepId === step.id) : undefined;
@@ -96,11 +98,14 @@ export function StepTimerButton({ plan, step, size = 'md' }: { plan: CookPlan; s
   if (timer) {
     const fired = timer.firedAt !== null;
     return (
-      <button type="button" class={`timer-btn-step is-running${fired ? ' is-fired' : ''} size-${size}`} onClick={start} title="Перезапустить">
-        <TimerIcon aria-hidden="true" />
-        <span class="num">{fired ? 'Время вышло' : formatCountdown(remainingMs(timer, now))}</span>
-        <span class="timer-btn-label">{label}</span>
-      </button>
+      <>
+        <div class={`timer-btn-step is-running${fired ? ' is-fired' : ''} size-${size}`}>
+          <TimerIcon aria-hidden="true" />
+          <span class="num">{fired ? 'Время вышло' : formatCountdown(remainingMs(timer, now))}</span>
+          <span class="timer-btn-label">{label}</span>
+        </div>
+        <RestartTimerButton onClick={start} />
+      </>
     );
   }
   return (

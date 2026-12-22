@@ -33,6 +33,7 @@ import {
 import type { Diet, Difficulty, RecipeCategory, ReheatMethod } from '../types/recipe.gen.ts';
 import type { EquipmentKind, MealSlot, PlanIngredient, ShopSection, StorageKind } from '../types/cook-plan.gen.ts';
 import type { Attempt, BakeKind } from '../types/bake.gen.ts';
+import { typograph } from './format.ts';
 
 export interface CategoryMeta {
   label: string;
@@ -47,10 +48,10 @@ export const CATEGORIES: Record<RecipeCategory, CategoryMeta> = {
   breakfast: { label: 'Завтрак', plural: 'Завтраки', icon: EggFried, tone: 'butter' },
   soup: { label: 'Суп', plural: 'Супы', icon: Soup, tone: 'saffron' },
   salad: { label: 'Салат', plural: 'Салаты', icon: Salad, tone: 'herb' },
-  main: { label: 'Основное', plural: 'Основные', icon: Drumstick, tone: 'tomato' },
+  main: { label: 'Основное', plural: 'Основные блюда', icon: Drumstick, tone: 'tomato' },
   side: { label: 'Гарнир', plural: 'Гарниры', icon: Wheat, tone: 'olive' },
   pasta: { label: 'Паста', plural: 'Паста', icon: Utensils, tone: 'wheat' },
-  baking: { label: 'Выпечка', plural: 'Выпечка', icon: Croissant, tone: 'crust' },
+  baking: { label: 'Сладкая выпечка', plural: 'Сладкая выпечка', icon: Croissant, tone: 'crust' },
   dessert: { label: 'Десерт', plural: 'Десерты', icon: CakeSlice, tone: 'plum' },
   snack: { label: 'Закуска', plural: 'Закуски', icon: Cookie, tone: 'crust' },
   sauce: { label: 'Соус', plural: 'Соусы', icon: CookingPot, tone: 'tomato' },
@@ -87,16 +88,16 @@ export const STORAGE: Record<StorageKind, { label: string; icon: LucideIcon }> =
   fridge: { label: 'Холодильник', icon: Refrigerator },
   freezer: { label: 'Морозилка', icon: Snowflake },
   pantry: { label: 'Шкаф', icon: Archive },
-  serve: { label: 'Подать', icon: Utensils },
+  serve: { label: 'Сразу к столу', icon: Utensils },
 };
 
 export const MEALS: Record<MealSlot, string> = {
   breakfast: 'Завтрак',
-  morning: 'Перекус',
+  morning: 'Перекус утром',
   lunch: 'Обед',
-  afternoon: 'Перекус',
+  afternoon: 'Перекус днём',
   dinner: 'Ужин',
-  evening: 'Перекус',
+  evening: 'Перекус вечером',
 };
 
 export const SHOP_SECTIONS: Record<ShopSection, string> = {
@@ -106,7 +107,7 @@ export const SHOP_SECTIONS: Record<ShopSection, string> = {
   dairy: 'Молочное и яйца',
   bakery: 'Хлеб',
   grocery: 'Бакалея и консервы',
-  frozen: 'Заморозка',
+  frozen: 'Замороженные продукты',
   spices: 'Специи',
   other: 'Прочее',
 };
@@ -120,12 +121,12 @@ export const PURCHASE_ORDER: PlanIngredient['purchase'][] = [1, 2];
 export const PURCHASES: Record<PlanIngredient['purchase'], { label: string; hint: string; done: string }> = {
   1: {
     label: '1-я закупка',
-    hint: 'К дню готовки: всё для блюд в заморозку. Количества — уже под объёмы этой техкарты. Отмечайте, что купили и выставили на стол.',
+    hint: typograph('К дню готовки: всё для блюд в заморозку. Количества — уже под объёмы этой техкарты. Отмечайте, что купили и выставили на стол.'),
     done: 'Всё собрано — можно начинать.',
   },
   2: {
     label: '2-я закупка',
-    hint: 'Когда начинаем есть партию: завтраки, перекусы и свежее к подаче — на все дни рациона.',
+    hint: typograph('Перед первым днём рациона: завтраки, перекусы и свежее к подаче — на все дни.'),
     done: 'Всё собрано.',
   },
 };
@@ -156,8 +157,9 @@ export const BAKE_KINDS: Record<BakeKind, CategoryMeta> = {
 
 export const BAKE_KIND_ORDER: BakeKind[] = ['pan', 'hearth', 'pizza', 'sweet', 'starter'];
 
-export const ATTEMPT_OUTCOMES: Record<Attempt['outcome'], { label: string; badge: string; icon: LucideIcon }> = {
-  ok: { label: 'Получилось', badge: 'badge-done', icon: CircleCheck },
-  issues: { label: 'Есть замечания', badge: 'badge-warn', icon: NotebookPen },
-  failed: { label: 'Не получилось', badge: 'badge-accent', icon: CircleX },
+/** lastLabel — на карточке каталога: это исход последней пробы, а не оценка рецептуры. */
+export const ATTEMPT_OUTCOMES: Record<Attempt['outcome'], { label: string; lastLabel: string; badge: string; icon: LucideIcon }> = {
+  ok: { label: 'Получилось', lastLabel: 'В прошлый раз получилось', badge: 'badge-done', icon: CircleCheck },
+  issues: { label: 'Есть замечания', lastLabel: 'В прошлый раз — замечания', badge: 'badge-warn', icon: NotebookPen },
+  failed: { label: 'Не получилось', lastLabel: 'В прошлый раз не вышло', badge: 'badge-accent', icon: CircleX },
 };

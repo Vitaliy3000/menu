@@ -31,7 +31,7 @@ export function MacroBar({ n }: { n: Macros }) {
               {p.label}
             </dt>
             <dd class="num">
-              {formatNumber(p.grams)}&nbsp;г <span class="faint">· {Math.round((p.kcal / total) * 100)}%</span>
+              {formatNumber(p.grams)}&nbsp;г <span class="faint">· {Math.round((p.kcal / total) * 100)}&nbsp;%</span>
             </dd>
           </div>
         ))}

@@ -325,6 +325,11 @@ li:last-child > .ingredient {
 /* Шаги                                                                */
 /* ------------------------------------------------------------------ */
 
+.steps-hint {
+  margin: -8px 0 14px;
+  font-size: 0.85rem;
+}
+
 .method-head {
   display: flex;
   flex-wrap: wrap;

@@ -5,13 +5,14 @@ import { SearchField } from '../components/SearchField.tsx';
 import { Sheet } from '../components/Sheet.tsx';
 import { StatBadge } from '../components/StatBadge.tsx';
 import { plans, recipes } from '../data/index.ts';
-import { countLabel, formatDuration } from '../lib/format.ts';
+import { countLabel, formatDuration, formatNumber, PORTION_FORMS, typograph } from '../lib/format.ts';
 import { CATEGORIES, CATEGORY_ORDER, DIETS } from '../lib/labels.ts';
-import { doneStepCount, isInProgress } from '../lib/plan.ts';
+import { activeRole, doneStepCount, isInProgress, mySteps } from '../lib/plan.ts';
 import { peekProgress } from '../lib/progress.ts';
 import {
   applyFilters,
   extraFilterCount,
+  FLAG_TAGS,
   FLAGS,
   filtersToQuery,
   isSeasonal,
@@ -50,17 +51,21 @@ export function RecipesPage() {
 
   const presentCategories = CATEGORY_ORDER.filter((c) => recipes.some((r) => r.category === c));
   const extras = extraFilterCount(filters);
-  const anyFilter = extras > 0 || filters.q.trim() !== '' || filters.cat !== null;
+  const narrowed = extras > 0 || filters.cat !== null;
+  const anyFilter = narrowed || filters.q.trim() !== '';
 
   return (
     <div class="container page">
       <header class="page-head">
         <h1 class="display h1">
-          Рецепты<span class="count num">{recipes.length}</span>
+          Рецепты<span class="count num">{formatNumber(recipes.length)}</span>
         </h1>
         <p class="lead">
-          Домашняя кухня на каждый день и на неделю вперёд — с КБЖУ, сезонностью и тем, как хранить, замораживать и
-          разогревать.
+          {typograph(
+            'Наше семейное меню. Здесь — рецепты на каждый день и на неделю вперёд: с КБЖУ, сезонностью и тем, как хранить, ' +
+              'замораживать и разогревать. В «Выпечке» — хлеб и пицца по формулам, в «Техкартах» — планы дней готовки, ' +
+              'в «Продуктах» — что как переносит заморозку и микроволновку.',
+          )}
         </p>
       </header>
 
@@ -145,7 +150,7 @@ export function RecipesPage() {
               <p>
                 Ничего не нашлось{filters.q.trim() ? ` по запросу «${filters.q.trim()}»` : ''}.
                 <br />
-                Попробуйте убрать часть фильтров.
+                {narrowed ? 'Попробуйте убрать часть фильтров.' : 'Попробуйте другое слово.'}
               </p>
               <button class="btn btn-dark" type="button" onClick={reset}>
                 Показать все рецепты
@@ -161,7 +166,7 @@ export function RecipesPage() {
           onClose={() => setSheetOpen(false)}
           footer={
             <button class="btn btn-dark btn-lg btn-block" type="button" onClick={() => setSheetOpen(false)}>
-              Показать {countLabel(results.length, RECIPE_FORMS)}
+              {results.length > 0 ? `Показать ${countLabel(results.length, RECIPE_FORMS)}` : 'Ничего не найдено'}
             </button>
           }
         >
@@ -177,7 +182,7 @@ function FilterPanel(props: { filters: RecipeFilters; update: (p: Partial<Recipe
   const diets = (Object.keys(DIETS) as Diet[]).filter((d) => recipes.some((r) => r.diet?.includes(d)));
   const tags = useMemo(() => {
     const counts = new Map<string, number>();
-    for (const r of recipes) for (const t of r.tags) counts.set(t, (counts.get(t) ?? 0) + 1);
+    for (const r of recipes) for (const t of r.tags) if (!FLAG_TAGS.has(t)) counts.set(t, (counts.get(t) ?? 0) + 1);
     return [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'ru'));
   }, []);
 
@@ -186,7 +191,7 @@ function FilterPanel(props: { filters: RecipeFilters; update: (p: Partial<Recipe
   return (
     <div class="filter-panel">
       <fieldset class="filter-group">
-        <legend class="eyebrow">Подборки</legend>
+        <legend class="eyebrow">Быстрый выбор</legend>
         <div class="chip-wrap">
           {FLAGS.map((f) => (
             <button
@@ -259,9 +264,10 @@ function FilterPanel(props: { filters: RecipeFilters; update: (p: Partial<Recipe
 
 function RemovablePill({ children, onRemove }: { children: preact.ComponentChildren; onRemove: () => void }) {
   return (
-    <button class="chip active-pill" type="button" onClick={onRemove} aria-label="Убрать фильтр">
+    <button class="chip active-pill" type="button" onClick={onRemove}>
       {children}
-      <X />
+      <X aria-hidden="true" />
+      <span class="visually-hidden"> — убрать</span>
     </button>
   );
 }
@@ -274,7 +280,7 @@ export function RecipeCard({ recipe: r, month }: { recipe: Recipe; month: number
       <div class="recipe-card-body">
         <span class="recipe-card-eyebrow">
           {category.label}
-          {r.cuisine && ` · ${r.cuisine}`}
+          {r.cuisine && ` · ${r.cuisine} кухня`}
         </span>
         <h2 class="display recipe-card-title">{r.title}</h2>
         <p class="recipe-card-desc">{r.description}</p>
@@ -285,7 +291,7 @@ export function RecipeCard({ recipe: r, month }: { recipe: Recipe; month: number
           </span>
           <span>
             <Users aria-hidden="true" />
-            {r.servings.count}
+            {countLabel(r.servings.count, PORTION_FORMS)}
           </span>
           <span>
             <Flame aria-hidden="true" />
@@ -311,15 +317,22 @@ export function RecipeCard({ recipe: r, month }: { recipe: Recipe; month: number
 function ActivePlanBanner() {
   const plan = plans.find((p) => isInProgress(p, peekProgress(p.id)));
   if (!plan) return null;
-  const done = doneStepCount(plan, peekProgress(plan.id));
+  const progress = peekProgress(plan.id);
+  const done = doneStepCount(plan, progress);
+  const total = mySteps(plan, progress).length;
+  const role = activeRole(plan, progress);
+  const step = Math.min(done + 1, total);
   return (
     <Link to={`/plans/${plan.id}/?tab=steps`} class="next-plan">
-      <StatBadge top="шаг" value={String(Math.min(done + 1, plan.steps.length))} bottom={`из ${plan.steps.length}`} />
+      <StatBadge top="шаг" value={String(step)} bottom={`из ${total}`} />
       <span class="next-plan-body">
         <span class="eyebrow">Готовка в процессе</span>
         <span class="display next-plan-title">{plan.title}</span>
         <span class="next-plan-meta">
-          выполнено {done} из {plan.steps.length} · всего {formatDuration(plan.duration.total)}
+          <span class="visually-hidden">
+            Шаг {step} из {total}.{' '}
+          </span>
+          {role && `${role.name} · `}вся готовка {formatDuration(plan.duration.total)}
         </span>
       </span>
       <ArrowRight class="next-plan-arrow" aria-hidden="true" />

@@ -7,11 +7,11 @@ import {
   Flame,
   Leaf,
   Lightbulb,
+  Microwave,
   Minus,
   Plus,
   Refrigerator,
   Snowflake,
-  Sun,
   Users,
 } from 'lucide-preact';
 import { useState } from 'preact/hooks';
@@ -22,14 +22,25 @@ import { SectionNav } from '../components/SectionNav.tsx';
 import { ResetMarksButton, Steps } from '../components/Steps.tsx';
 import { VariantTabs } from '../components/VariantTabs.tsx';
 import { WakeLockToggle } from '../components/WakeLockToggle.tsx';
-import { countLabel, formatAmount, formatDuration, formatNumber, formatPrice, MONTHS_IN, roundAmount } from '../lib/format.ts';
+import {
+  countLabel,
+  DAY_FORMS,
+  DAY_FORMS_GEN,
+  formatAmount,
+  formatDuration,
+  formatNumber,
+  formatPrice,
+  MONTH_FORMS_GEN,
+  MONTHS_IN,
+  PORTION_FORMS,
+  roundAmount,
+  STEP_FORMS,
+} from '../lib/format.ts';
 import { CATEGORIES, DIETS, DIFFICULTY, REHEAT } from '../lib/labels.ts';
 import { isSeasonal } from '../lib/recipeFilters.ts';
 import { Link, useLocation } from '../lib/router.tsx';
 import { useSavedSteps } from '../lib/savedSteps.ts';
 import type { Ingredient, Recipe, RecipeBatch } from '../types/recipe.gen.ts';
-
-const PORTIONS = ['порция', 'порции', 'порций'] as const;
 
 /** Часть рецепта, которая у партии под кухню своя. */
 type RecipeVariant = Pick<Recipe, 'servings' | 'time' | 'cost' | 'equipment' | 'ingredients' | 'steps'>;
@@ -93,8 +104,8 @@ export function RecipePage({ recipe: r }: { recipe: Recipe }) {
           label="Вариант рецепта"
           param="v"
           tabs={[
-            { id: 'recipe', label: 'Обычный' },
-            { id: 'batch', label: r.batch.title },
+            { id: 'recipe', label: `На ${countLabel(r.servings.count, PORTION_FORMS)}` },
+            { id: 'batch', label: `Партия · ${r.batch.title.toLowerCase()}` },
           ]}
           active={batch ? 'batch' : 'recipe'}
           note={batch?.note}
@@ -110,7 +121,7 @@ export function RecipePage({ recipe: r }: { recipe: Recipe }) {
           <dd class="display num">{formatDuration(v.time.total)}</dd>
           <dd class="fact-sub">
             активно {formatDuration(v.time.active)}
-            {v.time.note && <> · {v.time.note}</>}
+            {v.time.note && (v.time.note.startsWith('+') ? ` ${v.time.note}` : ` · ${v.time.note}`)}
           </dd>
         </div>
         <div class="fact">
@@ -127,22 +138,23 @@ export function RecipePage({ recipe: r }: { recipe: Recipe }) {
             Сложность
           </dt>
           <dd class="display">{DIFFICULTY[r.difficulty]}</dd>
-          <dd class="fact-sub">{countLabel(v.steps.reduce((n, g) => n + g.steps.length, 0), ['шаг', 'шага', 'шагов'])}</dd>
+          <dd class="fact-sub">{countLabel(v.steps.reduce((n, g) => n + g.steps.length, 0), STEP_FORMS)}</dd>
         </div>
         <div class="fact">
           <dt>
             <Flame aria-hidden="true" />
-            Порция
+            На порцию
           </dt>
           <dd class="display num">{r.nutrition.kcal} ккал</dd>
           <dd class="fact-sub num">
             Б {formatNumber(r.nutrition.protein)} · Ж {formatNumber(r.nutrition.fat)} · У {formatNumber(r.nutrition.carbs)}
           </dd>
           {v.cost && (
-            <dd class="fact-sub num" title={v.cost.note}>
+            <dd class="fact-sub num">
               ≈ {formatPrice(v.cost.amount, v.cost.currency)} в {v.cost.store}
             </dd>
           )}
+          {v.cost?.note && <dd class="fact-sub">{v.cost.note}</dd>}
         </div>
       </dl>
 
@@ -152,7 +164,7 @@ export function RecipePage({ recipe: r }: { recipe: Recipe }) {
           { id: 'ingredients', label: 'Ингредиенты' },
           { id: 'method', label: 'Приготовление' },
           ...(r.tips && r.tips.length > 0 ? [{ id: 'tips', label: 'Советы' }] : []),
-          { id: 'storage', label: 'Хранение' },
+          { id: 'storage', label: 'Питание и хранение' },
         ]}
       />
 
@@ -167,7 +179,7 @@ export function RecipePage({ recipe: r }: { recipe: Recipe }) {
                     <Minus />
                   </button>
                   <span class="num" aria-live="polite">
-                    {countLabel(servings, PORTIONS)}
+                    {countLabel(servings, PORTION_FORMS)}
                   </span>
                   <button type="button" onClick={() => setServings((s) => Math.min(99, s + 1))} aria-label="Больше порций">
                     <Plus />
@@ -179,7 +191,7 @@ export function RecipePage({ recipe: r }: { recipe: Recipe }) {
               <p class="scaled-note">
                 Количества пересчитаны ×{formatNumber(Math.round(factor * 100) / 100)} и округлены.{' '}
                 <button type="button" class="link-btn" onClick={() => setServings(r.servings.count)}>
-                  Вернуть {r.servings.count}
+                  Вернуть {countLabel(r.servings.count, PORTION_FORMS)}
                 </button>
               </p>
             )}
@@ -216,7 +228,7 @@ export function RecipePage({ recipe: r }: { recipe: Recipe }) {
       )}
 
       <section id="storage" class="section">
-        <h2 class="display h2 section-heading">Хранение и подача</h2>
+        <h2 class="display h2 section-heading">Питание и хранение</h2>
         <div class="info-grid">
           <div class="card card-pad info-card">
             <h3 class="info-title">
@@ -227,9 +239,9 @@ export function RecipePage({ recipe: r }: { recipe: Recipe }) {
               {r.nutrition.kcal} <span>ккал на порцию</span>
             </p>
             <MacroBar n={r.nutrition} />
-            {r.nutrition.fiber !== undefined && (
-              <p class="faint info-foot">Клетчатка — {formatNumber(r.nutrition.fiber)} г. Значения приблизительные.</p>
-            )}
+            <p class="faint info-foot">
+              {r.nutrition.fiber !== undefined && `Клетчатка — ${formatNumber(r.nutrition.fiber)}\u00a0г. `}Значения приблизительные.
+            </p>
           </div>
 
           <div class="card card-pad info-card">
@@ -241,7 +253,7 @@ export function RecipePage({ recipe: r }: { recipe: Recipe }) {
               {r.seasonality.months.length === 12
                 ? 'Круглый год'
                 : r.seasonality.months.includes(month)
-                  ? 'Сейчас самое время'
+                  ? 'Сейчас сезон'
                   : `Не сезон в ${MONTHS_IN[month - 1]}`}
             </p>
             <MonthStrip months={r.seasonality.months} />
@@ -264,7 +276,7 @@ export function RecipePage({ recipe: r }: { recipe: Recipe }) {
             {r.freezing.suitable ? (
               <>
                 <p class="info-big display">
-                  до {countLabel(r.freezing.months, ['месяца', 'месяцев', 'месяцев'])}
+                  до {countLabel(r.freezing.months, MONTH_FORMS_GEN)}
                 </p>
                 <dl class="info-dl">
                   <dt>Как заморозить</dt>
@@ -272,6 +284,7 @@ export function RecipePage({ recipe: r }: { recipe: Recipe }) {
                   <dt>Как разморозить</dt>
                   <dd>{r.freezing.thawing}</dd>
                 </dl>
+                <p class="faint info-foot">Оттаявшее съешьте за сутки и повторно не замораживайте. Размороженное в микроволновке разогрейте сразу.</p>
               </>
             ) : (
               <>
@@ -283,7 +296,7 @@ export function RecipePage({ recipe: r }: { recipe: Recipe }) {
 
           <div class="card card-pad info-card info-wide">
             <h3 class="info-title">
-              <Sun aria-hidden="true" />
+              <Microwave aria-hidden="true" />
               Разогрев
             </h3>
             {r.reheating.methods.length > 0 ? (
@@ -308,6 +321,9 @@ export function RecipePage({ recipe: r }: { recipe: Recipe }) {
               </ul>
             ) : null}
             {r.reheating.note && <p class={r.reheating.methods.length ? 'faint info-foot' : 'muted'}>{r.reheating.note}</p>}
+            {r.reheating.methods.length > 0 && (
+              <p class="faint info-foot">Остатки разогревайте один раз и до горячего в центре — 75 °C: пар идёт из середины, а не только с краёв.</p>
+            )}
           </div>
         </div>
       </section>
@@ -420,6 +436,7 @@ function Method({
           {v.equipment.join(' · ')}
         </p>
       )}
+      <p class="faint steps-hint">Нажмите на шаг, чтобы отметить его.</p>
       <Steps groups={v.steps} path={path} title={title} done={done} onToggle={onToggle} timerPrefix={timerPrefix} />
     </>
   );
@@ -427,33 +444,30 @@ function Method({
 
 function StorageSummary({ recipe: r }: { recipe: Recipe }) {
   const { fridgeDays, roomDays, container, note } = r.storage;
-  const DAYS = ['дня', 'дней', 'дней'] as const;
   return (
     <>
       <p class="info-big display">
-        {fridgeDays === 0
-          ? 'Лучше сразу'
-          : fridgeDays !== undefined
-            ? `до ${countLabel(fridgeDays, DAYS)}`
-            : roomDays !== undefined
-              ? `до ${countLabel(roomDays, DAYS)}`
-              : '—'}
+        {fridgeDays === 0 ? (
+          'Съесть сразу'
+        ) : fridgeDays !== undefined ? (
+          <>
+            до {countLabel(fridgeDays, DAY_FORMS_GEN)} <span>в холодильнике</span>
+          </>
+        ) : roomDays !== undefined ? (
+          <>
+            до {countLabel(roomDays, DAY_FORMS_GEN)} <span>при комнатной температуре</span>
+          </>
+        ) : (
+          '—'
+        )}
       </p>
       <dl class="info-dl">
-        {fridgeDays !== undefined && fridgeDays > 0 && (
-          <>
-            <dt>
-              <Refrigerator aria-hidden="true" /> Холодильник
-            </dt>
-            <dd>{countLabel(fridgeDays, ['день', 'дня', 'дней'])}</dd>
-          </>
-        )}
-        {roomDays !== undefined && roomDays > 0 && (
+        {fridgeDays !== undefined && roomDays !== undefined && roomDays > 0 && (
           <>
             <dt>
               <Archive aria-hidden="true" /> При комнатной температуре
             </dt>
-            <dd>{countLabel(roomDays, ['день', 'дня', 'дней'])}</dd>
+            <dd>{countLabel(roomDays, DAY_FORMS)}</dd>
           </>
         )}
         {container && (
@@ -464,6 +478,9 @@ function StorageSummary({ recipe: r }: { recipe: Recipe }) {
         )}
       </dl>
       {note && <p class="muted info-foot">{note}</p>}
+      {fridgeDays !== undefined && fridgeDays > 0 && (
+        <p class="faint info-foot">Уберите в холодильник не позже чем через 2 часа после готовки.</p>
+      )}
     </>
   );
 }

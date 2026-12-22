@@ -1,6 +1,7 @@
 import { Info } from 'lucide-preact';
 import { SectionNav } from '../components/SectionNav.tsx';
 import { kitchen } from '../data/index.ts';
+import { typograph } from '../lib/format.ts';
 import { AVOID_LEVELS, AVOID_ORDER, STORAGE_PLACES } from '../lib/kitchen.ts';
 import { DISH_TONES, EQUIPMENT_KINDS, EQUIPMENT_ORDER } from '../lib/labels.ts';
 import type { Person, ProductGuide } from '../types/kitchen.gen.ts';
@@ -12,7 +13,7 @@ export function KitchenPage() {
   const sections = [
     { id: 'people', label: 'Кто что не ест' },
     ...(k.planRules?.length ? [{ id: 'rules', label: 'Правила техкарт' }] : []),
-    ...(k.products ? [{ id: 'products', label: 'Продукты и бренды' }] : []),
+    ...(k.products ? [{ id: 'products', label: 'Продукты и марки' }] : []),
     { id: 'equipment', label: 'Оборудование' },
     { id: 'storage', label: 'Хранение' },
     ...(k.surplus?.length ? [{ id: 'surplus', label: 'Излишки' }] : []),
@@ -23,9 +24,10 @@ export function KitchenPage() {
       <header class="page-head">
         <h1 class="display h1">Кухня</h1>
         <p class="lead">
-          Справочник для составления техкарт: кто что не ест, по каким правилам составляем, какие продукты и
-          марки берём, чем готовим, куда убираем и что из запасов пора израсходовать. Техкарты на него не
-          ссылаются — он нужен, чтобы не повторять всё это в каждом промпте.
+          {typograph(
+            'Справочник для техкарт: кто что не ест, по каким правилам составляем, какие продукты и марки берём, ' +
+              'чем готовим, куда убираем и что из запасов пора израсходовать. Всё это учитывается при составлении каждой техкарты.',
+          )}
         </p>
         {k.draft && (
           <div class="callout callout-info kitchen-draft">
@@ -150,10 +152,10 @@ export function KitchenPage() {
 function ProductsSection({ guide }: { guide: ProductGuide }) {
   return (
     <section id="products" class="kitchen-section">
-      <h2 class="display h2 section-heading">Продукты и бренды</h2>
+      <h2 class="display h2 section-heading">Продукты и марки</h2>
       <div class="rules-grid">
         <article class="card card-pad rules-card">
-          <h3 class="info-title">Как выбираем</h3>
+          <h3 class="info-title">Правила</h3>
           <ul class="bullets">
             {guide.rules.map((rule) => (
               <li key={rule}>{rule}</li>
@@ -162,7 +164,7 @@ function ProductsSection({ guide }: { guide: ProductGuide }) {
         </article>
         {guide.choose.length > 0 && (
           <article class="card card-pad rules-card">
-            <h3 class="info-title">Выбираем</h3>
+            <h3 class="info-title">Берём</h3>
             <ul class="line-list">
               {guide.choose.map((c) => (
                 <li key={c.item}>
@@ -176,7 +178,7 @@ function ProductsSection({ guide }: { guide: ProductGuide }) {
         )}
         {guide.avoid.length > 0 && (
           <article class="card card-pad rules-card">
-            <h3 class="info-title">Избегаем</h3>
+            <h3 class="info-title">Не берём</h3>
             <ul class="line-list">
               {guide.avoid.map((a) => (
                 <li key={a.item}>

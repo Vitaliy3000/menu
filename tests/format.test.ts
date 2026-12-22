@@ -78,7 +78,7 @@ describe('roundAmount', () => {
 describe('время и даты', () => {
   it('formatDuration', () => {
     expect(formatDuration(40)).toBe(`40${NB}мин`);
-    expect(formatDuration(65)).toBe(`1${NB}ч${NB}05${NB}мин`);
+    expect(formatDuration(65)).toBe(`1${NB}ч${NB}5${NB}мин`);
     expect(formatDuration(120)).toBe(`2${NB}ч`);
   });
 

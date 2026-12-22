@@ -9,7 +9,7 @@ export function NotFoundPage() {
           <UtensilsCrossed />
         </span>
         <h1 class="display h2">Такой страницы нет</h1>
-        <p>Возможно, рецепт переименовали или техкарту удалили.</p>
+        <p>Возможно, её переименовали или удалили.</p>
         <div class="chip-wrap" style={{ justifyContent: 'center' }}>
           <Link to="/" class="btn btn-dark">
             К рецептам

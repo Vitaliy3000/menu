@@ -1,10 +1,11 @@
 import { ExternalLink, Search, SlidersHorizontal, X } from 'lucide-preact';
-import { useEffect, useState } from 'preact/hooks';
+import { useState } from 'preact/hooks';
+import { Loading, useLoaded } from '../components/Loading.tsx';
 import { SearchField } from '../components/SearchField.tsx';
 import { Sheet } from '../components/Sheet.tsx';
 import { loadFoods } from '../data/index.ts';
 import { AROMA_NOTES, CUISINES, ranked, TASTES, type Level } from '../lib/flavor.ts';
-import { countLabel } from '../lib/format.ts';
+import { countLabel, formatNumber, MONTH_FORMS_GEN, typograph } from '../lib/format.ts';
 import {
   bandCounts,
   bandOf,
@@ -28,9 +29,13 @@ import type { Food, FoodSource, Foods } from '../types/foods.gen.ts';
 const FOOD_FORMS = ['позиция', 'позиции', 'позиций'] as const;
 
 export function FoodsPage() {
-  const [foods, setFoods] = useState<Foods | null>(null);
-  useEffect(() => void loadFoods().then(setFoods), []);
-  return foods ? <FoodsCatalog foods={foods} /> : <div class="container page" aria-busy="true" />;
+  const [foods, failed] = useLoaded(loadFoods);
+  if (foods) return <FoodsCatalog foods={foods} />;
+  return (
+    <div class="container page" aria-busy={!failed}>
+      <Loading failed={failed} text="Загружаем каталог…" />
+    </div>
+  );
 }
 
 function FoodsCatalog({ foods }: { foods: Foods }) {
@@ -48,25 +53,27 @@ function FoodsCatalog({ foods }: { foods: Foods }) {
   for (const e of matchAllGroups(index, filters)) groupCounts.set(e.group.id, (groupCounts.get(e.group.id) ?? 0) + 1);
   const otherScale = filters.scale !== 'freeze';
   const scoreFilters = Number(otherScale) + Number(filters.min > 0);
-  const anyFilter = filters.q.trim() !== '' || filters.group !== null || scoreFilters > 0;
+  const narrowed = filters.group !== null || scoreFilters > 0;
+  const anyFilter = filters.q.trim() !== '' || narrowed;
   const panel = <FoodsPanel entries={matchAllScores(index, filters)} filters={filters} update={update} />;
 
   return (
     <div class="container page foods">
       <header class="page-head">
         <h1 class="display h1">
-          Продукты и блюда<span class="count num">{index.length}</span>
+          Продукты и блюда<span class="count num">{formatNumber(index.length)}</span>
         </h1>
         <p class="lead">
-          Продукты, части блюд, блюда и соусы: вкус и аромат по шкале от 0 до 10, кухни, к которым они относятся, и
-          как они переносят домашнюю заморозку и микроволновку. Оценки от 0 до 100: заморозка — насколько после
-          разморозки и лучшего способа восстановления это похоже на свежее, микроволновка — насколько после нагрева это
-          похоже на только что приготовленное. Сырое и готовое — отдельными позициями.
+          {typograph(
+            'Как продукты и блюда переносят домашнюю заморозку и микроволновку: оценка 0–100 — насколько после разморозки ' +
+              'или нагрева это похоже на свежее. Нажмите на строку — там вкус и аромат, кухни, что теряется и как восстановить. ' +
+              'Сырое и готовое — отдельными позициями.',
+          )}
         </p>
       </header>
 
       <div class="catalog">
-        <aside class="catalog-side" aria-label="Оценка и сортировка">
+        <aside class="catalog-side" aria-label="Фильтры">
           {panel}
         </aside>
 
@@ -94,7 +101,7 @@ function FoodsCatalog({ foods }: { foods: Foods }) {
           <div class="catalog-bar">
             <p class="catalog-total" aria-live="polite">
               {results.length === index.length ? 'Все ' : 'Найдено: '}
-              <strong class="num">{countLabel(results.length, FOOD_FORMS)}</strong>
+              <strong class="num">{countLabel(results.length, FOOD_FORMS)}</strong> · {SCALES[filters.scale].scoreLabel}
             </p>
             {anyFilter && (
               <button class="btn btn-ghost btn-sm" type="button" onClick={reset}>
@@ -103,7 +110,7 @@ function FoodsCatalog({ foods }: { foods: Foods }) {
             )}
             <button class="btn btn-outline btn-sm catalog-filter-btn" type="button" onClick={() => setSheetOpen(true)}>
               <SlidersHorizontal />
-              Оценка
+              Фильтры
               {scoreFilters > 0 && <span class="filter-count num">{scoreFilters}</span>}
             </button>
           </div>
@@ -117,10 +124,11 @@ function FoodsCatalog({ foods }: { foods: Foods }) {
                 </button>
               )}
               {filters.min > 0 && (
-                <button class="chip active-pill" type="button" onClick={() => update({ min: 0 })} aria-label="Убрать фильтр">
+                <button class="chip active-pill" type="button" onClick={() => update({ min: 0 })}>
                   {filters.min}+ · {bandOf(filters.min, filters.scale).label.toLowerCase()}
                   {filters.min < 95 && ' и лучше'}
-                  <X />
+                  <X aria-hidden="true" />
+                  <span class="visually-hidden"> — убрать</span>
                 </button>
               )}
             </div>
@@ -134,7 +142,7 @@ function FoodsCatalog({ foods }: { foods: Foods }) {
               <p>
                 Ничего не нашлось{filters.q.trim() ? ` по запросу «${filters.q.trim()}»` : ''}.
                 <br />
-                Попробуйте убрать часть фильтров.
+                {narrowed ? 'Попробуйте убрать часть фильтров.' : 'Попробуйте другое слово.'}
               </p>
               <button class="btn btn-dark" type="button" onClick={reset}>
                 Показать всё
@@ -158,11 +166,11 @@ function FoodsCatalog({ foods }: { foods: Foods }) {
 
       {sheetOpen && (
         <Sheet
-          title="Оценка"
+          title="Фильтры"
           onClose={() => setSheetOpen(false)}
           footer={
             <button class="btn btn-dark btn-lg btn-block" type="button" onClick={() => setSheetOpen(false)}>
-              Показать {countLabel(results.length, FOOD_FORMS)}
+              {results.length > 0 ? `Показать ${countLabel(results.length, FOOD_FORMS)}` : 'Ничего не найдено'}
             </button>
           }
         >
@@ -193,7 +201,8 @@ function FoodsPanel(props: { entries: FoodEntry[]; filters: FoodFilters; update:
       </fieldset>
 
       <fieldset class="filter-group">
-        <legend class="eyebrow">Не ниже</legend>
+        <legend class="eyebrow">Показать не ниже</legend>
+        <p class="faint filter-hint">{typograph('Нажмите полосу — останутся позиции с этой оценкой и выше. Оценки — с шагом 5.')}</p>
         <ul class="score-scale">
           {counts.map(({ band, count }) => (
             <li key={band.min}>
@@ -248,7 +257,7 @@ function FoodList(props: { entries: FoodEntry[]; scale: FoodScale; sources: Map<
 
 /** Полоса шкалы, у заморозки — и срок. */
 function scoreSummary(f: Food, scale: FoodScale): string {
-  const months = scale === 'freeze' && f.months ? ` · до ${f.months} мес.` : '';
+  const months = scale === 'freeze' && f.months ? ` · до ${countLabel(f.months, MONTH_FORMS_GEN)}` : '';
   return bandOf(SCALES[scale].score(f), scale).label + months;
 }
 
@@ -259,7 +268,7 @@ function FoodRow(props: { food: Food; group: string | null; scale: FoodScale; so
   return (
     <details class="food-row" onToggle={(e) => setOpen(e.currentTarget.open)}>
       <summary>
-        <span class="food-score" aria-label={`${SCALES[scale].label}: ${score} из 100`}>
+        <span class="food-score" aria-label={`${SCALES[scale].scoreLabel}: ${score} из 100`}>
           <span class="food-score-value num">{score}</span>
           <span class="food-score-track" aria-hidden="true">
             <span class="food-score-bar" style={{ width: `${score}%` }} />
@@ -311,7 +320,7 @@ function FoodDetails({ food: f, sources }: { food: Food; sources: Map<string, Fo
       <dd>{f.losses}</dd>
       {f.recovery && (
         <>
-          <dt>Как вернуть</dt>
+          <dt>Как восстановить</dt>
           <dd>{f.recovery}</dd>
         </>
       )}
@@ -321,7 +330,7 @@ function FoodDetails({ food: f, sources }: { food: Food; sources: Map<string, Fo
           <dd>{f.method}</dd>
         </>
       )}
-      <dt>Источники заморозки</dt>
+      <dt>Откуда оценка заморозки</dt>
       <dd>
         {f.sources ? (
           <span class="food-sources">

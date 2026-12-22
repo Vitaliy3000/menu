@@ -133,7 +133,7 @@ describe('каталог продуктов: фильтры', () => {
     expect(bandOf(100, 'freeze').label).toBe('Не отличить');
     expect(bandOf(90, 'freeze').label).toBe('Почти без потерь');
     expect(bandOf(0, 'freeze').label).toBe('Не замораживать');
-    expect(bandOf(30, 'microwave').label).toBe('Только поесть');
+    expect(bandOf(30, 'microwave').label).toBe('Только для себя');
     expect(bandOf(0, 'microwave').label).toBe('Не греть');
   });
 

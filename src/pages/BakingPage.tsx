@@ -3,7 +3,7 @@ import { SectionNav } from '../components/SectionNav.tsx';
 import { StatBadge } from '../components/StatBadge.tsx';
 import { bakes, baking } from '../data/index.ts';
 import { doughGrams, panSummary } from '../lib/baking.ts';
-import { countLabel, formatNumber } from '../lib/format.ts';
+import { countLabel, formatNumber, STEP_FORMS, typograph } from '../lib/format.ts';
 import { ATTEMPT_OUTCOMES, BAKE_KIND_ORDER, BAKE_KINDS } from '../lib/labels.ts';
 import { Link } from '../lib/router.tsx';
 import type { Bake } from '../types/bake.gen.ts';
@@ -21,11 +21,13 @@ export function BakingPage() {
     <div class="container page baking">
       <header class="page-head">
         <h1 class="display h1">
-          Выпечка<span class="count num">{bakes.length}</span>
+          Выпечка<span class="count num">{formatNumber(bakes.length)}</span>
         </h1>
         <p class="lead">
-          Хлеб, пицца и закваска: формулы в граммах и пекарских процентах, режимы с температурами и таймерами, заметки с пробных выпечек.
-          Ниже — справочник: формовой хлеб и что испечь дальше.
+          {typograph(
+            'Хлеб, пицца, сдоба и закваска по точным формулам: граммы и пекарские проценты (доля от веса муки), режимы ' +
+              'с температурами и таймерами, заметки с пробных выпечек. Ниже — справочник и идеи, что испечь дальше.',
+          )}
         </p>
       </header>
 
@@ -38,7 +40,7 @@ export function BakingPage() {
             <span class="plate tone-wheat">
               <Wheat />
             </span>
-            <p>Пока нет ни одной рецептуры. Добавьте JSON в data/bakes.</p>
+            <p>Пока нет ни одной рецептуры.</p>
           </div>
         ) : (
           groups.map((g) => (
@@ -55,7 +57,8 @@ export function BakingPage() {
           ))
         )}
         <p class="faint bake-more">
-          Сладкая выпечка — эклеры, маффины, шарлотка — в <Link to="/?cat=baking">рецептах</Link>.
+          Сладкая выпечка по обычным рецептам — эклеры, маффины, шарлотка, круассаны и бриошь попроще — в{' '}
+          <Link to="/?cat=baking">рецептах</Link>. Здесь — по точным формулам.
         </p>
       </section>
 
@@ -105,7 +108,7 @@ function BakeCard({ bake: b }: { bake: Bake }) {
             {outcome && (
               <span class={`badge ${outcome.badge}`}>
                 <outcome.icon aria-hidden="true" />
-                {outcome.label}
+                {outcome.lastLabel}
               </span>
             )}
             {b.original && <span class="faint">{b.original}</span>}
@@ -116,7 +119,7 @@ function BakeCard({ bake: b }: { bake: Bake }) {
         <p class="faint plan-card-foot num">
           {m.pan && `${panSummary(m.pan)} · `}
           {b.methods.length > 1 ? `${b.methods.map((x) => x.title?.toLowerCase()).join(' или ')} · ` : ''}
-          {countLabel(steps, ['шаг', 'шага', 'шагов'])}
+          {countLabel(steps, STEP_FORMS)}
         </p>
       </div>
     </Link>

@@ -1,6 +1,6 @@
 import { Info, Refrigerator, Snowflake, Target } from 'lucide-preact';
 import { type ComponentChildren, Fragment } from 'preact';
-import { formatNumber } from '../../lib/format.ts';
+import { formatNumber, typograph } from '../../lib/format.ts';
 import { MEALS } from '../../lib/labels.ts';
 import type { PlanProgress } from '../../lib/progress.ts';
 import { cookingDayMeals, deviation, type MealLine, type PersonDay, personDay, rationToday, thawTonight } from '../../lib/ration.ts';
@@ -36,13 +36,13 @@ export function Ration({ plan, ration, tones, progress }: Props) {
         </div>
         <p class="ration-target">
           <Target aria-hidden="true" />
-          {targetLabel(person)}
+          Цель в день: {targetLabel(person)}
         </p>
         {person.note && <p class="muted ration-note">{person.note}</p>}
       </header>
 
       <p class="muted ration-hint">
-        День 1 — следующий после дня готовки.
+        {typograph('День 1 — следующий после дня готовки. Зелёным — день в цели: калории ±5 %, белок не меньше 95 % цели.')}
         {today && <strong> Сегодня — день {today}.</strong>}
       </p>
       <div class="ration-days" role="tabpanel">
@@ -249,8 +249,9 @@ function TotalChip({ person, kcal, protein }: { person: RationPerson; kcal: numb
   const off = deviation(kcal, person.target.kcal);
   const ok = Math.abs(off) <= ON_TARGET && (!person.target.protein || protein >= person.target.protein * (1 - ON_TARGET));
   return (
-    <span class={`ration-chip${ok ? ' is-ok' : ' is-off'}`} title={`Цель: ${targetLabel(person)}`}>
+    <span class={`ration-chip${ok ? ' is-ok' : ' is-off'}`}>
       <span class="num">{formatNumber(Math.round(kcal))}</span> ккал
+      {!ok && ' · мимо цели'}
     </span>
   );
 }

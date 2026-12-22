@@ -1,5 +1,5 @@
 import { Check, Info, Lightbulb, Users } from 'lucide-preact';
-import { addDays, countLabel, formatAmount, formatDayMonth, formatNumber, formatWeekdayShort } from '../../lib/format.ts';
+import { addDays, cooksLabel, countLabel, DAY_FORMS, formatAmount, formatDayMonth, formatNumber, formatWeekdayShort, MONTH_FORMS } from '../../lib/format.ts';
 import { EQUIPMENT_KINDS, EQUIPMENT_ORDER, MEALS, STORAGE } from '../../lib/labels.ts';
 import type { PlanProgress } from '../../lib/progress.ts';
 import type { CookPlan, Dish, PackMeal, Packaging, PlanNutrition } from '../../types/cook-plan.gen.ts';
@@ -68,7 +68,7 @@ export function Overview({ plan, tones, progress, togglePrep }: Props) {
             <p class="conditions-kitchen">{plan.conditions.kitchen}</p>
             <p class="conditions-cooks">
               <Users aria-hidden="true" />
-              {plan.conditions.cooks === 1 ? 'Готовит один человек' : `Готовят ${plan.conditions.cooks} человека`}
+              Кто готовит: {cooksLabel(plan.conditions.cooks)}
             </p>
             {plan.conditions.notes && plan.conditions.notes.length > 0 && (
               <ul class="bullets">
@@ -174,7 +174,7 @@ function DishCard({
         </div>
         {dish.portionSize && (
           <div>
-            <dt>Порция</dt>
+            <dt>Размер порции</dt>
             <dd>{dish.portionSize}</dd>
           </div>
         )}
@@ -226,13 +226,13 @@ function PackagingRow({ pack, owner, startedAt }: { pack: Packaging; owner?: str
   );
 }
 
-/** «обед д. 5, ужин д. 8» */
-const mealsLabel = (meals: PackMeal[]) => meals.map((m) => `${MEALS[m.meal].toLowerCase()} д.\u00a0${m.day}`).join(', ');
+/** «обед, день 5; ужин, день 8» */
+const mealsLabel = (meals: PackMeal[]) => meals.map((m) => `${MEALS[m.meal].toLowerCase()}, день\u00a0${m.day}`).join('; ');
 
 /** Срок хранения: после старта готовки — конкретная дата, до него — длительность. */
 function shelfLife(days: number, startedAt: number | null): string {
-  if (days > 45) return countLabel(Math.round(days / 30), ['месяц', 'месяца', 'месяцев']);
-  if (!startedAt) return countLabel(days, ['день', 'дня', 'дней']);
+  if (days > 45) return countLabel(Math.round(days / 30), MONTH_FORMS);
+  if (!startedAt) return countLabel(days, DAY_FORMS);
   const until = addDays(new Date(startedAt), days);
   return `до ${formatWeekdayShort(until)}, ${formatDayMonth(until)}`;
 }

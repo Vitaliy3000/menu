@@ -130,7 +130,7 @@ function alertOnce(timer: KitchenTimer): void {
   navigator.vibrate?.([250, 120, 250, 120, 500]);
   if ('Notification' in window && Notification.permission === 'granted' && document.visibilityState === 'hidden') {
     try {
-      new Notification(`Таймер: ${timer.label}`, { body: timer.source.title, tag: timer.id });
+      new Notification('Время вышло', { body: timer.label, tag: timer.id });
     } catch {
       // Android Chrome требует ServiceWorker для уведомлений — тогда просто звук и вибрация.
     }

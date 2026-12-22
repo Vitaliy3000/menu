@@ -9,20 +9,20 @@ import { VariantTabs } from '../components/VariantTabs.tsx';
 import { WakeLockToggle } from '../components/WakeLockToggle.tsx';
 import { useSavedSteps } from '../lib/savedSteps.ts';
 import { actualLoad, bakerPercent, doughGrams, flourGrams, inFinal, inPart, partGrams, roundGrams } from '../lib/baking.ts';
-import { countLabel, formatDuration, formatNumber } from '../lib/format.ts';
+import { countLabel, formatDuration, formatNumber, typograph } from '../lib/format.ts';
 import { ATTEMPT_OUTCOMES, BAKE_KINDS } from '../lib/labels.ts';
 import { Link, useLocation } from '../lib/router.tsx';
 import type { Bake, BakeMethod, Formula, Pan } from '../types/bake.gen.ts';
 
-const PANS = ['форма', 'формы', 'форм'] as const;
+const BATCHES = ['замес', 'замеса', 'замесов'] as const;
 
-/** Подпись под крупным значением формы: крышка и загрузка либо название и число форм. */
+/** Подпись под крупным значением посуды: крышка и загрузка либо название и число штук. */
 function panFactSub(pan: Pan, load: number | null): string {
   const lid = pan.lid === undefined ? null : pan.lid ? 'с крышкой' : 'без крышки';
   return [
     pan.volume !== undefined ? (lid ?? pan.name) : pan.size ? pan.name : null,
     pan.count && pan.count > 1 ? `${pan.count} шт.` : null,
-    load !== null ? `${Math.round(load)} г/л` : null,
+    load !== null ? `загрузка ${Math.round(load)}\u00a0г теста на\u00a01\u00a0л` : null,
   ]
     .filter(Boolean)
     .join(' · ');
@@ -90,14 +90,14 @@ export function BakePage({ bake: b }: { bake: Bake }) {
           <dd class="display num">{formatNumber(roundGrams(dough))} г</dd>
           <dd class="fact-sub num">
             {pan?.count && pan.count > 1
-              ? `≈ ${formatNumber(Math.round(dough / pan.count))} г на форму`
+              ? `≈ ${formatNumber(Math.round(dough / pan.count))} г × ${pan.count}`
               : `мука ${formatNumber(roundGrams(flourGrams(method.formula)))} г`}
           </dd>
         </div>
         <div class="fact">
           <dt>
             <Sandwich aria-hidden="true" />
-            Форма
+            Посуда
           </dt>
           <dd class="display num">{pan ? (pan.volume !== undefined ? `${formatNumber(pan.volume)} л` : (pan.size ?? pan.name)) : '—'}</dd>
           {pan && <dd class="fact-sub num">{panFactSub(pan, load)}</dd>}
@@ -187,7 +187,7 @@ export function BakePage({ bake: b }: { bake: Bake }) {
 
       {b.result && (
         <section id="result" class="section">
-          <h2 class="display h2 section-heading">Каким должен получиться</h2>
+          <h2 class="display h2 section-heading">Что должно получиться</h2>
           <div class="callout callout-done bake-result">
             <CircleCheck aria-hidden="true" />
             <p>{b.result}</p>
@@ -239,7 +239,7 @@ export function BakePage({ bake: b }: { bake: Bake }) {
 
       {b.serving && (
         <section id="serving" class="section">
-          <h2 class="display h2 section-heading">Подача и хранение</h2>
+          <h2 class="display h2 section-heading">Подача</h2>
           <div class="card card-pad info-card bake-serving">
             <h3 class="info-title">
               <UtensilsCrossed aria-hidden="true" />
@@ -281,7 +281,6 @@ function FormulaCard({ method }: { method: BakeMethod }) {
   const f = method.formula;
   const parts = f.parts ?? [];
   const flour = flourGrams(f);
-  const perBatch = method.pan?.count ?? 1;
   const grams = (g: number) => `${formatNumber(roundGrams(g * batches))}`;
   const toggle = (key: string) =>
     setWeighed((prev) => {
@@ -297,14 +296,14 @@ function FormulaCard({ method }: { method: BakeMethod }) {
     <section id="formula" class="card card-pad formula">
       <div class="ingredients-head">
         <h2 class="display h3">Формула</h2>
-        <div class="stepper" role="group" aria-label="Сколько форм">
-          <button type="button" onClick={() => setBatches((n) => Math.max(1, n - 1))} aria-label="Меньше форм" disabled={batches <= 1}>
+        <div class="stepper" role="group" aria-label="Сколько замесов">
+          <button type="button" onClick={() => setBatches((n) => Math.max(1, n - 1))} aria-label="Меньше замесов" disabled={batches <= 1}>
             <Minus />
           </button>
           <span class="num" aria-live="polite">
-            {countLabel(batches * perBatch, PANS)}
+            {countLabel(batches, BATCHES)}
           </span>
-          <button type="button" onClick={() => setBatches((n) => Math.min(12, n + 1))} aria-label="Больше форм">
+          <button type="button" onClick={() => setBatches((n) => Math.min(12, n + 1))} aria-label="Больше замесов">
             <Plus />
           </button>
         </div>
@@ -316,11 +315,12 @@ function FormulaCard({ method }: { method: BakeMethod }) {
           {method.pan.volume !== undefined && `, ${formatNumber(method.pan.volume)}\u00a0л`}
         </p>
       )}
+      <p class="faint formula-hint">{typograph('% — пекарский процент: доля от веса муки, вся мука = 100 %.')}</p>
       {batches > 1 && (
         <p class="scaled-note">
-          Граммы ×{batches}, проценты те же. В тексте шагов — количества на одну закладку.{' '}
+          {typograph(`Граммы ×${batches}, проценты те же. В шагах количества — как в рецептуре, на один замес.`)}{' '}
           <button type="button" class="link-btn" onClick={() => setBatches(1)}>
-            Вернуть
+            Вернуть ×1
           </button>
         </p>
       )}

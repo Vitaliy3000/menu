@@ -19,7 +19,7 @@ export function App() {
   const page = route(path);
 
   useEffect(() => {
-    document.title = page.title ? `${page.title} — Меню` : 'Меню — рецепты и техкарты';
+    document.title = page.title ? `${page.title} — Меню` : 'Меню — рецепты, выпечка и техкарты';
   }, [page.title]);
 
   return <Layout>{page.view}</Layout>;

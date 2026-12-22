@@ -1,7 +1,7 @@
 import { Check, ChevronDown, Eye, Lightbulb, Maximize2, TriangleAlert } from 'lucide-preact';
 import { Fragment } from 'preact';
 import { useEffect, useState } from 'preact/hooks';
-import { formatClock, formatOffset } from '../../lib/format.ts';
+import { formatClock, formatDuration, formatOffset } from '../../lib/format.ts';
 import { activeRole, currentStepIndex, mySteps, roleSteps, stepTime } from '../../lib/plan.ts';
 import type { PlanProgress } from '../../lib/progress.ts';
 import { useNow } from '../../lib/timers.ts';
@@ -65,7 +65,7 @@ export function Timeline({ plan, tones, progress, base, focusStepId, toggleDone,
       )}
       <div class="chip-row timeline-filter" role="group" aria-label="Фильтр по блюду">
         <button class="chip" type="button" aria-pressed={dish === null} onClick={() => setDish(null)}>
-          Все шаги
+          Все блюда
         </button>
         {plan.dishes.map((d) => (
           <button
@@ -81,6 +81,9 @@ export function Timeline({ plan, tones, progress, base, focusStepId, toggleDone,
         ))}
       </div>
 
+      <p class="faint timeline-hint">
+        {base ? 'Слева — время по часам и от начала готовки (+ч:мм).' : 'Слева — время от начала готовки (+ч:мм).'}
+      </p>
       <ol class="timeline">
         {steps.map((step, i) => (
           <Fragment key={step.id}>
@@ -130,16 +133,20 @@ interface StepProps {
   onFocus: () => void;
 }
 
+const offsetLabel = (minutes: number) => `через ${formatDuration(minutes)} от начала готовки`;
+
 function TimelineStep({ plan, step, tones, base, done, current, open, activeRoleId, onToggleDone, onToggleOpen, onFocus }: StepProps) {
   const cls = ['tl-step', done && 'is-done', current && 'is-current', step.passive && 'is-passive', open && 'is-open'].filter(Boolean).join(' ');
   return (
     <li id={`step-${step.id}`} class={cls}>
       <div class="tl-time num">
         {base ? <span class="tl-clock">{formatClock(stepTime(base, step.at))}</span> : null}
-        <span class="tl-offset">{formatOffset(step.at)}</span>
+        <span class="tl-offset" title={offsetLabel(step.at)} aria-label={offsetLabel(step.at)}>
+          {formatOffset(step.at)}
+        </span>
       </div>
       <div class="tl-rail">
-        <button type="button" class="check tl-check" onClick={onToggleDone} aria-pressed={done} aria-label={done ? 'Снять отметку' : 'Отметить выполненным'}>
+        <button type="button" class="check tl-check" onClick={onToggleDone} aria-pressed={done} aria-label={`Шаг «${step.title}» выполнен`}>
           <Check />
         </button>
       </div>

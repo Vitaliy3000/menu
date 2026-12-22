@@ -8,6 +8,11 @@
   gap: 4px;
 }
 
+.filter-hint {
+  margin: -4px 0 10px;
+  font-size: 0.82rem;
+}
+
 .score-band {
   display: grid;
   gap: 5px;

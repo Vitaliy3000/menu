@@ -1,5 +1,6 @@
 /** Фильтры каталога рецептов. Состояние живёт в query-параметрах URL — ссылкой можно поделиться. */
 import type { Diet, Recipe, RecipeCategory } from '../types/recipe.gen.ts';
+import { MONTHS_NOM } from './format.ts';
 import { CATEGORIES, DIETS } from './labels.ts';
 import { search, type SearchIndexEntry } from './search.ts';
 
@@ -21,22 +22,23 @@ export interface FlagDef {
   test: (r: Recipe, month: number) => boolean;
 }
 
-const MONTH_NOM = ['январь', 'февраль', 'март', 'апрель', 'май', 'июнь', 'июль', 'август', 'сентябрь', 'октябрь', 'ноябрь', 'декабрь'];
-
 export const isSeasonal = (r: Recipe, month: number) =>
   r.seasonality.months.length < 12 && r.seasonality.months.includes(month);
 
 export const FLAGS: FlagDef[] = [
   { id: 'quick', label: () => 'До 30 минут', test: (r) => r.time.total <= 30 },
-  { id: 'season', label: (m) => `Сезон: ${MONTH_NOM[m - 1]}`, test: isSeasonal },
+  { id: 'season', label: (m) => `Сезон: ${MONTHS_NOM[m - 1]}`, test: isSeasonal },
   { id: 'freeze', label: () => 'Можно заморозить', test: (r) => r.freezing.suitable },
   { id: 'light', label: () => 'До 400 ккал', test: (r) => r.nutrition.kcal <= 400 },
 ];
 
+/** Теги, которые повторяют быстрые фильтры «До 30 минут» и «Можно заморозить», — в группе «Теги» их нет. */
+export const FLAG_TAGS = new Set(['быстро', 'на заморозку']);
+
 export const SORTS: Record<SortId, string> = {
   title: 'По названию',
   time: 'Сначала быстрые',
-  kcal: 'Сначала лёгкие',
+  kcal: 'Меньше калорий',
 };
 
 const FLAG_IDS = new Set<string>(FLAGS.map((f) => f.id));

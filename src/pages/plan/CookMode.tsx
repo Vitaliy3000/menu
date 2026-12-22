@@ -1,4 +1,4 @@
-import { Check, ChevronLeft, ChevronRight, Eye, Hourglass, Lightbulb, PartyPopper, Sun, TriangleAlert, X } from 'lucide-preact';
+import { Check, ChevronLeft, ChevronRight, Eye, Lightbulb, PartyPopper, Sun, TriangleAlert, X } from 'lucide-preact';
 import { useEffect, useRef } from 'preact/hooks';
 import { TimerTray } from '../../components/TimerTray.tsx';
 import { formatClock, formatOffset } from '../../lib/format.ts';
@@ -22,7 +22,7 @@ interface Props {
 
 /** Полноэкранный пошаговый режим для телефона у плиты. */
 export function CookMode({ plan, tones, progress, base, stepId, onNavigate, onToggleDone, onClose }: Props) {
-  // Свои шаги, если на устройстве выбрана роль; шаг чужой роли (открыт из «Все шаги») листается по всем.
+  // Свои шаги, если на устройстве выбрана роль; шаг чужой роли (открыт из «Все роли») листается по всем.
   const own = mySteps(plan, progress);
   const role = activeRole(plan, progress);
   const steps = own.some((s) => s.id === stepId) ? own : plan.steps;
@@ -109,8 +109,9 @@ export function CookMode({ plan, tones, progress, base, stepId, onNavigate, onTo
             <span style={{ transform: `scaleX(${doneCount / steps.length})` }} />
           </span>
         </div>
-        <span class={`cook-wake${wakeLock ? ' is-on' : ''}`} title={wakeLock ? 'Экран не погаснет' : 'Браузер не поддерживает блокировку экрана'}>
+        <span class={`cook-wake${wakeLock ? ' is-on' : ''}`}>
           <Sun aria-hidden="true" />
+          {wakeLock ? 'экран не гаснет' : 'экран может погаснуть'}
         </span>
       </header>
 
@@ -131,14 +132,8 @@ export function CookMode({ plan, tones, progress, base, stepId, onNavigate, onTo
           <p class="cook-when num">
             {base && <strong>{formatClock(stepTime(base, step.at))}</strong>}
             <span>{formatOffset(step.at)}</span>
-            {step.passive && (
-              <span class="cook-passive">
-                <Hourglass aria-hidden="true" />
-                руки свободны
-              </span>
-            )}
             {lag !== null && Math.abs(lag) >= 5 && (
-              <span class={`cook-lag${lag > 0 ? ' is-late' : ''}`}>{lag > 0 ? `отставание ${lag} мин` : `запас ${-lag} мин`}</span>
+              <span class={`cook-lag${lag > 0 ? ' is-late' : ''}`}>{lag > 0 ? `отстаёте на ${lag} мин` : `опережаете на ${-lag} мин`}</span>
             )}
           </p>
 
@@ -190,7 +185,7 @@ export function CookMode({ plan, tones, progress, base, stepId, onNavigate, onTo
         </button>
         <button type="button" class={`btn btn-lg cook-done${done ? ' is-done' : ''}`} onClick={complete}>
           <Check aria-hidden="true" />
-          {done ? 'Сделано — снять' : step.passive && step.timer ? 'Таймер и дальше' : 'Готово'}
+          {done ? 'Снять отметку' : step.passive && step.timer ? 'Запустить таймер и дальше' : 'Готово'}
         </button>
         <button type="button" class="cook-nav" onClick={() => next && onNavigate(next.id)} disabled={!next} aria-label="Следующий шаг">
           <ChevronRight />

@@ -11,7 +11,8 @@ export function WakeLockToggle() {
       <span class="switch-track">
         <span class="switch-thumb" />
       </span>
-      {on && active ? 'Экран не гаснет' : 'Не гасить экран'}
+      Не гасить экран
+      {on && !active && <span class="faint">не получилось</span>}
     </button>
   );
 }

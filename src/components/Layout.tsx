@@ -49,8 +49,7 @@ export function Layout({ children }: { children: ComponentChildren }) {
       <main id="main">{children}</main>
       <footer class="site-footer">
         <div class="container">
-          <span>Меню — рецепты, выпечка и техкарты дней готовки</span>
-          <span>Данные: data/*.json · схемы: schemas/</span>
+          <span>Меню — рецепты, выпечка и техкарты</span>
         </div>
       </footer>
       <TimerTray />

@@ -1,5 +1,5 @@
 import { ChefHat, Clock3, ChevronLeft, Clock, Flame, Play, RotateCcw, Users, UtensilsCrossed } from 'lucide-preact';
-import { countLabel, formatClock, formatDuration } from '../lib/format.ts';
+import { cooksLabel, countLabel, formatClock, formatDuration, plural, PORTION_FORMS, STEP_FORMS_GEN, typograph } from '../lib/format.ts';
 import {
   activeRole,
   currentStepIndex,
@@ -26,7 +26,7 @@ import { Timeline } from './plan/Timeline.tsx';
 type Tab = 'overview' | 'products' | 'steps' | 'ration';
 const TABS: { id: Tab; label: string }[] = [
   { id: 'overview', label: 'Обзор' },
-  { id: 'products', label: 'Продукты' },
+  { id: 'products', label: 'Закупка' },
   { id: 'steps', label: 'Ход работ' },
   { id: 'ration', label: 'Рацион' },
 ];
@@ -68,7 +68,7 @@ export function PlanPage({ plan }: { plan: CookPlan }) {
   };
 
   const resetAll = () => {
-    if (window.confirm('Сбросить отметки шагов, продуктов и время старта?')) actions.resetAll();
+    if (window.confirm('Сбросить всё по этой техкарте: шаги, закупку, «Заранее», роль и время старта?')) actions.resetAll();
   };
 
   return (
@@ -123,7 +123,7 @@ export function PlanPage({ plan }: { plan: CookPlan }) {
             Блюда
           </dt>
           <dd class="display num">{plan.dishes.length}</dd>
-          <dd class="fact-sub">{countLabel(totalPortions(plan), ['порция', 'порции', 'порций'])}</dd>
+          <dd class="fact-sub">{countLabel(totalPortions(plan), PORTION_FORMS)}</dd>
         </div>
         <div class="fact">
           <dt>
@@ -136,9 +136,9 @@ export function PlanPage({ plan }: { plan: CookPlan }) {
         <div class="fact">
           <dt>
             <Users aria-hidden="true" />
-            Для кого
+            Кто готовит
           </dt>
-          <dd class="display num">{plan.conditions.cooks === 1 ? '1 повар' : `${plan.conditions.cooks} повара`}</dd>
+          <dd class="display num">{cooksLabel(plan.conditions.cooks)}</dd>
           {plan.audience && <dd class="fact-sub">{plan.audience}</dd>}
         </div>
       </dl>
@@ -164,7 +164,10 @@ export function PlanPage({ plan }: { plan: CookPlan }) {
           {needsRole && (
             <span class="faint plan-cta-hint">
               <Users aria-hidden="true" />
-              Каждый — на своём телефоне: выберите роль и нажмите одновременно, договорившись голосом.
+              {typograph(
+                'Готовите вместе? Каждый открывает техкарту на своём телефоне и по команде нажимает свою роль — время шагов у всех ' +
+                  'пойдёт от этой минуты.',
+              )}
             </span>
           )}
           {role && (
@@ -178,7 +181,7 @@ export function PlanPage({ plan }: { plan: CookPlan }) {
               <span class="progress-line" aria-hidden="true">
                 <span style={{ transform: `scaleX(${doneCount / steps.length})` }} />
               </span>
-              {doneCount} из {steps.length} шагов
+              {doneCount} из {steps.length} {plural(steps.length, STEP_FORMS_GEN)}
             </span>
           )}
           {(started || gotCount > 0 || progress.prep.length > 0) && (
@@ -190,7 +193,7 @@ export function PlanPage({ plan }: { plan: CookPlan }) {
           {!started && plan.start && (
             <span class="faint plan-cta-hint">
               <Clock3 aria-hidden="true" />
-              Время шагов — от старта в {plan.start}; после «Начать» — от фактического.
+              {typograph(`Часы у шагов — от старта в ${plan.start}. После «Начать» пересчитаются от момента нажатия.`)}
             </span>
           )}
         </div>

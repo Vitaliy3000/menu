@@ -1,6 +1,6 @@
 import { Check, Lightbulb, RotateCcw, Thermometer, Timer } from 'lucide-preact';
-import { formatDurationRange, formatTemp } from '../lib/format.ts';
-import { startTimer, useTimers } from '../lib/timers.ts';
+import { formatCountdown, formatDuration, formatDurationRange, formatTemp } from '../lib/format.ts';
+import { remainingMs, startTimer, useNow, useTimers, type KitchenTimer } from '../lib/timers.ts';
 import type { StepTable } from '../types/recipe.gen.ts';
 
 export interface StepItem {
@@ -39,7 +39,6 @@ export function Steps({
   /** Префикс stepId таймера: у разных способов одной рецептуры свои таймеры. */
   timerPrefix?: string;
 }) {
-  const timers = useTimers();
   const current = groups.flatMap((g) => g.steps).findIndex((_, i) => !done.has(i));
 
   let n = 0;
@@ -52,12 +51,10 @@ export function Steps({
             {group.steps.map((step) => {
               const i = n++;
               const stepId = `${timerPrefix}${i}`;
-              const label = `Шаг ${i + 1} · ${title}`;
-              const running = timers.some((t) => t.source.path === path && t.source.stepId === stepId);
               const timer = step.minutes !== undefined && step.minutes >= 2;
               return (
                 <li key={i} class={`step${done.has(i) ? ' is-done' : ''}${i === current ? ' is-current' : ''}`}>
-                  <button type="button" class="step-num" onClick={() => onToggle(i)} aria-pressed={done.has(i)} aria-label={`Шаг ${i + 1}: отметить`}>
+                  <button type="button" class="step-num" onClick={() => onToggle(i)} aria-pressed={done.has(i)} aria-label={`Шаг ${i + 1} выполнен`}>
                     {done.has(i) ? <Check /> : <span class="num">{i + 1}</span>}
                   </button>
                   <div class="step-body">
@@ -74,16 +71,12 @@ export function Steps({
                     {(timer || step.temp !== undefined) && (
                       <div class="step-meta">
                         {timer && (
-                          <button
-                            type="button"
-                            class={`step-timer${running ? ' is-running' : ''}`}
-                            onClick={() => startTimer({ label, minutes: step.minutes!, source: { path, title, stepId } })}
-                            title={running ? 'Перезапустить таймер' : 'Запустить таймер'}
-                          >
-                            <Timer aria-hidden="true" />
-                            {formatDurationRange(step.minutes!, step.minutesMax)}
-                            {running && <span class="visually-hidden">, таймер идёт — нажмите, чтобы перезапустить</span>}
-                          </button>
+                          <StepTimer
+                            label={`Шаг ${i + 1} · ${title}`}
+                            minutes={step.minutes!}
+                            minutesMax={step.minutesMax}
+                            source={{ path, title, stepId }}
+                          />
                         )}
                         {step.temp !== undefined && (
                           <span class="step-temp num">
@@ -101,6 +94,43 @@ export function Steps({
         </div>
       ))}
     </div>
+  );
+}
+
+/** Таймер шага. Идущий не сбрасывается нажатием — перезапуск отдельной кнопкой. */
+function StepTimer(props: { label: string; minutes: number; minutesMax?: number; source: KitchenTimer['source'] }) {
+  const { label, minutes, minutesMax, source } = props;
+  const timer = useTimers().find((t) => t.source.path === source.path && t.source.stepId === source.stepId);
+  const now = useNow(Boolean(timer && timer.endsAt !== null), 250);
+  const start = () => startTimer({ label, minutes, source });
+
+  if (!timer) {
+    return (
+      <button type="button" class="step-timer" onClick={start}>
+        <Timer aria-hidden="true" />
+        {minutesMax === undefined || minutesMax === minutes
+          ? `Таймер ${formatDuration(minutes)}`
+          : `${formatDurationRange(minutes, minutesMax)} · таймер на ${formatDuration(minutes)}`}
+      </button>
+    );
+  }
+  return (
+    <>
+      <span class="step-timer is-running num">
+        <Timer aria-hidden="true" />
+        {timer.firedAt !== null ? 'Время вышло' : formatCountdown(remainingMs(timer, now))}
+      </span>
+      <RestartTimerButton onClick={start} />
+    </>
+  );
+}
+
+export function RestartTimerButton({ onClick }: { onClick: () => void }) {
+  return (
+    <button type="button" class="btn btn-quiet btn-sm timer-restart" onClick={onClick}>
+      <RotateCcw aria-hidden="true" />
+      Перезапустить
+    </button>
   );
 }
 

@@ -569,6 +569,11 @@
   margin-bottom: 18px;
 }
 
+.timeline-hint {
+  margin: -6px 0 14px;
+  font-size: 0.85rem;
+}
+
 .timeline {
   display: grid;
 }
@@ -807,9 +812,6 @@
 
 .dish-names {
   min-width: 0;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 
 .step-dur {
@@ -944,6 +946,10 @@
   font-size: 0.85rem;
 }
 
+.timer-restart {
+  justify-self: start;
+}
+
 /* ------------------------------------------------------------------ */
 /* Режим готовки                                                       */
 /* ------------------------------------------------------------------ */
@@ -967,7 +973,7 @@
 
 .cook-top {
   display: grid;
-  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  grid-template-columns: 80px minmax(0, 1fr) 80px;
   align-items: center;
   gap: 8px;
   padding: calc(8px + env(safe-area-inset-top)) 10px 8px;
@@ -1000,22 +1006,24 @@
 }
 
 .cook-wake {
-  width: 44px;
-  height: 44px;
-  display: grid;
-  place-items: center;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.7rem;
+  font-weight: 550;
+  line-height: 1.15;
   color: var(--ink-3);
-  opacity: 0.5;
 }
 
 .cook-wake.is-on {
   color: var(--warn);
-  opacity: 1;
 }
 
 .cook-wake svg {
-  width: 20px;
-  height: 20px;
+  flex: none;
+  width: 18px;
+  height: 18px;
 }
 
 .cook-scroll {
@@ -1049,7 +1057,6 @@
   color: var(--ink);
 }
 
-.cook-passive,
 .cook-lag {
   display: inline-flex;
   align-items: center;
@@ -1057,20 +1064,10 @@
   height: 26px;
   padding: 0 10px;
   border-radius: 999px;
-  background: var(--info-soft);
-  color: var(--info);
-  font-size: 0.8rem;
-  font-weight: 600;
-}
-
-.cook-passive svg {
-  width: 14px;
-  height: 14px;
-}
-
-.cook-lag {
   background: var(--done-soft);
   color: var(--done);
+  font-size: 0.8rem;
+  font-weight: 600;
 }
 
 .cook-lag.is-late {
@@ -1190,6 +1187,8 @@
   background: var(--done);
   color: var(--surface);
   font-size: 1.12rem;
+  white-space: normal;
+  text-wrap: balance;
 }
 
 .cook-done svg {

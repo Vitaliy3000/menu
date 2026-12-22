@@ -15,6 +15,18 @@ export function plural(n: number, forms: PluralForms): string {
 
 export const countLabel = (n: number, forms: PluralForms) => `${formatNumber(n)}\u00a0${plural(n, forms)}`;
 
+export const STEP_FORMS: PluralForms = ['шаг', 'шага', 'шагов'];
+export const DAY_FORMS: PluralForms = ['день', 'дня', 'дней'];
+export const MONTH_FORMS: PluralForms = ['месяц', 'месяца', 'месяцев'];
+export const PORTION_FORMS: PluralForms = ['порция', 'порции', 'порций'];
+/** После «до» и «из»: до 1 дня, из 21 шага, до 5 месяцев. */
+export const STEP_FORMS_GEN: PluralForms = ['шага', 'шагов', 'шагов'];
+export const DAY_FORMS_GEN: PluralForms = ['дня', 'дней', 'дней'];
+export const MONTH_FORMS_GEN: PluralForms = ['месяца', 'месяцев', 'месяцев'];
+
+/** «1 повар», «2 повара» — одна подпись в карточке, фактах и условиях техкарты. */
+export const cooksLabel = (n: number) => countLabel(n, ['повар', 'повара', 'поваров']);
+
 const numberFormat = new Intl.NumberFormat('ru-RU', { maximumFractionDigits: 2 });
 export const formatNumber = (n: number) => numberFormat.format(n).replace(/ /g, ' ');
 
@@ -122,13 +134,13 @@ export function formatAmount(amount: number, unit?: Unit, amountMax?: number): s
 /* Время                                                               */
 /* ------------------------------------------------------------------ */
 
-/** 40 мин · 1 ч · 1 ч 05 мин */
+/** 40 мин · 1 ч · 1 ч 5 мин */
 export function formatDuration(minutes: number): string {
   const m = Math.round(minutes);
   if (m < 60) return `${m} мин`;
   const h = Math.floor(m / 60);
   const rest = m % 60;
-  return rest === 0 ? `${h} ч` : `${h} ч ${String(rest).padStart(2, '0')} мин`;
+  return rest === 0 ? `${h} ч` : `${h} ч ${rest} мин`;
 }
 
 /** Диапазон времени: «50–60 мин», «1,5–2 ч», «8–16 ч». Таймер ставят на нижнюю границу. */
@@ -189,5 +201,6 @@ export const formatDayMonth = (d: Date) => dayMonth.format(d);
 /** «чт» */
 export const formatWeekdayShort = (d: Date) => weekdayShort.format(d).replace('.', '');
 
+export const MONTHS_NOM = ['январь', 'февраль', 'март', 'апрель', 'май', 'июнь', 'июль', 'август', 'сентябрь', 'октябрь', 'ноябрь', 'декабрь'] as const;
 export const MONTHS_SHORT = ['янв', 'фев', 'мар', 'апр', 'май', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек'] as const;
 export const MONTHS_IN = ['январе', 'феврале', 'марте', 'апреле', 'мае', 'июне', 'июле', 'августе', 'сентябре', 'октябре', 'ноябре', 'декабре'] as const;

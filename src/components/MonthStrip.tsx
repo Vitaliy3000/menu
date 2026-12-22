@@ -1,4 +1,4 @@
-import { MONTHS_SHORT } from '../lib/format.ts';
+import { MONTHS_NOM, MONTHS_SHORT } from '../lib/format.ts';
 
 /** Полоска из 12 месяцев: сезонные подсвечены, текущий отмечен. */
 export function MonthStrip({ months }: { months: number[] }) {
@@ -13,7 +13,7 @@ export function MonthStrip({ months }: { months: number[] }) {
           <li
             key={m}
             class={`month${on ? ' is-on' : ''}${m === current ? ' is-now' : ''}`}
-            aria-label={`${label}${on ? ' — сезон' : ''}${m === current ? ', сейчас' : ''}`}
+            aria-label={`${MONTHS_NOM[i]}${on ? ' — сезон' : ''}${m === current ? ', сейчас' : ''}`}
           >
             <span class="month-bar" />
             <span class="month-label">{label}</span>

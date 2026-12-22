@@ -44,7 +44,7 @@ function TimerChip({ timer, now }: { timer: KitchenTimer; now: number }) {
         title={timer.source.title}
       >
         <span class="timer-label">{timer.label}</span>
-        <span class="timer-time num">{fired ? 'Готово!' : formatCountdown(left)}</span>
+        <span class="timer-time num">{fired ? 'Время вышло' : formatCountdown(left)}</span>
       </button>
       <div class="timer-actions">
         {!fired && (

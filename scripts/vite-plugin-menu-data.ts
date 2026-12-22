@@ -16,7 +16,7 @@ import { collectionPath, renderCollectionPage } from './collection-page.ts';
 import { DATA_DIRS, formatIssue, KITCHEN_FILE, validateProject, type DataSet, type Issue } from './data-validation.ts';
 
 export const SITE_NAME = 'Меню';
-const SITE_DESCRIPTION = 'Рецепты и техкарты дней готовки.';
+const SITE_DESCRIPTION = 'Рецепты, выпечка и техкарты дней готовки для двоих: КБЖУ, хранение, заморозка и закупки.';
 
 /** Файлы данных, которые публикуются как есть: путь на сайте → путь в репозитории. */
 async function publishedFiles(root: string): Promise<Map<string, string>> {
@@ -125,11 +125,11 @@ export function menuData(): Plugin {
       const template = await readFile(join(outDir, 'index.html'), 'utf8');
 
       const pages: PageMeta[] = [
-        { path: 'plans/', title: 'Техкарты', description: 'Готовые планы дней готовки под конкретные объёмы и технику.' },
-        { path: 'kitchen/', title: 'Кухня', description: 'Справочник для техкарт: кто что не ест, оборудование, хранение, излишки.' },
-        { path: 'baking/', title: 'Выпечка', description: 'Хлеб и пицца: формулы в пекарских процентах, режимы, заметки с пробных выпечек.' },
-        { path: 'collections/', title: 'Подборки', description: 'Проверенные меню на месяц с магазинами: перед готовкой их дотюнивают под акции и запасы.' },
-        { path: 'foods/', title: 'Продукты и блюда', description: 'Как продукты, части блюд и блюда переносят домашнюю заморозку: оценка 0–100, что теряется и как вернуть.' },
+        { path: 'plans/', title: 'Техкарты', description: 'Техкарты дней готовки: что купить, чем готовить, что делать по минутам и как разложить по контейнерам.' },
+        { path: 'kitchen/', title: 'Кухня', description: 'Справочник для техкарт: кто что не ест, правила, продукты и марки, оборудование, хранение, излишки.' },
+        { path: 'baking/', title: 'Выпечка', description: 'Хлеб, пицца, сдоба и закваска: формулы в пекарских процентах, режимы, заметки с пробных выпечек.' },
+        { path: 'collections/', title: 'Подборки', description: 'Проверенные меню на месяц для двоих с магазинами и заказами. Перед готовкой их подгоняют под акции и запасы.' },
+        { path: 'foods/', title: 'Продукты и блюда', description: 'Как продукты и блюда переносят заморозку и микроволновку: оценки 0–100, вкус и аромат, что теряется и как восстановить.' },
         ...data.recipes.map((r) => ({ path: `recipes/${r.id}/`, title: r.title, description: r.description })),
         ...data.plans.map((p) => ({ path: `plans/${p.id}/`, title: p.title, description: p.summary })),
         ...data.bakes.map((b) => ({ path: `baking/${b.id}/`, title: b.title, description: b.description })),

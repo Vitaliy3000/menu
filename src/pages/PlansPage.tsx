@@ -2,7 +2,7 @@ import { ClipboardList } from 'lucide-preact';
 import { PlanKinds } from '../components/PlanKinds.tsx';
 import { StatBadge } from '../components/StatBadge.tsx';
 import { plans } from '../data/index.ts';
-import { countLabel, formatDuration, formatMoney } from '../lib/format.ts';
+import { cooksLabel, countLabel, DAY_FORMS, formatDuration, formatMoney, PORTION_FORMS, STEP_FORMS, typograph } from '../lib/format.ts';
 import { dishTones, doneStepCount, mySteps, roleTimes, totalPortions } from '../lib/plan.ts';
 import { peekProgress } from '../lib/progress.ts';
 import { Link } from '../lib/router.tsx';
@@ -15,8 +15,11 @@ export function PlansPage() {
         <h1 class="display h1">Техкарты</h1>
         <PlanKinds current="plans" />
         <p class="lead">
-          Планы на конкретное время — под акции и запасы. День готовки: закупка в итоговых объёмах, техника, таймлайн
-          по минутам, фасовка и хранение. Открывайте прямо на кухне — прогресс и таймеры сохраняются на телефоне.
+          {typograph(
+            'Техкарта — пошаговый план одного дня готовки на неделю вперёд: что купить, чем готовить, что делать по минутам, ' +
+              'как разложить по контейнерам и что есть в следующие дни. Составляется под конкретные даты, акции и запасы. ' +
+              'Открывайте прямо на кухне: отметки и таймеры сохраняются на этом телефоне, у второго повара — свои.',
+          )}
         </p>
       </header>
 
@@ -25,7 +28,7 @@ export function PlansPage() {
           <span class="plate tone-herb">
             <ClipboardList />
           </span>
-          <p>Пока нет ни одной техкарты. Добавьте JSON в data/plans.</p>
+          <p>Пока нет ни одной техкарты.</p>
         </div>
       ) : (
         <ul class="plan-list">
@@ -57,16 +60,15 @@ function PlanCard({ plan: p }: { plan: CookPlan }) {
         <div class="plan-card-top">
           {doneCount > 0 && doneCount < stepCount && (
             <span class="badge badge-warn num">
-              В процессе · {doneCount}/{stepCount}
+              Готовим · {doneCount} из {stepCount}
             </span>
           )}
           {doneCount === stepCount && <span class="badge badge-done">Готово</span>}
           <span class="faint num plan-card-time">
             {p.start && `старт в ${p.start} · `}
-            {formatDuration(p.duration.total)}
             {times
-              ? ` · активно: ${times.map((t) => `${t.role.name} ${formatDuration(t.active)}`).join(', ')}`
-              : `, активно ${formatDuration(p.duration.active)}`}
+              ? `активно: ${times.map((t) => `${t.role.name} ${formatDuration(t.active)}`).join(', ')}`
+              : `активно ${formatDuration(p.duration.active)}`}
           </span>
         </div>
         <h2 class="display plan-card-title">{p.title}</h2>
@@ -80,15 +82,15 @@ function PlanCard({ plan: p }: { plan: CookPlan }) {
           ))}
         </div>
         <p class="faint plan-card-foot num">
-          {days > 0 && `${countLabel(days, ['день', 'дня', 'дней'])} · `}
+          {days > 0 && `${countLabel(days, DAY_FORMS)} · `}
           {p.cost && (
-            <span title={p.cost.note}>
+            <>
               ≈ {formatMoney(p.cost.amount, p.cost.currency)} в {p.cost.store}
-              {days > 0 && `, ${formatMoney(p.cost.amount / days, p.cost.currency)} в день`} ·{' '}
-            </span>
+              {days > 0 && `, ${formatMoney(p.cost.amount / days, p.cost.currency)} в день`}
+              {p.cost.note && ` (${p.cost.note})`} ·{' '}
+            </>
           )}
-          {countLabel(totalPortions(p), ['порция', 'порции', 'порций'])} · {countLabel(p.steps.length, ['шаг', 'шага', 'шагов'])} ·{' '}
-          {p.conditions.cooks === 1 ? 'готовит 1 человек' : `готовят ${p.conditions.cooks}`}
+          {countLabel(totalPortions(p), PORTION_FORMS)} · {countLabel(p.steps.length, STEP_FORMS)} · {cooksLabel(p.conditions.cooks)}
         </p>
       </div>
     </Link>

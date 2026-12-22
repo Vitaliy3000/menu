@@ -237,7 +237,8 @@
   gap: 16px;
 }
 
-.formula-pan {
+.formula-pan,
+.formula-hint {
   margin-top: -8px;
   font-size: 0.88rem;
 }
