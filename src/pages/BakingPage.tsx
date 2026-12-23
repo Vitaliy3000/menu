@@ -58,7 +58,7 @@ export function BakingPage() {
         )}
         <p class="faint bake-more">
           Сладкая выпечка по обычным рецептам — эклеры, маффины, шарлотка, круассаны и бриошь попроще — в{' '}
-          <Link to="/?cat=baking">рецептах</Link>. Здесь — по точным формулам.
+          <Link to="/?cat=baking">рецептах</Link>.
         </p>
       </section>
 
