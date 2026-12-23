@@ -17,8 +17,7 @@ export function CollectionsPage() {
         <PlanKinds current="collections" />
         <p class="lead">
           {typograph(
-            'Проверенные меню на месяц для двоих: блюда, порции, витамины, магазины и заказы. Цены обычные, запасы не учтены — ' +
-              'перед готовкой подборку подгоняют под акции и остатки и превращают в техкарту на конкретные даты.',
+            'Меню на месяц для двоих: блюда, порции, витамины, магазины и заказы. Цены — без акций; что уже есть дома, из заказов не вычтено.',
           )}
         </p>
       </header>
@@ -63,8 +62,8 @@ function CollectionCard({ collection: c }: { collection: Collection }) {
         <h2 class="display plan-card-title">{c.title}</h2>
         <p class="plan-card-summary">{c.summary}</p>
         <p class="faint plan-card-foot num">
-          Съедим на {formatMoney(c.budget.used, 'EUR')} из бюджета {formatMoney(c.budget.limit, 'EUR')} · заплатим{' '}
-          {formatMoney(c.budget.pay, 'EUR')} за целые упаковки · активно {formatDuration(minutes)} из {c.time.limitHours}&nbsp;ч ·{' '}
+          Съедим на {formatMoney(c.budget.used, 'EUR')} · заплатим{' '}
+          {formatMoney(c.budget.pay, 'EUR')} за целые упаковки · активно {formatDuration(minutes)} ·{' '}
           {countLabel(c.orders.month.length + c.orders.weekly.length, ['заказ', 'заказа', 'заказов'])}
         </p>
       </div>

@@ -202,7 +202,7 @@ function FoodsPanel(props: { entries: FoodEntry[]; filters: FoodFilters; update:
 
       <fieldset class="filter-group">
         <legend class="eyebrow">Показать не ниже</legend>
-        <p class="faint filter-hint">{typograph('Нажмите полосу — останутся позиции с этой оценкой и выше. Оценки — с шагом 5.')}</p>
+        <p class="faint filter-hint">{typograph('Нажмите полосу — останутся позиции с этой оценкой и выше.')}</p>
         <ul class="score-scale">
           {counts.map(({ band, count }) => (
             <li key={band.min}>
@@ -290,13 +290,13 @@ function FoodRow(props: { food: Food; group: string | null; scale: FoodScale; so
 function FoodDetails({ food: f, sources }: { food: Food; sources: Map<string, FoodSource> }) {
   return (
     <dl class="food-details">
-      <dt>Вкус</dt>
+      <dt>Вкус, из 10</dt>
       <dd>
         <Levels levels={ranked(f.taste, TASTES)} />
       </dd>
       {f.aroma && (
         <>
-          <dt>Аромат</dt>
+          <dt>Аромат, из 10</dt>
           <dd>
             <Levels levels={ranked(f.aroma, AROMA_NOTES)} />
           </dd>
@@ -320,7 +320,7 @@ function FoodDetails({ food: f, sources }: { food: Food; sources: Map<string, Fo
       <dd>{f.losses}</dd>
       {f.recovery && (
         <>
-          <dt>Как восстановить</dt>
+          <dt>Можно ли восстановить</dt>
           <dd>{f.recovery}</dd>
         </>
       )}

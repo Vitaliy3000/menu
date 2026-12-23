@@ -2,18 +2,6 @@
 /* Справочник кухни                                                    */
 /* ------------------------------------------------------------------ */
 
-.kitchen-draft {
-  max-width: 62ch;
-  margin-top: 4px;
-}
-
-.kitchen-draft code {
-  font-size: 0.9em;
-  padding: 1px 5px;
-  border-radius: 5px;
-  background: color-mix(in oklab, var(--info) 12%, transparent);
-}
-
 .kitchen-section {
   margin-top: clamp(28px, 4vw, 48px);
 }
@@ -213,20 +201,11 @@
   font-weight: 600;
 }
 
-.storage-free {
-  display: grid;
-  gap: 2px;
-  padding: 10px 12px;
-  border-radius: var(--radius-m);
-  background: var(--surface-2);
-  font-size: 0.93rem;
-}
-
 .storage-note {
   font-size: 0.9rem;
 }
 
-/* Излишки */
+/* Запасы */
 .surplus-lead {
   max-width: 62ch;
   margin-bottom: 14px;

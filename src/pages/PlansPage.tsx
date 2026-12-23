@@ -16,8 +16,8 @@ export function PlansPage() {
         <PlanKinds current="plans" />
         <p class="lead">
           {typograph(
-            'Техкарта — пошаговый план одного дня готовки на неделю вперёд: что купить, чем готовить, что делать по минутам, ' +
-              'как разложить по контейнерам и что есть в следующие дни. Составляется под конкретные даты, акции и запасы. ' +
+            'Техкарта — пошаговый план одного дня готовки на неделю-две вперёд: что купить, чем готовить, что делать по минутам, ' +
+              'как разложить по контейнерам и что есть в следующие дни. ' +
               'Открывайте прямо на кухне: отметки и таймеры сохраняются на этом телефоне, у второго повара — свои.',
           )}
         </p>
@@ -86,8 +86,7 @@ function PlanCard({ plan: p }: { plan: CookPlan }) {
           {p.cost && (
             <>
               ≈ {formatMoney(p.cost.amount, p.cost.currency)} в {p.cost.store}
-              {days > 0 && `, ${formatMoney(p.cost.amount / days, p.cost.currency)} в день`}
-              {p.cost.note && ` (${p.cost.note})`} ·{' '}
+              {days > 0 && `, ${formatMoney(p.cost.amount / days, p.cost.currency)} в день`} ·{' '}
             </>
           )}
           {countLabel(totalPortions(p), PORTION_FORMS)} · {countLabel(p.steps.length, STEP_FORMS)} · {cooksLabel(p.conditions.cooks)}

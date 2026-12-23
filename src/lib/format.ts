@@ -46,6 +46,7 @@ export function typograph(text: string): string {
   return text
     .replace(/(\d) (?=[а-яё°%×])/giu, '$1\u00a0')
     .replace(/(^|\s)д\. (?=\d)/gu, '$1д.\u00a0')
+    .replace(/([≈÷]) (?=\d)/g, '$1\u00a0')
     .replace(/ (—|–) /g, '\u00a0$1 ')
     .replace(/(^|\s)(в|и|с|к|о|у|на|не|по|до|за|из|от|без) /giu, '$1$2\u00a0');
 }

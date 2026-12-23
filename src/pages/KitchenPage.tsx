@@ -1,4 +1,3 @@
-import { Info } from 'lucide-preact';
 import { SectionNav } from '../components/SectionNav.tsx';
 import { kitchen } from '../data/index.ts';
 import { typograph } from '../lib/format.ts';
@@ -12,11 +11,10 @@ export function KitchenPage() {
   const k = kitchen;
   const sections = [
     { id: 'people', label: 'Кто что не ест' },
-    ...(k.planRules?.length ? [{ id: 'rules', label: 'Правила техкарт' }] : []),
     ...(k.products ? [{ id: 'products', label: 'Продукты и марки' }] : []),
     { id: 'equipment', label: 'Оборудование' },
     { id: 'storage', label: 'Хранение' },
-    ...(k.surplus?.length ? [{ id: 'surplus', label: 'Излишки' }] : []),
+    ...(k.surplus?.length ? [{ id: 'surplus', label: 'Запасы' }] : []),
   ];
 
   return (
@@ -25,19 +23,9 @@ export function KitchenPage() {
         <h1 class="display h1">Кухня</h1>
         <p class="lead">
           {typograph(
-            'Справочник для техкарт: кто что не ест, по каким правилам составляем, какие продукты и марки берём, ' +
-              'чем готовим, куда убираем и что из запасов пора израсходовать. Всё это учитывается при составлении каждой техкарты.',
+            'Кто что не ест, какие продукты и марки берём, чем готовим, где храним и что из запасов пора израсходовать.',
           )}
         </p>
-        {k.draft && (
-          <div class="callout callout-info kitchen-draft">
-            <Info aria-hidden="true" />
-            <span>
-              <strong>Черновик.</strong> Пока здесь данные-пример — замените их в <code>data/kitchen.json</code> и уберите
-              <code>"draft": true</code>.
-            </span>
-          </div>
-        )}
       </header>
 
       <SectionNav label="Разделы справочника" sections={sections} always />
@@ -50,24 +38,6 @@ export function KitchenPage() {
           ))}
         </div>
       </section>
-
-      {k.planRules && k.planRules.length > 0 && (
-        <section id="rules" class="kitchen-section">
-          <h2 class="display h2 section-heading">Правила техкарт</h2>
-          <div class="rules-grid">
-            {k.planRules.map((group) => (
-              <article key={group.title} class="card card-pad rules-card">
-                <h3 class="info-title">{group.title}</h3>
-                <ul class="bullets">
-                  {group.rules.map((rule) => (
-                    <li key={rule}>{rule}</li>
-                  ))}
-                </ul>
-              </article>
-            ))}
-          </div>
-        </section>
-      )}
 
       {k.products && <ProductsSection guide={k.products} />}
 
@@ -115,12 +85,6 @@ export function KitchenPage() {
                 </span>
                 <h3 class="display h3">{s.name}</h3>
                 {s.capacity && <p class="storage-capacity">{s.capacity}</p>}
-                {s.free && (
-                  <p class="storage-free">
-                    <span class="eyebrow">Свободно</span>
-                    {s.free}
-                  </p>
-                )}
                 {s.note && <p class="muted storage-note">{s.note}</p>}
               </article>
             );
@@ -130,8 +94,8 @@ export function KitchenPage() {
 
       {k.surplus && k.surplus.length > 0 && (
         <section id="surplus" class="kitchen-section">
-          <h2 class="display h2 section-heading">Излишки</h2>
-          <p class="muted surplus-lead">Уже есть дома — желательно включить в меню следующих техкарт и не закупать заново.</p>
+          <h2 class="display h2 section-heading">Запасы</h2>
+          <p class="muted surplus-lead">Уже есть дома: расходуем в первую очередь и не покупаем заново.</p>
           <article class="card card-pad surplus-card">
             <ul class="line-list">
               {k.surplus.map((s) => (

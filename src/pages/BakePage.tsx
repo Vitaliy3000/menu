@@ -1,4 +1,4 @@
-import { ChevronLeft, CircleCheck, Clock, ListChecks, Minus, Plus, Scale, Sandwich, Lightbulb, UtensilsCrossed } from 'lucide-preact';
+import { ChevronLeft, CircleCheck, Clock, ListChecks, Minus, Plus, Scale, Sandwich, Lightbulb } from 'lucide-preact';
 import { useState } from 'preact/hooks';
 import { BakePlate } from '../components/BakePlate.tsx';
 import { BakeToppings } from '../components/BakeToppings.tsx';
@@ -133,7 +133,7 @@ export function BakePage({ bake: b }: { bake: Bake }) {
           ...(b.troubleshooting?.length ? [{ id: 'troubles', label: 'Если не вышло' }] : []),
           ...(b.tips?.length ? [{ id: 'tips', label: 'Советы' }] : []),
           ...(b.variations ? [{ id: 'variations', label: b.variations.title }] : []),
-          ...(b.serving ? [{ id: 'serving', label: 'Подача' }] : []),
+          ...(b.serving ? [{ id: 'serving', label: 'Подача и хранение' }] : []),
         ]}
       />
 
@@ -197,7 +197,7 @@ export function BakePage({ bake: b }: { bake: Bake }) {
 
       {b.troubleshooting && b.troubleshooting.length > 0 && (
         <section id="troubles" class="section">
-          <h2 class="display h2 section-heading">Если что-то пошло не так</h2>
+          <h2 class="display h2 section-heading">Если не вышло</h2>
           <dl class="trouble-list">
             {b.troubleshooting.map((t) => (
               <div key={t.problem} class="card card-pad trouble">
@@ -239,12 +239,8 @@ export function BakePage({ bake: b }: { bake: Bake }) {
 
       {b.serving && (
         <section id="serving" class="section">
-          <h2 class="display h2 section-heading">Подача</h2>
+          <h2 class="display h2 section-heading">Подача и хранение</h2>
           <div class="card card-pad info-card bake-serving">
-            <h3 class="info-title">
-              <UtensilsCrossed aria-hidden="true" />
-              Как есть
-            </h3>
             <p class="muted">{b.serving}</p>
           </div>
         </section>

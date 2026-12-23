@@ -4,7 +4,7 @@ import type { AvoidLevel, StorageKind } from '../types/kitchen.gen.ts';
 
 export const AVOID_LEVELS: Record<AvoidLevel, { label: string; hint: string }> = {
   allergy: { label: 'Аллергия', hint: 'нельзя даже следов' },
-  never: { label: 'Не ест', hint: 'не использовать' },
+  never: { label: 'Не ест', hint: 'не готовим' },
   dislike: { label: 'Не любит', hint: 'лучше обойтись или подать отдельно' },
 };
 
