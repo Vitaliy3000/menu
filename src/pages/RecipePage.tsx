@@ -284,7 +284,10 @@ export function RecipePage({ recipe: r }: { recipe: Recipe }) {
                   <dt>Как разморозить</dt>
                   <dd>{r.freezing.thawing}</dd>
                 </dl>
-                <p class="faint info-foot">Оттаявшее съешьте за сутки и повторно не замораживайте. Размороженное в микроволновке разогрейте сразу.</p>
+                <p class="faint info-foot">
+                  Оттаявшее съешьте за сутки и повторно не замораживайте.
+                  {r.reheating.methods.length > 0 && ' Размороженное в микроволновке разогрейте сразу.'}
+                </p>
               </>
             ) : (
               <>
@@ -479,7 +482,10 @@ function StorageSummary({ recipe: r }: { recipe: Recipe }) {
       </dl>
       {note && <p class="muted info-foot">{note}</p>}
       {fridgeDays !== undefined && fridgeDays > 0 && (
-        <p class="faint info-foot">Уберите в холодильник не позже чем через 2 часа после готовки.</p>
+        <p class="faint info-foot">
+          Уберите в холодильник не позже чем через 2 часа после готовки, блюда с рисом — через час. Горячее разложите
+          слоем до 5 см: так оно остынет быстрее.
+        </p>
       )}
     </>
   );

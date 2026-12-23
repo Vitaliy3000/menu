@@ -2,7 +2,7 @@
   "$schema": "../../schemas/recipe.schema.json",
   "id": "rice",
   "title": "Рис",
-  "description": "Базовый рассыпчатый рис на гарнир: 15 минут под крышкой на минимальном огне и 5–10 минут отдыха.",
+  "description": "Рассыпчатый рис на гарнир.",
   "category": "side",
   "cuisine": "домашняя",
   "diet": ["vegetarian", "vegan", "gluten-free", "dairy-free"],
@@ -55,7 +55,6 @@
     }
   ],
   "tips": [
-    "Пропорция подходит для любого количества: на 300 г риса — 600 г воды."
   ],
   "seasonality": {
     "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]

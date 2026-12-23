@@ -2,14 +2,14 @@
   "$schema": "../../schemas/recipe.schema.json",
   "id": "borsch",
   "title": "Борщ",
-  "description": "Борщ на говяжьем бульоне со свёклой, капустой и картофелем — около 2 литров. Зажарка с кетчупом, а кислинка — от лимона или уксуса.",
+  "description": "Борщ на говяжьем бульоне со свёклой, капустой и картофелем. В зажарке — кетчуп, кислинку даёт лимонный сок или уксус.",
   "category": "soup",
   "cuisine": "украинская",
-  "tags": ["на неделю", "на заморозку"],
+  "tags": ["на неделю"],
   "difficulty": "medium",
   "servings": {
     "count": 5,
-    "yield": "≈ 2 л"
+    "yield": "≈ 2,5 л"
   },
   "time": {
     "active": 40,
@@ -37,7 +37,7 @@
       "items": [
         { "name": "Репчатый лук", "amount": 1, "unit": "pcs" },
         { "name": "Морковь", "amount": 1, "unit": "pcs" },
-        { "name": "Свёкла", "amount": 1, "amountMax": 2, "unit": "pcs", "note": "сырая (rode biet); отварить заранее, ≈ 1 час" },
+        { "name": "Свёкла", "amount": 1, "amountMax": 2, "unit": "pcs", "note": "сырая (rode biet)" },
         { "name": "Подсолнечное масло", "amount": 2, "unit": "tbsp" },
         { "name": "Кетчуп", "amount": 2, "unit": "tbsp" },
         { "name": "Сахар", "amount": 1, "unit": "pinch" },
@@ -124,8 +124,7 @@
   },
   "storage": {
     "fridgeDays": 3,
-    "container": "Контейнеры по 0,5–1 л с крышкой",
-    "note": "Разлейте по контейнерам слоем до 5 см и уберите в холодильник тёплым."
+    "container": "Контейнеры по 0,5–1 л с крышкой"
   },
   "freezing": {
     "suitable": true,

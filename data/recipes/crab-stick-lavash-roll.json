@@ -6,7 +6,8 @@
   "category": "snack",
   "cuisine": "русская",
   "diet": ["pescatarian"],
-  "tags": ["для гостей", "праздник", "не проверен"],
+  "tags": ["для гостей", "праздник"],
+  "untested": true,
   "difficulty": "medium",
   "servings": {
     "count": 6
@@ -26,7 +27,7 @@
   "ingredients": [
     {
       "items": [
-        { "name": "Тонкий лаваш", "amount": 180, "unit": "g", "note": "3 листа; армянский (русские магазины) или турецкая yufka" },
+        { "name": "Тонкий лаваш", "amount": 180, "unit": "g", "note": "3 листа; готовый (lavaş), не сырые листы yufka для бёрека" },
         { "name": "Крабовые палочки", "amount": 200, "amountMax": 220, "unit": "g" },
         { "name": "Свежие огурцы", "amount": 200, "amountMax": 250, "unit": "g" },
         { "name": "Укроп", "amount": 15, "amountMax": 25, "unit": "g" },

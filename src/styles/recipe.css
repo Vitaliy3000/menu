@@ -259,7 +259,7 @@
 .ingredient {
   width: 100%;
   display: grid;
-  grid-template-columns: auto 84px minmax(0, 1fr);
+  grid-template-columns: auto 100px minmax(0, 1fr);
   gap: 12px;
   align-items: start;
   padding: 9px 4px;
@@ -531,6 +531,12 @@ li:last-child > .ingredient {
 
 .step-table td:last-child {
   color: var(--ink-2);
+}
+
+@media (max-width: 719px) {
+  .step-table td:not(:last-child) {
+    white-space: normal;
+  }
 }
 
 .step-table tr:last-child td {

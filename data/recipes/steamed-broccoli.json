@@ -2,11 +2,12 @@
   "$schema": "../../schemas/recipe.schema.json",
   "id": "steamed-broccoli",
   "title": "Брокколи на пару",
-  "description": "Брокколи на пару за 5 минут — ярко-зелёная и хрустящая, с чесночным сливочным маслом и лимоном. Самый быстрый овощной гарнир к мясу, рыбе и пасте.",
+  "description": "Ярко-зелёная, чуть хрустящая брокколи с чесночным сливочным маслом и лимоном. Гарнир к мясу, рыбе и пасте.",
   "category": "side",
   "cuisine": "домашняя",
   "diet": ["vegetarian", "gluten-free"],
-  "tags": ["быстро", "не проверен"],
+  "tags": [],
+  "untested": true,
   "difficulty": "easy",
   "servings": {
     "count": 2

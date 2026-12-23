@@ -6,7 +6,8 @@
   "category": "salad",
   "cuisine": "итальянская",
   "diet": ["vegetarian", "vegan", "dairy-free"],
-  "tags": ["для гостей", "духовка", "не проверен"],
+  "tags": ["для гостей", "духовка"],
+  "untested": true,
   "difficulty": "easy",
   "servings": {
     "count": 4
@@ -111,7 +112,7 @@
   },
   "storage": {
     "fridgeDays": 0,
-    "note": "Лучше съешьте сразу: хлеб размокает. Подсушенный хлеб храните отдельно в пакете до 2 дней."
+    "note": "Подсушенный хлеб храните отдельно в пакете до 2 дней."
   },
   "freezing": {
     "suitable": false,

@@ -6,7 +6,7 @@
   "category": "breakfast",
   "cuisine": "русская",
   "diet": ["vegetarian"],
-  "tags": ["духовка", "на заморозку"],
+  "tags": ["духовка"],
   "difficulty": "medium",
   "servings": {
     "count": 4
@@ -26,7 +26,7 @@
     {
       "title": "Запеканка",
       "items": [
-        { "name": "Творог", "amount": 300, "unit": "g", "note": "twaróg tłusty (польские магазины) или volle kwark не AH, откинутый на ночь" },
+        { "name": "Творог", "amount": 300, "unit": "g", "note": "twaróg tłusty или volle kwark (не AH); с вечера откинуть на сито с марлей" },
         { "name": "Манка", "amount": 4, "unit": "tbsp", "note": "griesmeel" },
         { "name": "Сметана", "amount": 100, "unit": "g", "note": "zure room или своя — см. «Сметана на су-виде»" },
         { "name": "Сахар", "amount": 4, "unit": "tbsp" },

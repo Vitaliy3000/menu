@@ -237,10 +237,10 @@
 }
 
 .surplus-card li {
-  grid-template-columns: 1fr auto;
+  grid-template-columns: 1fr minmax(0, auto);
 }
 
 .surplus-amount {
   color: var(--ink-2);
-  white-space: nowrap;
+  text-align: right;
 }

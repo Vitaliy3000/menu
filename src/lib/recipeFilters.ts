@@ -32,9 +32,6 @@ export const FLAGS: FlagDef[] = [
   { id: 'light', label: () => 'До 400 ккал', test: (r) => r.nutrition.kcal <= 400 },
 ];
 
-/** Теги, которые повторяют быстрые фильтры «До 30 минут» и «Можно заморозить», — в группе «Теги» их нет. */
-export const FLAG_TAGS = new Set(['быстро', 'на заморозку']);
-
 export const SORTS: Record<SortId, string> = {
   title: 'По названию',
   time: 'Сначала быстрые',

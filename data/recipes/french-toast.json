@@ -6,7 +6,8 @@
   "category": "breakfast",
   "cuisine": "французская",
   "diet": ["vegetarian"],
-  "tags": ["быстро", "одна сковорода", "детям", "не проверен"],
+  "tags": ["одна сковорода", "детям"],
+  "untested": true,
   "difficulty": "easy",
   "servings": {
     "count": 2,

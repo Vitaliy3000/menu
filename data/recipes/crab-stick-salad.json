@@ -2,11 +2,12 @@
   "$schema": "../../schemas/recipe.schema.json",
   "id": "crab-stick-salad",
   "title": "Салат с крабовыми палочками",
-  "description": "Простой салат из крабовых палочек, кукурузы, варёных яиц и огурцов с майонезом. Собирается за четверть часа, если яйца уже сварены.",
+  "description": "Простой салат из крабовых палочек, кукурузы, варёных яиц и огурцов с майонезом.",
   "category": "salad",
   "cuisine": "русская",
   "diet": ["pescatarian"],
-  "tags": ["быстро", "праздник", "не проверен"],
+  "tags": ["праздник"],
+  "untested": true,
   "difficulty": "easy",
   "servings": {
     "count": 4
@@ -28,7 +29,7 @@
     {
       "items": [
         { "name": "Крабовые палочки", "amount": 200, "unit": "g" },
-        { "name": "Консервированная кукуруза", "amount": 1, "unit": "can", "note": "≈ 140 г без жидкости; не AH: Hak, Bonduelle" },
+        { "name": "Консервированная кукуруза", "amount": 1, "unit": "can", "note": "≈ 140 г без жидкости; Hak или Bonduelle, не AH" },
         { "name": "Варёные яйца", "amount": 3, "unit": "pcs", "note": "вкрутую, остывшие" },
         { "name": "Свежие огурцы", "amount": 2, "unit": "pcs", "note": "≈ 300 г" },
         { "name": "Майонез", "amount": 100, "unit": "g" }

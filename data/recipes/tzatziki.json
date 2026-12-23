@@ -6,7 +6,8 @@
   "category": "sauce",
   "cuisine": "греческая",
   "diet": ["vegetarian", "gluten-free"],
-  "tags": ["без варки", "не проверен"],
+  "tags": ["без варки"],
+  "untested": true,
   "difficulty": "easy",
   "servings": {
     "count": 4
@@ -54,8 +55,7 @@
     }
   ],
   "seasonality": {
-    "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    "note": "Летом, с грунтовыми огурцами и свежей зеленью, соус ароматнее."
+    "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
   },
   "storage": {
     "fridgeDays": 3,

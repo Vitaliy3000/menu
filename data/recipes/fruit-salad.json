@@ -6,7 +6,7 @@
   "category": "breakfast",
   "cuisine": "домашняя",
   "diet": ["vegetarian", "vegan", "gluten-free", "dairy-free"],
-  "tags": ["быстро", "без варки", "детям"],
+  "tags": ["без варки", "детям"],
   "difficulty": "easy",
   "servings": {
     "count": 2

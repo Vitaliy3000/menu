@@ -6,7 +6,7 @@
   "category": "drink",
   "cuisine": "карибская",
   "diet": ["vegan", "gluten-free", "dairy-free"],
-  "tags": ["быстро", "без варки"],
+  "tags": ["без варки"],
   "difficulty": "easy",
   "servings": {
     "count": 1

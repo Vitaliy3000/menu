@@ -12,7 +12,6 @@ import { peekProgress } from '../lib/progress.ts';
 import {
   applyFilters,
   extraFilterCount,
-  FLAG_TAGS,
   FLAGS,
   filtersToQuery,
   isSeasonal,
@@ -182,7 +181,7 @@ function FilterPanel(props: { filters: RecipeFilters; update: (p: Partial<Recipe
   const diets = (Object.keys(DIETS) as Diet[]).filter((d) => recipes.some((r) => r.diet?.includes(d)));
   const tags = useMemo(() => {
     const counts = new Map<string, number>();
-    for (const r of recipes) for (const t of r.tags) if (!FLAG_TAGS.has(t)) counts.set(t, (counts.get(t) ?? 0) + 1);
+    for (const r of recipes) for (const t of r.tags) counts.set(t, (counts.get(t) ?? 0) + 1);
     return [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'ru'));
   }, []);
 
