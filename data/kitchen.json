@@ -288,7 +288,7 @@
     { "id": "springform-245", "name": "Большая разъёмная форма", "kind": "cookware", "spec": "Ø 24,5 см" },
     { "id": "springform-175", "name": "Маленькая разъёмная форма", "kind": "cookware", "spec": "Ø 17,5 см" },
     { "id": "square-pan", "name": "Квадратная форма для выпечки", "kind": "cookware", "spec": "20 × 20 см" },
-    { "id": "loaf-pan", "name": "Форма для хлеба и кекса", "kind": "cookware", "spec": "21 × 10 см" },
+    { "id": "loaf-pan", "name": "Форма для хлеба и кекса", "kind": "cookware", "spec": "21 × 10 см по верху", "note": "Книзу немного сужается" },
     { "id": "pullman", "name": "Форма Pullman для хлеба", "kind": "cookware", "spec": "2,36 л, с крышкой" },
     { "id": "muffin-mold", "name": "Силиконовая форма для маффинов", "kind": "cookware", "spec": "На 6 штук" },
     { "id": "clay-pots", "name": "Керамический горшочек", "kind": "cookware", "count": 3, "spec": "2 с крышкой, 1 без" },
