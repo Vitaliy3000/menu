@@ -19,6 +19,7 @@ import { MacroBar } from '../components/MacroBar.tsx';
 import { MonthStrip } from '../components/MonthStrip.tsx';
 import { imageSrc, Plate } from '../components/Plate.tsx';
 import { SectionNav } from '../components/SectionNav.tsx';
+import { SourceLink } from '../components/SourceLink.tsx';
 import { ResetMarksButton, Steps } from '../components/Steps.tsx';
 import { VariantTabs } from '../components/VariantTabs.tsx';
 import { WakeLockToggle } from '../components/WakeLockToggle.tsx';
@@ -338,13 +339,7 @@ export function RecipePage({ recipe: r }: { recipe: Recipe }) {
       {r.source && (
         <p class="faint recipe-source">
           Источник:{' '}
-          {r.source.url ? (
-            <a href={r.source.url} target="_blank" rel="noreferrer">
-              {r.source.name}
-            </a>
-          ) : (
-            r.source.name
-          )}
+          <SourceLink source={r.source} />
         </p>
       )}
     </article>

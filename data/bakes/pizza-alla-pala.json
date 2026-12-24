@@ -204,6 +204,23 @@
       "id": "mortadella",
       "name": "Мортаделла",
       "note": "Pizza e mortazza: белая основа, а мортаделла, страчателла и фисташки ложатся на горячую пиццу после печи. Страчателла и фисташки — современная добавка.",
+      "photos": [
+        {
+          "src": "https://www.pizzaontheroad.eu/wp-content/uploads/2022/02/206245688_2885277818388738_722628866405069355_n.jpg",
+          "alt": "Противень пиццы alla pala под стеклом прилавка: куски с мортаделлой и куски со страчателлой и песто",
+          "source": { "name": "Antico Forno Roscioli", "url": "https://www.pizzaontheroad.eu/50-candeline-per-lantico-forno-roscioli/" }
+        },
+        {
+          "src": "https://www.valentinastravelguide.com/wp-content/uploads/2024/11/Antico-forno-roscioli-in-Rome-12-768x461.jpg",
+          "alt": "Пицца alla pala с мортаделлой на прилавке под стеклом",
+          "source": { "name": "Antico Forno Roscioli", "url": "https://www.valentinastravelguide.com/street-food-rome/" }
+        },
+        {
+          "src": "https://www.alfaforni.com/wp-content/uploads/2021/06/pizza-alla-pala-con-i-forni-alfa.png",
+          "alt": "Пицца alla pala с мортаделлой и фисташками на лопате",
+          "source": { "name": "Alfa Forni", "url": "https://www.alfaforni.com/it/recipe/impasto-pizza-alla-pala/" }
+        }
+      ],
       "ingredients": [
         { "name": "Оливковое масло", "note": "1 ч. л., до печи" },
         { "name": "Крупная соль", "note": "щепотка" },
@@ -234,6 +251,33 @@
       "id": "margherita",
       "name": "Маргарита",
       "note": "Пассата — до печи, моцарелла — на второй заход, базилик — на решётке.",
+      "photos": [
+        {
+          "src": "https://fornomonteforte.com/wp-content/uploads/2022/01/pizza-margherita-al-taglio.jpg",
+          "alt": "Кусок маргариты крупным планом: томаты, моцарелла и листья базилика",
+          "source": { "name": "Forno Monteforte", "url": "https://fornomonteforte.com/" }
+        },
+        {
+          "src": "https://images.dissapore.com/wp-content/uploads/2022/04/Casa-Manco-Roma-.jpeg",
+          "alt": "Несколько пицц alla pala с разными начинками на деревянном прилавке",
+          "source": { "name": "CasaManco", "url": "https://www.dissapore.com/pizzerie/casamanco-a-roma-due-recensioni-al-prezzo-di-una-per-la-pizza-che-lievita-100-ore/" }
+        },
+        {
+          "src": "https://www.lucianopignataro.it/wp-content/uploads/2019/05/Il-bancone-di-Pizza-Chef-Roma.jpg",
+          "alt": "Прилавок с пиццами alla pala, на переднем плане маргарита",
+          "source": { "name": "Pizza Chef, Рим", "url": "https://www.lucianopignataro.it/" }
+        },
+        {
+          "src": "https://staticcookist.akamaized.net/wp-content/uploads/sites/21/2025/04/roscioli-migliori-pizze-romane.jpg",
+          "alt": "Длинные пиццы alla pala на прилавке, среди них маргарита",
+          "source": { "name": "Antico Forno Roscioli", "url": "https://www.cookist.it/migliori-pizze-al-taglio-di-roma-dove-assaggiare-le-piu-golose-della-capitale/" }
+        },
+        {
+          "src": "https://menu.pizzeriaivesuviani.it/wp-content/uploads/2026/05/paladiavola.webp",
+          "alt": "Пицца alla pala с томатами, моцареллой и базиликом на деревянной доске",
+          "source": { "name": "I Vesuviani", "url": "https://menu.pizzeriaivesuviani.it/pizza-in-pala/" }
+        }
+      ],
       "ingredients": [
         { "name": "Пассата", "grams": 60, "gramsMax": 70 },
         { "name": "Соль", "note": "щепотка, в пассату" },
@@ -269,6 +313,18 @@
       "id": "amatriciana",
       "name": "Аматричана",
       "note": "Томат, гуанчале и много пекорино. Острота — только от хлопьев чили по желанию.",
+      "photos": [
+        {
+          "src": "https://certo.pizza/wp-content/uploads/2023/01/4-AMATRICIANA.jpg",
+          "alt": "Пицца аматричана: томатный соус, гуанчале и пекорино",
+          "source": { "name": "Certo Pizza", "url": "https://certo.pizza/menu/" }
+        },
+        {
+          "src": "https://www.ditestaedigola.com/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-30-at-08.08.07-1.jpeg",
+          "alt": "Пицца аматричана крупным планом: томатный соус, гуанчале и стружка пекорино",
+          "source": { "name": "Di Testa e di Gola", "url": "https://www.ditestaedigola.com/la-pizza-del-sabato-la-amatriciana-dell-hobo-food-explorer/" }
+        }
+      ],
       "ingredients": [
         { "name": "Пассата", "grams": 60, "gramsMax": 70 },
         { "name": "Гуанчале", "grams": 50, "note": "полосками 5 мм; можно панчетту" },
@@ -309,6 +365,28 @@
       "id": "prosciutto",
       "name": "Прошутто",
       "note": "Prosciutto e rucola: красная основа с моцареллой, ветчина, руккола и пармезан — после печи.",
+      "photos": [
+        {
+          "src": "https://www.scattidigusto.it/wp-content/uploads/2025/05/pizza-in-pala-Forno-Monteforte-a-Roma.jpg",
+          "alt": "Пицца alla pala с прошутто и страчателлой",
+          "source": { "name": "Forno Monteforte", "url": "https://www.scattidigusto.it/migliori-pizzerie-al-taglio-roma" }
+        },
+        {
+          "src": "https://www.travel.gr/wp-content/uploads/2025/09/LAXTARISTH-PIZZA-STO-FORNO-MONTEFORTE-5-1536x1024.jpg",
+          "alt": "Прилавок с пиццами alla pala: с прошутто, красная и белая с анчоусами и оливками",
+          "source": { "name": "Forno Monteforte", "url": "https://www.travel.gr/" }
+        },
+        {
+          "src": "https://associazionepizzaromana.com/wp-content/uploads/2025/04/apr-antico-forno-roscioli-1.jpg",
+          "alt": "Пицца alla pala с прошутто, инжиром и базиликом",
+          "source": { "name": "Antico Forno Roscioli", "url": "https://associazionepizzaromana.com/antico-forno-roscioli/" }
+        },
+        {
+          "src": "https://www.pmq.com/wp-content/uploads/2022/09/IMG_5418-copy-559x620.jpg",
+          "alt": "Пиццы alla pala в руках пекаря: с прошутто и артишоками и с песто и страчателлой",
+          "source": { "name": "Antico Forno Roscioli", "url": "https://www.pmq.com/" }
+        }
+      ],
       "ingredients": [
         { "name": "Пассата", "grams": 60, "gramsMax": 70 },
         { "name": "Соль", "note": "щепотка, в пассату" },
@@ -351,6 +429,23 @@
       "id": "salame",
       "name": "Салями",
       "note": "Красная основа без сыра в печи: неострая салями, холодная страчателла и оливки ложатся на горячую пиццу после печи.",
+      "photos": [
+        {
+          "src": "https://fornomonteforte.com/wp-content/uploads/2019/05/IMG_4608.jpg",
+          "alt": "Пекарь держит пиццу alla pala с салями, белым сыром и оливками",
+          "source": { "name": "Forno Monteforte", "url": "https://fornomonteforte.com/gallery/" }
+        },
+        {
+          "src": "https://www.lucianopignataro.it/wp-content/uploads/2015/11/Squisito.-Diavola.jpg",
+          "alt": "Пекарь снимает с лопаты пиццу alla pala с салями",
+          "source": { "name": "Squisito, Сант-Анастазия", "url": "https://www.lucianopignataro.it/a/pizzeria-squisito-santa-anastasia-pizza-al-taglio/96993/" }
+        },
+        {
+          "src": "https://www.heartpizza.it/utenti/heartpizza_it/uploads/diavola.jpg",
+          "alt": "Пицца с салями и моцареллой на деревянной доске",
+          "source": { "name": "Heart Pizza", "url": "https://www.heartpizza.it/Ordina-online/id:4/" }
+        }
+      ],
       "ingredients": [
         { "name": "Пассата", "grams": 60, "gramsMax": 70 },
         { "name": "Салями милано", "grams": 50, "gramsMax": 60, "note": "неострая, тонкие ломтики; лучше био" },
@@ -386,6 +481,18 @@
       "id": "semi-dried-tomatoes",
       "name": "Вяленые томаты",
       "note": "Красная основа без сыра в печи: холодная страчателла, полувяленые томаты и песто ложатся на горячую пиццу после печи.",
+      "photos": [
+        {
+          "src": "https://www.alfaforni.com/wp-content/uploads/2021/06/pizza-pala-alfa-forni.png",
+          "alt": "Пицца alla pala с вялеными томатами и страчателлой на лопате",
+          "source": { "name": "Alfa Forni", "url": "https://www.alfaforni.com/us/recipe/alla-pala-pizza-dough/" }
+        },
+        {
+          "src": "https://static.gamberorosso.it/2026/03/garage-forno-pizza-alla-pala-829x1024.jpg.webp",
+          "alt": "Пицца alla pala с томатами и страчателлой на доске",
+          "source": { "name": "Garage Forno, Рим", "url": "https://www.gamberorosso.it/notizie/rubriche/miniguide/pizza-alla-pala-roma-forni-istituzioni/" }
+        }
+      ],
       "ingredients": [
         { "name": "Пассата", "grams": 60, "gramsMax": 70 },
         { "name": "Полувяленые томаты в масле", "grams": 60, "note": "вес без масла; semi zongedroogde tomaten" },
@@ -425,6 +532,22 @@
       "id": "melanzane",
       "name": "Баклажаны",
       "note": "Красная основа без моцареллы, запечённые баклажаны и черри — на второй заход, страчателла, базилик и орегано — после печи.",
+      "photos": [
+        {
+          "src": "images/pizza-alla-pala-melanzane.jpg",
+          "alt": "Пицца alla pala с баклажанами, томатами и базиликом на деревянной доске"
+        },
+        {
+          "src": "https://www.magidostur.com/media/ea129084-c96e-8fee-9272-08c5d5b74412/large.webp",
+          "alt": "Пицца с баклажанами, томатами, страчателлой и базиликом крупным планом",
+          "source": { "name": "CasaManco", "url": "https://www.magidostur.com/romanin-en-iyi-5-pizzacisi/" }
+        },
+        {
+          "src": "https://www.pizzaontheroad.eu/wp-content/uploads/2022/02/IMG_9430-scaled.jpg",
+          "alt": "Пицца alla pala с баклажанами, сыром и базиликом на прилавке",
+          "source": { "name": "Antico Forno Roscioli", "url": "https://www.pizzaontheroad.eu/50-candeline-per-lantico-forno-roscioli/" }
+        }
+      ],
       "ingredients": [
         { "name": "Пассата", "grams": 60, "gramsMax": 70 },
         { "name": "Баклажан", "grams": 150, "note": "½ шт.; кубиками 2 см" },
@@ -465,6 +588,23 @@
       "id": "zucchine",
       "name": "Цукини",
       "note": "Белая основа: тёртый цукини — до печи, моцарелла — на второй заход, холодная страчателла — после печи.",
+      "photos": [
+        {
+          "src": "https://casamanco.it/wp-content/uploads/casamanco-pizzeria-testaccio-roma-4.jpg",
+          "alt": "Кусок пиццы с цукини на гриле, страчателлой и анчоусом",
+          "source": { "name": "CasaManco", "url": "https://casamanco.it/" }
+        },
+        {
+          "src": "https://casamanco.it/wp-content/uploads/casamanco-pizza-testaccio-roma-img_20170614.jpg",
+          "alt": "Пицца с тёртым цукини, сыром и кедровыми орехами крупным планом",
+          "source": { "name": "CasaManco", "url": "https://casamanco.it/" }
+        },
+        {
+          "src": "https://casamanco.it/wp-content/uploads/15826774_1233106130099949_6481546859587867836_n.jpg",
+          "alt": "Длинная пицца alla pala с тёртым цукини и сыром",
+          "source": { "name": "CasaManco", "url": "https://casamanco.it/" }
+        }
+      ],
       "ingredients": [
         { "name": "Цукини", "grams": 200, "note": "1 небольшой; натереть на крупной тёрке" },
         { "name": "Соль", "note": "¼ ч. л., в цукини" },
@@ -502,6 +642,18 @@
       "id": "funghi",
       "name": "Грибы",
       "note": "Белая основа: обжаренные шампиньоны, моцарелла и таледжо — на второй заход, петрушка и цедра лимона — после печи.",
+      "photos": [
+        {
+          "src": "https://www.lucianopignataro.it/wp-content/uploads/2016/12/2-Grecco-le-pizze-con-i-funghi-e-con-il-prosciutto.jpg",
+          "alt": "Две пиццы alla pala рядом: с ветчиной и с шампиньонами",
+          "source": { "name": "Grecco, Рим", "url": "https://www.lucianopignataro.it/a/pizza-al-taglio-grecco-a-roma/117051/" }
+        },
+        {
+          "src": "https://menu.pizzeriaivesuviani.it/wp-content/uploads/2026/05/palalpub.webp",
+          "alt": "Пицца alla pala с грибами на деревянной доске",
+          "source": { "name": "I Vesuviani", "url": "https://menu.pizzeriaivesuviani.it/pizza-in-pala/" }
+        }
+      ],
       "ingredients": [
         { "name": "Шампиньоны", "grams": 150, "note": "коричневые (kastanjechampignons); пластинками 5 мм" },
         { "name": "Оливковое масло", "note": "1 ст. л. — для грибов, 1 ч. л. — на тесто" },
@@ -540,44 +692,21 @@
       ]
     },
     {
-      "id": "pear-gorgonzola",
-      "name": "Горгонзола",
-      "note": "Белая основа, сыр и груша — на второй заход, орехи и мёд — после печи.",
-      "ingredients": [
-        { "name": "Оливковое масло", "note": "1 ч. л., до печи" },
-        { "name": "Моцарелла", "grams": 60, "note": "шарик; порвать и обсушить" },
-        { "name": "Горгонзола дольче", "grams": 50, "note": "кусочками" },
-        { "name": "Груша «Конференс»", "grams": 80, "note": "½ груши; спелая, но плотная" },
-        { "name": "Грецкие орехи", "grams": 15, "note": "крупно порубить" },
-        { "name": "Мёд", "optional": true, "note": "1 ч. л." }
-      ],
-      "stages": [
-        {
-          "title": "Заранее",
-          "steps": [
-            {
-              "text": "Моцареллу порвите на кусочки размером с грецкий орех и оставьте в дуршлаге, чтобы стекла влага. Орехи крупно порубите.",
-              "minutes": 60
-            }
-          ]
-        },
-        {
-          "title": "Выпечка",
-          "steps": [
-            { "text": "Перед первым заходом смажьте тесто маслом." },
-            {
-              "text": "Пока печётся основа, нарежьте грушу без сердцевины тонкими дольками. На второй заход разложите моцареллу, горгонзолу и грушу.",
-              "tip": "Грушу режьте в последний момент, иначе она потемнеет."
-            },
-            { "text": "На решётке посыпьте орехами и по желанию полейте мёдом." }
-          ]
-        }
-      ]
-    },
-    {
       "id": "acciughe",
       "name": "Анчоусы и оливки",
       "note": "Красная основа без сыра в печи: холодная страчателла, анчоусы и оливки ложатся на горячую пиццу после печи.",
+      "photos": [
+        {
+          "src": "https://eatingarounditaly.com/wp-content/uploads/2023/03/pizza-pala-1536x1152.jpg",
+          "alt": "Пиццы alla pala с жёлтыми черри, страчателлой и анчоусами на досках",
+          "source": { "name": "Eating Around Italy", "url": "https://eatingarounditaly.com/pizza-in-italy/" }
+        },
+        {
+          "src": "https://www.travel.gr/wp-content/uploads/2025/09/LAXTARISTH-PIZZA-STO-FORNO-MONTEFORTE-5-1536x1024.jpg",
+          "alt": "Прилавок с пиццами alla pala: с прошутто, красная и белая с анчоусами и оливками",
+          "source": { "name": "Forno Monteforte", "url": "https://www.travel.gr/" }
+        }
+      ],
       "ingredients": [
         { "name": "Пассата", "grams": 60, "gramsMax": 70 },
         { "name": "Сушёный орегано", "note": "щепотка, в пассату" },

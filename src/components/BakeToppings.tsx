@@ -1,8 +1,10 @@
 import { formatNumber } from '../lib/format.ts';
 import { useLocation } from '../lib/router.tsx';
 import { useSavedSteps } from '../lib/savedSteps.ts';
-import type { Bake, Topping, ToppingIngredient } from '../types/bake.gen.ts';
+import type { Bake, Photo, Topping, ToppingIngredient } from '../types/bake.gen.ts';
 import { FormulaRow } from './FormulaRow.tsx';
+import { imageSrc } from './Plate.tsx';
+import { SourceLink } from './SourceLink.tsx';
 import { ResetMarksButton, Steps } from './Steps.tsx';
 import { VariationList } from './VariationList.tsx';
 import { VariantTabs } from './VariantTabs.tsx';
@@ -23,8 +25,26 @@ export function BakeToppings({ bakeId, title, toppings }: { bakeId: string; titl
         active={topping.id}
         note={topping.note}
       />
+      {topping.photos && <ToppingPhotos key={topping.id} photos={topping.photos} />}
       <ToppingBody key={topping.id} bakeId={bakeId} title={`${title} · ${topping.name}`} topping={topping} path={path} />
     </section>
+  );
+}
+
+function ToppingPhotos({ photos }: { photos: Photo[] }) {
+  return (
+    <div class="topping-photos">
+      {photos.map((p) => (
+        <figure key={p.src}>
+          <img src={imageSrc(p)} alt={p.alt} loading="lazy" referrerpolicy="no-referrer" />
+          {p.source && (
+            <figcaption class="faint">
+              <SourceLink source={p.source} />
+            </figcaption>
+          )}
+        </figure>
+      ))}
+    </div>
   );
 }
 

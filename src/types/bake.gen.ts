@@ -73,7 +73,7 @@ export interface Bake {
   /**
    * Откуда взята рецептура.
    */
-  sources?: BakeSource[];
+  sources?: BakeSource1[];
 }
 /**
  * This interface was referenced by `Bake`'s JSON-Schema
@@ -310,6 +310,12 @@ export interface Topping {
    */
   note?: string;
   /**
+   * Фото готовой пиццы с этой начинкой.
+   *
+   * @minItems 1
+   */
+  photos?: [Photo, ...Photo[]];
+  /**
    * Продукты на одну пиццу.
    *
    * @minItems 1
@@ -327,6 +333,25 @@ export interface Topping {
    * @minItems 1
    */
   variations?: [Variation, ...Variation[]];
+}
+/**
+ * This interface was referenced by `Bake`'s JSON-Schema
+ * via the `definition` "Photo".
+ */
+export interface Photo {
+  /**
+   * Путь относительно public/ (images/pala.jpg) или абсолютный https-URL.
+   */
+  src: string;
+  alt: string;
+  source?: BakeSource;
+}
+/**
+ * Чьё фото: подпись и ссылка под снимком.
+ */
+export interface BakeSource {
+  name: string;
+  url?: string;
 }
 /**
  * This interface was referenced by `Bake`'s JSON-Schema
@@ -380,7 +405,7 @@ export interface Variations {
  * This interface was referenced by `Bake`'s JSON-Schema
  * via the `definition` "Source".
  */
-export interface BakeSource {
+export interface BakeSource1 {
   name: string;
   url?: string;
 }

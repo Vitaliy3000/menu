@@ -4,6 +4,7 @@ import { BakePlate } from '../components/BakePlate.tsx';
 import { BakeToppings } from '../components/BakeToppings.tsx';
 import { FormulaRow } from '../components/FormulaRow.tsx';
 import { SectionNav } from '../components/SectionNav.tsx';
+import { SourceLink } from '../components/SourceLink.tsx';
 import { ResetMarksButton, Steps } from '../components/Steps.tsx';
 import { VariationList } from '../components/VariationList.tsx';
 import { VariantTabs } from '../components/VariantTabs.tsx';
@@ -246,13 +247,7 @@ export function BakePage({ bake: b }: { bake: Bake }) {
           {b.sources.map((s, i) => (
             <span key={s.name}>
               {i > 0 && ' · '}
-              {s.url ? (
-                <a href={s.url} target="_blank" rel="noreferrer">
-                  {s.name}
-                </a>
-              ) : (
-                s.name
-              )}
+              <SourceLink source={s} />
             </span>
           ))}
         </p>

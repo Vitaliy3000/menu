@@ -414,6 +414,44 @@
   font-size: 0.92rem;
 }
 
+.topping-photos {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+}
+
+.topping-photos figure {
+  flex: none;
+  display: grid;
+  gap: 6px;
+  align-content: start;
+}
+
+.topping-photos img {
+  height: 180px;
+  max-width: none;
+  /* Пока фото не загрузилось, место под него держит 4:3 */
+  aspect-ratio: auto 4 / 3;
+  border-radius: var(--radius-m);
+}
+
+.topping-photos figcaption {
+  /* Подпись не шире своего фото */
+  width: 0;
+  min-width: 100%;
+  font-size: 0.85rem;
+}
+
+.topping-photos a {
+  text-decoration: underline;
+}
+
+@media (min-width: 900px) {
+  .topping-photos img {
+    height: 220px;
+  }
+}
+
 .topping-variations {
   display: grid;
   gap: 14px;
