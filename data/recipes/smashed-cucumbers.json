@@ -6,7 +6,7 @@
   "category": "salad",
   "cuisine": "китайская",
   "diet": ["vegetarian", "vegan", "dairy-free"],
-  "tags": ["без варки"],
+  "tags": ["новогодний", "без варки"],
   "untested": true,
   "difficulty": "easy",
   "servings": {

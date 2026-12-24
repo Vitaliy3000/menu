@@ -6,7 +6,7 @@
   "category": "dessert",
   "cuisine": "русская",
   "diet": ["vegetarian"],
-  "tags": ["праздник", "для гостей", "духовка"],
+  "tags": ["новогодний", "праздник", "для гостей", "духовка"],
   "untested": true,
   "image": {
     "src": "images/medovik.jpg",
