@@ -17,3 +17,4 @@
   - Собранный торт у Smitten Kitchen стоит в холодильнике до 5 дней, в рецепте — 4. Для заморозки в рецептах медовика пишут от 1 до 3 месяцев, взят 1; как ведёт себя крем-фреш после разморозки, не выяснено.
   - Карамельные соты: пропорции свои, не проверены. В рецептах [Tasting Table](https://www.tastingtable.com/1408241/easy-honeycomb-toffee-recipe/) и [SBS](https://www.sbs.com.au/food/recipe/honeycomb-toffee-sponge-toffee/mgtiuf9kc) соды примерно 2–4 % от сахара с мёдом или сиропом, у нас 3 %. Варят до 150–154 °C.
   - Снимок [Tolga Ardic, Pexels](https://www.pexels.com/photo/delicious-honey-cake-with-orange-garnish-28869111/), обрезан. Грецкого ореха с фото в рецепте нет, карамельных сот нет на фото.
+- **Битые огурцы и пакчой.** Не проверены. Заправка огурцов по составу близка к [The Woks of Life](https://thewoksoflife.com/smashed-asian-cucumber-salad/), но без масла чили.
