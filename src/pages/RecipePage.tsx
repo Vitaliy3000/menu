@@ -17,7 +17,7 @@ import {
 import { useState } from 'preact/hooks';
 import { MacroBar } from '../components/MacroBar.tsx';
 import { MonthStrip } from '../components/MonthStrip.tsx';
-import { Plate } from '../components/Plate.tsx';
+import { imageSrc, Plate } from '../components/Plate.tsx';
 import { SectionNav } from '../components/SectionNav.tsx';
 import { ResetMarksButton, Steps } from '../components/Steps.tsx';
 import { VariantTabs } from '../components/VariantTabs.tsx';
@@ -94,9 +94,13 @@ export function RecipePage({ recipe: r }: { recipe: Recipe }) {
             ))}
           </div>
         </div>
-        <div class="recipe-hero-plate" aria-hidden="true">
-          <Plate recipe={r} size={168} />
-        </div>
+        {r.image ? (
+          <img class="recipe-hero-photo" src={imageSrc(r.image)} alt={r.image.alt} />
+        ) : (
+          <div class="recipe-hero-plate" aria-hidden="true">
+            <Plate recipe={r} size={168} />
+          </div>
+        )}
       </header>
 
       {r.batch && (

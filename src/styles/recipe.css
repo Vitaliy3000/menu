@@ -19,6 +19,13 @@
   display: none;
 }
 
+.recipe-hero-photo {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-m);
+}
+
 @media (min-width: 900px) {
   .recipe-hero {
     grid-template-columns: minmax(0, 1fr) auto;
@@ -28,6 +35,10 @@
 
   .recipe-hero-plate {
     display: block;
+  }
+
+  .recipe-hero-photo {
+    width: 400px;
   }
 }
 
