@@ -414,6 +414,12 @@
   font-size: 0.92rem;
 }
 
+.topping-variations {
+  display: grid;
+  gap: 14px;
+  margin-top: 36px;
+}
+
 .bake-serving {
   max-width: 80ch;
   display: grid;

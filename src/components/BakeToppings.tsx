@@ -4,6 +4,7 @@ import { useSavedSteps } from '../lib/savedSteps.ts';
 import type { Bake, Topping, ToppingIngredient } from '../types/bake.gen.ts';
 import { FormulaRow } from './FormulaRow.tsx';
 import { ResetMarksButton, Steps } from './Steps.tsx';
+import { VariationList } from './VariationList.tsx';
 import { VariantTabs } from './VariantTabs.tsx';
 
 /** Начинки табами: граммы на одну пиццу и шаги — что готовить заранее и что класть на каждом заходе в печь. */
@@ -52,6 +53,12 @@ function ToppingBody({ bakeId, title, topping: t, path }: { bakeId: string; titl
           {done.size > 0 && <ResetMarksButton onClick={steps.reset} />}
         </div>
         <Steps groups={t.stages} path={path} title={title} done={done} onToggle={steps.toggle} timerPrefix={`topping-${t.id}:`} />
+        {t.variations && (
+          <div class="topping-variations">
+            <h3 class="display h3">Варианты</h3>
+            <VariationList items={t.variations} />
+          </div>
+        )}
       </div>
     </div>
   );

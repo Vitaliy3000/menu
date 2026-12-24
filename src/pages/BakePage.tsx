@@ -5,6 +5,7 @@ import { BakeToppings } from '../components/BakeToppings.tsx';
 import { FormulaRow } from '../components/FormulaRow.tsx';
 import { SectionNav } from '../components/SectionNav.tsx';
 import { ResetMarksButton, Steps } from '../components/Steps.tsx';
+import { VariationList } from '../components/VariationList.tsx';
 import { VariantTabs } from '../components/VariantTabs.tsx';
 import { WakeLockToggle } from '../components/WakeLockToggle.tsx';
 import { useSavedSteps } from '../lib/savedSteps.ts';
@@ -226,14 +227,7 @@ export function BakePage({ bake: b }: { bake: Bake }) {
       {b.variations && (
         <section id="variations" class="section">
           <h2 class="display h2 section-heading">{b.variations.title}</h2>
-          <ul class="variation-list">
-            {b.variations.items.map((v) => (
-              <li key={v.name} class="card variation">
-                <p class="variation-name">{v.name}</p>
-                {v.text && <p class="muted">{v.text}</p>}
-              </li>
-            ))}
-          </ul>
+          <VariationList items={b.variations.items} />
         </section>
       )}
 

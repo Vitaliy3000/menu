@@ -321,6 +321,12 @@ export interface Topping {
    * @minItems 1
    */
   stages: [BakeStage, ...BakeStage[]];
+  /**
+   * Варианты той же начинки: что заменить или добавить.
+   *
+   * @minItems 1
+   */
+  variations?: [Variation, ...Variation[]];
 }
 /**
  * This interface was referenced by `Bake`'s JSON-Schema
@@ -350,6 +356,14 @@ export interface ToppingIngredient {
 }
 /**
  * This interface was referenced by `Bake`'s JSON-Schema
+ * via the `definition` "Variation".
+ */
+export interface Variation {
+  name: string;
+  text?: string;
+}
+/**
+ * This interface was referenced by `Bake`'s JSON-Schema
  * via the `definition` "Variations".
  */
 export interface Variations {
@@ -360,16 +374,7 @@ export interface Variations {
   /**
    * @minItems 1
    */
-  items: [
-    {
-      name: string;
-      text?: string;
-    },
-    ...{
-      name: string;
-      text?: string;
-    }[]
-  ];
+  items: [Variation, ...Variation[]];
 }
 /**
  * This interface was referenced by `Bake`'s JSON-Schema
