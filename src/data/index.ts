@@ -18,8 +18,8 @@ const recipeModules = import.meta.glob<Recipe>('/data/recipes/*.json', { eager: 
 const planModules = import.meta.glob<CookPlan>('/data/plans/*.json', { eager: true, import: 'default' });
 const bakeModules = import.meta.glob<Bake>('/data/bakes/*.json', { eager: true, import: 'default' });
 
-/** Ключи, значения которых сравниваются как есть (идентификаторы, теги в URL). */
-const RAW_KEYS = new Set(['id', 'tags', 'date', 'start', 'url', 'method', '$schema']);
+/** Ключи, значения которых сравниваются как есть (идентификаторы, теги в URL, пути к файлам). */
+const RAW_KEYS = new Set(['id', 'tags', 'date', 'start', 'url', 'src', 'method', '$schema']);
 
 /** Применяет typograph ко всем текстам документа. */
 function polish<T>(value: T): T {

@@ -36,7 +36,7 @@ function ToppingPhotos({ photos }: { photos: Photo[] }) {
     <div class="topping-photos">
       {photos.map((p) => (
         <figure key={p.src}>
-          <img src={imageSrc(p)} alt={p.alt} loading="lazy" referrerpolicy="no-referrer" />
+          <img src={imageSrc(p)} alt={p.alt} loading="lazy" />
           {p.source && (
             <figcaption class="faint">
               <SourceLink source={p.source} />
