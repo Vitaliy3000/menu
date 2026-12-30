@@ -149,8 +149,8 @@
       }
     ]
   },
-  "source": {
-    "name": "Обломов, видео на YouTube",
+  "video": {
+    "name": "Обломов",
     "url": "https://youtu.be/Sph5hSWoJ28"
   }
 }

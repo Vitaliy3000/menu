@@ -144,6 +144,9 @@
     },
     "source": {
       "$ref": "#/$defs/Source"
+    },
+    "video": {
+      "$ref": "#/$defs/Video"
     }
   },
   "$defs": {
@@ -736,6 +739,27 @@
         "alt": {
           "type": "string",
           "minLength": 3
+        }
+      }
+    },
+    "Video": {
+      "title": "Video",
+      "description": "Видео, по которому готовят. Кнопка в шапке рецепта; в source его не повторяют.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "url"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 2,
+          "description": "Автор или канал: «Лазерсон»."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
         }
       }
     },

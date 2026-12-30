@@ -129,6 +129,7 @@ export interface Recipe {
   batch?: RecipeBatch;
   image?: Image;
   source?: Source;
+  video?: Video;
 }
 /**
  * Сколько порций получается из указанных количеств.
@@ -477,4 +478,17 @@ export interface Image {
 export interface Source {
   name: string;
   url?: string;
+}
+/**
+ * Видео, по которому готовят. Кнопка в шапке рецепта; в source его не повторяют.
+ *
+ * This interface was referenced by `Recipe`'s JSON-Schema
+ * via the `definition` "Video".
+ */
+export interface Video {
+  /**
+   * Автор или канал: «Лазерсон».
+   */
+  name: string;
+  url: string;
 }

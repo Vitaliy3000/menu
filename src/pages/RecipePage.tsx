@@ -3,6 +3,7 @@ import {
   Check,
   ChefHat,
   ChevronLeft,
+  CirclePlay,
   Clock,
   Flame,
   Leaf,
@@ -41,7 +42,7 @@ import { CATEGORIES, DIETS, DIFFICULTY, REHEAT } from '../lib/labels.ts';
 import { isSeasonal } from '../lib/recipeFilters.ts';
 import { Link, useLocation } from '../lib/router.tsx';
 import { useSavedSteps } from '../lib/savedSteps.ts';
-import type { Ingredient, Recipe, RecipeBatch } from '../types/recipe.gen.ts';
+import type { Ingredient, Recipe, RecipeBatch, Video } from '../types/recipe.gen.ts';
 
 /** Часть рецепта, которая у партии под кухню своя. */
 type RecipeVariant = Pick<Recipe, 'servings' | 'time' | 'cost' | 'equipment' | 'ingredients' | 'steps'>;
@@ -94,6 +95,7 @@ export function RecipePage({ recipe: r }: { recipe: Recipe }) {
               </Link>
             ))}
           </div>
+          {r.video && <VideoLink video={r.video} />}
         </div>
         {r.image ? (
           <img class="recipe-hero-photo" src={imageSrc(r.image)} alt={r.image.alt} />
@@ -343,6 +345,15 @@ export function RecipePage({ recipe: r }: { recipe: Recipe }) {
         </p>
       )}
     </article>
+  );
+}
+
+function VideoLink({ video }: { video: Video }) {
+  return (
+    <a class="btn btn-outline recipe-video" href={video.url} target="_blank" rel="noreferrer">
+      <CirclePlay aria-hidden="true" />
+      Видео: {video.name}
+    </a>
   );
 }
 
